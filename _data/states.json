@@ -1,0 +1,138 @@
+{
+  "_comment": "State Hub pages. Each slug becomes /dealers/<slug>/. Slugs must not collide with dealer slugs. 'intro' is unique copy shown at the top of the hub. 'top_lakes' (up to 3) feed the hub's meta description.",
+  "states": [
+    {
+      "slug": "alabama",
+      "name": "Alabama",
+      "abbr": "AL",
+      "intro": "From TVA reservoirs on the Tennessee River to the Black Warrior River and Lake Eufaula, Alabama shorelines range from stable run-of-river pools to lakes with seasonal drawdowns. Flotation Systems is headquartered in Cullman, and our Alabama dealers build fixed and floating aluminum docks matched to each lake's water levels and permitting rules.",
+      "top_lakes": [
+        "Wilson Lake",
+        "Wheeler Lake",
+        "Lake Eufaula"
+      ]
+    },
+    {
+      "slug": "california",
+      "name": "California",
+      "abbr": "CA",
+      "intro": "California's mountain and foothill reservoirs often see large seasonal swings, which makes floating aluminum docks with adjustable gangways a popular choice. Our California dealers handle design, permitting coordination and installation.",
+      "top_lakes": [
+        "Bass Lake",
+        "Lake Nacimiento"
+      ]
+    },
+    {
+      "slug": "georgia",
+      "name": "Georgia",
+      "abbr": "GA",
+      "intro": "North Georgia's mountain lakes are managed by TVA and Georgia Power, while West Point Lake is a U.S. Army Corps of Engineers reservoir. Each authority has its own dock rules, so our Georgia dealers plan every aluminum dock around the lake it will sit on.",
+      "top_lakes": [
+        "Lake Burton",
+        "Lake Nottely",
+        "West Point Lake"
+      ]
+    },
+    {
+      "slug": "illinois",
+      "name": "Illinois",
+      "abbr": "IL",
+      "intro": "Illinois lakes range from power-plant cooling lakes to private and state-managed reservoirs. Our Illinois dealers build aluminum boat docks, piers and platforms across the state.",
+      "top_lakes": [
+        "Governor Bond Lake",
+        "lakes statewide"
+      ]
+    },
+    {
+      "slug": "kansas",
+      "name": "Kansas",
+      "abbr": "KS",
+      "intro": "Many Kansas docks sit on private and community lakes, where low-maintenance aluminum piers and floating docks hold up to heat, wind and ice. Our Kansas dealer serves the Wichita area.",
+      "top_lakes": [
+        "Wichita-area private lakes"
+      ]
+    },
+    {
+      "slug": "kentucky",
+      "name": "Kentucky",
+      "abbr": "KY",
+      "intro": "Kentucky Lake and Lake Barkley see large winter drawdowns, while Herrington and Laurel River lakes have their own utility and Corps rules. Our Kentucky dealers build aluminum docks designed for those conditions.",
+      "top_lakes": [
+        "Kentucky Lake",
+        "Lake Barkley",
+        "Herrington Lake"
+      ]
+    },
+    {
+      "slug": "michigan",
+      "name": "Michigan",
+      "abbr": "MI",
+      "intro": "Michigan's inland lakes call for docks that handle ice, wind and seasonal use. Our dealer serving Michigan builds aluminum docks, piers and platforms across the state.",
+      "top_lakes": [
+        "lakes statewide"
+      ]
+    },
+    {
+      "slug": "north-carolina",
+      "name": "North Carolina",
+      "abbr": "NC",
+      "intro": "North Carolina dock owners deal with everything from Duke Energy shoreline rules on the Catawba chain to TVA and Corps reservoirs in the mountains and on Kerr Lake. Our North Carolina dealers know the permitting path on their lakes.",
+      "top_lakes": [
+        "Lake Norman",
+        "Lake Chatuge",
+        "High Rock Lake"
+      ]
+    },
+    {
+      "slug": "oklahoma",
+      "name": "Oklahoma",
+      "abbr": "OK",
+      "intro": "Our dealer serving Southern Oklahoma builds aluminum docks and piers for private ponds and lakes.",
+      "top_lakes": [
+        "private ponds in Southern Oklahoma"
+      ]
+    },
+    {
+      "slug": "south-carolina",
+      "name": "South Carolina",
+      "abbr": "SC",
+      "intro": "South Carolina lakes such as Keowee, Hartwell and Greenwood fall under Duke Energy, the Corps of Engineers and other operators. Our South Carolina dealers build aluminum docks that meet each lake's shoreline rules.",
+      "top_lakes": [
+        "Lake Keowee",
+        "Lake Hartwell",
+        "Lake Greenwood"
+      ]
+    },
+    {
+      "slug": "tennessee",
+      "name": "Tennessee",
+      "abbr": "TN",
+      "intro": "Most Tennessee lakes are TVA or Corps of Engineers reservoirs, and many have winter drawdowns. Our Tennessee dealers build fixed and floating aluminum docks for lakes from Pickwick to South Holston.",
+      "top_lakes": [
+        "Douglas Lake",
+        "Watts Bar",
+        "Pickwick"
+      ]
+    },
+    {
+      "slug": "texas",
+      "name": "Texas",
+      "abbr": "TX",
+      "intro": "Texas reservoirs can drop sharply in drought and rise quickly after storms, so floating aluminum docks are common. Our Texas dealers serve lakes around Dallas&ndash;Fort Worth, Central Texas and private ponds statewide.",
+      "top_lakes": [
+        "Eagle Mountain Lake",
+        "Lake Granbury",
+        "Lake Limestone"
+      ]
+    },
+    {
+      "slug": "virginia",
+      "name": "Virginia",
+      "abbr": "VA",
+      "intro": "Kerr Lake (Buggs Island Lake) is a U.S. Army Corps of Engineers reservoir on the Virginia&ndash;North Carolina line. Our Virginia dealer builds aluminum docks that meet Corps shoreline rules.",
+      "top_lakes": [
+        "Kerr Lake"
+      ]
+    }
+  ]
+}

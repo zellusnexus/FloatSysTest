@@ -1,0 +1,154 @@
+{
+  "_comment": "Dealer data model for the /dealers/ hub-and-spoke directory. Edit this file, then run `node tools/build-dealers.mjs`. Every dealer appears on the State Hub of each state in states_served. Only dealers with \"profile\": true get their own /dealers/<slug>/ page, so thin listings never become doorway pages. Fields listed in _needs_verification are seed values that must be confirmed with the dealer before launch (the build warns, and --strict fails, while any remain). Reviews with \"placeholder\": true render with a visible 'Sample review' label.",
+  "dealers": [
+    {
+      "dealer_name": "North AL Marine Construction",
+      "short_name": "North AL Marine",
+      "slug": "north-al-marine-construction",
+      "profile": true,
+      "street_address": "",
+      "city": "Athens",
+      "state": "alabama",
+      "zip": "35611",
+      "phone": "",
+      "lead_email": "",
+      "website": "",
+      "states_served": ["alabama"],
+      "primary_region": "Wilson & Wheeler Lakes",
+      "exclusive_lakes": ["Wilson Lake", "Wheeler Lake"],
+      "non_exclusive_lakes": ["Lake Guntersville"],
+      "counties_served": ["Limestone County, AL", "Lauderdale County, AL", "Colbert County, AL", "Lawrence County, AL", "Morgan County, AL", "Madison County, AL", "Marshall County, AL"],
+      "territory_by_state": {
+        "alabama": "Exclusive: Wilson Lake, Wheeler Lake<br>Non-Exclusive: Guntersville"
+      },
+      "permitting_authorities": ["TVA (Section 26a)", "USACE (Mobile District)"],
+      "shoreline_notes": "<p>Wilson, Wheeler and Guntersville are Tennessee Valley Authority main-stem reservoirs on the Tennessee River. Compared with TVA's tributary lakes they hold fairly steady pools, with a modest winter drawdown of a few feet and a summer pool that returns in spring. That stability makes <strong>fixed aluminum docks</strong> a strong option in protected coves with firm bottoms, while <strong>floating docks</strong> remain the better fit on main-channel frontage, where barge wakes, wind fetch and spring high water are a factor.</p><p>Wilson Lake's bluffs and deep water near the dam often call for long gangways and engineered anchoring, while Wheeler's broad, shallower flats and the Elk River arm can require extra walkway length to reach usable depth at winter pool.</p><p>Any new dock, boathouse or shoreline change on a TVA reservoir needs a <strong>TVA Section 26a permit</strong> before construction. TVA reviews size, footprint and placement against its shoreline management rules, and the U.S. Army Corps of Engineers may review the same application. North AL Marine Construction prepares drawings to TVA's standards and coordinates the application for you.</p>",
+      "geo_coordinates": { "lat": 34.8023, "lng": -86.9717 },
+      "local_projects": [
+        { "image_url": "images/gallery-hip/Double-Slip-Hip-Roof.jpg", "alt_text": "Double-slip hip-roof aluminum boat dock with LockDry decking on Wheeler Lake", "lake_name": "Wheeler Lake", "dock_style": "Hip Roof", "caption": "Double-slip hip-roof dock with LockDry decking on Wheeler Lake." },
+        { "image_url": "images/gallery-gable/Double-slip-gabl-roof.jpg", "alt_text": "Double-slip gable-roof aluminum boat dock on Wilson Lake near Florence, Alabama", "lake_name": "Wilson Lake", "dock_style": "Gable Roof", "caption": "Double-slip gable-roof dock on Wilson Lake." },
+        { "image_url": "images/gallery-pp/Pier.jpg", "alt_text": "Aluminum fishing pier and swim platform on Lake Guntersville", "lake_name": "Lake Guntersville", "dock_style": "Pier & Platform", "caption": "Aluminum pier and platform on Lake Guntersville." }
+      ],
+      "reviews": [
+        { "author": "Homeowner", "location": "Wheeler Lake, AL", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true },
+        { "author": "Homeowner", "location": "Wilson Lake, AL", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true }
+      ],
+      "local_faqs": [
+        { "question": "Do I need a permit to build a boat dock on Wheeler or Wilson Lake?", "answer": "Yes. Both lakes are TVA reservoirs, so any new dock, boathouse or major dock modification needs a TVA Section 26a permit before work starts. North AL Marine Construction prepares the drawings and helps you submit the application." },
+        { "question": "Should I choose a fixed or floating dock on Wheeler Lake?", "answer": "Wheeler holds a fairly steady pool with a modest winter drawdown, so a fixed aluminum dock can work well in protected coves. On main-channel lots exposed to barge wakes and wind, a floating dock with a hinged gangway usually performs better. Your dealer will recommend a style after a site visit." },
+        { "question": "Do you build docks on Lake Guntersville?", "answer": "Yes. North AL Marine Construction serves Lake Guntersville on a non-exclusive basis, in addition to its exclusive Wilson Lake and Wheeler Lake territory." }
+      ],
+      "_needs_verification": ["street_address", "phone", "lead_email", "counties_served", "local_projects", "reviews"]
+    },
+    {
+      "dealer_name": "Precision Docks",
+      "short_name": "Precision Docks",
+      "slug": "precision-docks",
+      "profile": true,
+      "street_address": "132 Ruel Hall Road",
+      "city": "Hayesville",
+      "state": "north-carolina",
+      "zip": "28904",
+      "phone": "(828) 389-1212",
+      "lead_email": "precisionfab@hotmail.com",
+      "website": "",
+      "states_served": ["north-carolina", "georgia", "south-carolina"],
+      "primary_region": "Lake Chatuge & the NC/GA Mountain Lakes",
+      "exclusive_lakes": ["Lake Chatuge", "Lake Hiwassee", "Lake Santeetlah", "Nantahala Lake", "Lake Appalachia", "Lake Burton", "Lake Rabun", "Lake Nottely", "Lake Blue Ridge"],
+      "non_exclusive_lakes": ["Watts Bar Lake"],
+      "counties_served": ["Clay County, NC", "Cherokee County, NC", "Graham County, NC", "Macon County, NC", "Towns County, GA", "Union County, GA", "Fannin County, GA", "Rabun County, GA"],
+      "territory_by_state": {
+        "north-carolina": "Hiwassee, Santeetlah, Nantahala, Appalachia, Chatuge<br>Non-Exclusive: Watts Bar (TN)",
+        "georgia": "Burton, Rabun, Nottely, Blue Ridge, Chatuge<br>Non-Exclusive: Watts Bar (TN)",
+        "south-carolina": "Hiwassee, Santeetlah, Nantahala, Burton, Rabun, Nottely, Blue Ridge, Appalachia, Chatuge<br>Non-Exclusive: Watts Bar"
+      },
+      "permitting_authorities": ["TVA (Section 26a)", "Duke Energy", "Georgia Power", "Brookfield Renewable (Lake Santeetlah)", "USACE"],
+      "shoreline_notes": "<p>The mountain lakes Precision Docks serves are among the most demanding dock sites in the Southeast. <strong>TVA tributary reservoirs</strong> such as Chatuge, Hiwassee, Nottely and Blue Ridge are drawn down each fall for flood storage, and on several of them the winter pool can sit well over ten feet below summer pool, leaving long stretches of exposed, steep, rocky bottom. On these lakes a <strong>floating aluminum dock</strong> with a long hinged gangway and an anchoring system that tracks the full drawdown is almost always the right choice.</p><p>Each lake has its own rulebook. TVA lakes require a <strong>Section 26a permit</strong>. <strong>Nantahala Lake</strong> is a Duke Energy hydro lake, <strong>Lake Burton and Lake Rabun</strong> are Georgia Power lakes with their own shoreline licensing, and <strong>Lake Santeetlah</strong> is a hydro lake surrounded largely by national forest. Precision Docks handles drawings and applications for each authority so your dock is approved the first time.</p><p>Steep mountain lots also affect access. Precision Docks plans walkways, gangways and landings around your slope so you can reach the dock safely at both summer and winter pool.</p>",
+      "geo_coordinates": { "lat": 35.0462, "lng": -83.8185 },
+      "local_projects": [
+        { "image_url": "images/gallery-hip/Hip-Roof_Lake-George.jpg", "alt_text": "Hip-roof floating aluminum boat dock on Lake Chatuge in Hayesville, North Carolina", "lake_name": "Lake Chatuge", "dock_style": "Hip Roof", "caption": "Floating hip-roof dock on Lake Chatuge, built for TVA winter drawdown." },
+        { "image_url": "images/gallery-gable/g1.jpg", "alt_text": "Gable-roof aluminum boat dock with long gangway on Lake Nottely, Georgia", "lake_name": "Lake Nottely", "dock_style": "Gable Roof", "caption": "Gable-roof dock with a long gangway on Lake Nottely." },
+        { "image_url": "images/gallery-hip/Single-slip-hip-shade.jpg", "alt_text": "Single-slip hip-roof aluminum boat dock on Lake Hiwassee, North Carolina", "lake_name": "Lake Hiwassee", "dock_style": "Hip Roof", "caption": "Single-slip hip-roof dock on Lake Hiwassee." },
+        { "image_url": "images/gallery-pp/Platform-1.jpg", "alt_text": "Floating aluminum swim platform on Lake Burton, Georgia", "lake_name": "Lake Burton", "dock_style": "Pier & Platform", "caption": "Floating swim platform on Lake Burton." }
+      ],
+      "reviews": [
+        { "author": "Homeowner", "location": "Lake Chatuge, NC", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true },
+        { "author": "Homeowner", "location": "Lake Nottely, GA", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true }
+      ],
+      "local_faqs": [
+        { "question": "How do aluminum docks handle the winter drawdown on Lake Chatuge and Lake Hiwassee?", "answer": "Both are TVA tributary reservoirs with large seasonal drawdowns. Precision Docks builds floating aluminum docks with hinged gangways and anchoring that follows the water down and back up, so the dock stays level and usable all year." },
+        { "question": "Who issues dock permits on Lake Burton and Lake Rabun?", "answer": "Lake Burton and Lake Rabun are Georgia Power lakes, so docks follow Georgia Power's shoreline management rules and permitting process rather than TVA's. Precision Docks will prepare the drawings for your application." },
+        { "question": "Does Precision Docks build on Nantahala Lake?", "answer": "Yes. Nantahala Lake is a Duke Energy hydro lake in Macon County, NC, and is part of Precision Docks' exclusive territory. Docks there follow Duke Energy's shoreline rules." }
+      ],
+      "_needs_verification": ["states_served (South Carolina listing)", "exclusive_lakes (spotlight also lists Fontana Lake and Lake Allatoona)", "counties_served", "permitting_authorities", "local_projects", "reviews"]
+    },
+    {
+      "dealer_name": "Buggs Island Dock Service",
+      "short_name": "Buggs Island Dock",
+      "slug": "buggs-island-dock-service",
+      "profile": true,
+      "street_address": "11632 Highway 15",
+      "city": "Clarksville",
+      "state": "virginia",
+      "zip": "23927",
+      "phone": "(434) 374-8028",
+      "lead_email": "kerrlakedocks@gmail.com",
+      "website": "https://www.kerrlakedocks.com",
+      "states_served": ["virginia", "north-carolina"],
+      "primary_region": "Kerr Lake (Buggs Island Lake)",
+      "exclusive_lakes": ["Kerr Lake (Buggs Island Lake)"],
+      "non_exclusive_lakes": [],
+      "counties_served": ["Mecklenburg County, VA", "Halifax County, VA", "Charlotte County, VA", "Vance County, NC", "Warren County, NC", "Granville County, NC"],
+      "territory_by_state": {
+        "virginia": "Kerr Lake &ndash; Virginia",
+        "north-carolina": "Kerr Lake &ndash; the portion that runs through North Carolina (not Scott Kerr Lake Reservoir, NC)"
+      },
+      "permitting_authorities": ["USACE (Wilmington District)"],
+      "shoreline_notes": "<p>Kerr Lake, known locally as Buggs Island Lake, is a U.S. Army Corps of Engineers flood-control reservoir on the Roanoke River, straddling the Virginia&ndash;North Carolina line. Because the Corps stores floodwater here, the lake can rise many feet above normal pool after heavy rain upstream and then fall back over the following weeks. That makes <strong>floating aluminum docks</strong> the standard choice: the dock rides the water up and down while the anchoring and gangway keep it in place.</p><p>Private docks on Kerr Lake require a <strong>Shoreline Use Permit</strong> from the Corps of Engineers, and only lots next to areas zoned for limited development are eligible. The Corps sets limits on dock size, location and electrical service. Buggs Island Dock Service has built on Kerr Lake since 2006, and owners Mike and Terry Denton live on the lake, so they know the permitting process and the coves well.</p>",
+      "geo_coordinates": { "lat": 36.6243, "lng": -78.5572 },
+      "local_projects": [
+        { "image_url": "images/gallery-hip/Shannon-Miller-DS-Hip-2020.jpg", "alt_text": "Double-slip hip-roof floating aluminum boat dock on Kerr Lake near Clarksville, Virginia", "lake_name": "Kerr Lake", "dock_style": "Hip Roof", "caption": "Double-slip floating hip-roof dock on Kerr Lake." },
+        { "image_url": "images/gallery-gable/flotation-systems-gable-roof1.jpg", "alt_text": "Gable-roof floating aluminum boat dock on Buggs Island Lake", "lake_name": "Kerr Lake", "dock_style": "Gable Roof", "caption": "Gable-roof floating dock on Buggs Island Lake." },
+        { "image_url": "images/gallery-pp/flotation-systems-aluminum-pier-platform.jpg", "alt_text": "Floating aluminum pier and platform on Kerr Lake, North Carolina", "lake_name": "Kerr Lake", "dock_style": "Pier & Platform", "caption": "Floating pier and platform on the North Carolina side of Kerr Lake." }
+      ],
+      "reviews": [
+        { "author": "Homeowner", "location": "Kerr Lake, VA", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true }
+      ],
+      "local_faqs": [
+        { "question": "Do I need a permit for a dock on Kerr Lake (Buggs Island Lake)?", "answer": "Yes. Kerr Lake is managed by the U.S. Army Corps of Engineers, and private docks need a Corps Shoreline Use Permit. Your lot must border shoreline zoned for limited development. Buggs Island Dock Service can walk you through the process." },
+        { "question": "Why are floating docks recommended on Kerr Lake?", "answer": "Kerr Lake is a flood-control reservoir, so its level can rise several feet after heavy rain and fall again over the following weeks. A floating aluminum dock rises and falls with the water, while a fixed dock can be flooded or left high and dry." },
+        { "question": "Do you serve the North Carolina side of Kerr Lake?", "answer": "Yes. Buggs Island Dock Service serves both the Virginia and North Carolina portions of Kerr Lake. This does not include Scott Kerr Lake Reservoir, which is a different lake in western North Carolina." }
+      ],
+      "_needs_verification": ["counties_served", "exclusive_lakes (spotlight also lists Lake Gaston, Lake Chesdin, Leesville Lake, Smith Mountain Lake)", "local_projects", "reviews"]
+    },
+
+    { "dealer_name": "Waterfront Solutions, LLC", "slug": "waterfront-solutions", "profile": false, "city": "Northport", "state": "alabama", "states_served": ["alabama"], "territory_by_state": { "alabama": "Tuscaloosa and Hale County; Black Warrior River" } },
+    { "dealer_name": "Big Water Docks, LLC", "slug": "big-water-docks", "profile": false, "city": "Abbeville", "state": "alabama", "states_served": ["alabama"], "territory_by_state": { "alabama": "Lake Eufaula" } },
+    { "dealer_name": "DockPro USA", "slug": "dockpro-usa", "profile": false, "city": "Oakhurst", "state": "california", "states_served": ["california"], "territory_by_state": { "california": "Bass Lake" } },
+    { "dealer_name": "Bobsin Construction, Inc.", "slug": "bobsin-construction", "profile": false, "city": "Atascadero", "state": "california", "states_served": ["california"], "territory_by_state": { "california": "Lake Nacimiento" } },
+    { "dealer_name": "Neptune Docks", "slug": "neptune-docks", "profile": false, "city": "LaGrange", "state": "georgia", "states_served": ["georgia"], "territory_by_state": { "georgia": "West Point Lake<br>Non-Exclusive: Wedowee" } },
+    { "dealer_name": "Rock-N-Shoreline Inc.", "slug": "rock-n-shoreline", "profile": false, "city": "Newton", "state": "illinois", "states_served": ["illinois"], "territory_by_state": { "illinois": "Governor Bond" } },
+    { "dealer_name": "McCoy Marine", "slug": "mccoy-marine", "profile": false, "city": "Coal City", "state": "illinois", "states_served": ["illinois", "michigan"], "territory_by_state": { "illinois": "State of Illinois (with the exception of Lake Egypt and Mill Creek)", "michigan": "Michigan" } },
+    { "dealer_name": "Midwest Lakeside Solutions", "slug": "midwest-lakeside-solutions", "profile": false, "city": "Wichita", "state": "kansas", "states_served": ["kansas"], "territory_by_state": { "kansas": "Wichita, KS and surrounding private lakes" } },
+    { "dealer_name": "Dock Solutions of Kentucky", "slug": "dock-solutions-of-kentucky", "profile": false, "city": "Harrodsburg", "state": "kentucky", "states_served": ["kentucky"], "territory_by_state": { "kentucky": "Herrington Lake, Laurel Lake" } },
+    { "dealer_name": "Bar H Solutions, LLC", "slug": "bar-h-solutions", "profile": false, "city": "Providence", "state": "kentucky", "states_served": ["kentucky"], "territory_by_state": { "kentucky": "Barkley, Kentucky Lake" } },
+    { "dealer_name": "Legacy Docks & Shoreline / Bennick Enterprises", "slug": "legacy-docks-and-shoreline", "profile": false, "city": "Nebo", "state": "north-carolina", "states_served": ["north-carolina"], "territory_by_state": { "north-carolina": "James, Rhodhiss, Lookout, Hickory" } },
+    { "dealer_name": "Jarman Piers & Construction", "slug": "jarman-piers-and-construction", "profile": false, "city": "Lexington", "state": "north-carolina", "states_served": ["north-carolina"], "territory_by_state": { "north-carolina": "High Rock, Badin, Tillery" } },
+    { "dealer_name": "760 Docks, LLC", "slug": "760-docks", "profile": false, "city": "Denver", "state": "north-carolina", "states_served": ["north-carolina"], "territory_by_state": { "north-carolina": "Lake Norman" } },
+    { "dealer_name": "Construction Specialties & Design Builders", "slug": "construction-specialties-and-design-builders", "profile": false, "city": "Etowah", "state": "north-carolina", "states_served": ["north-carolina", "south-carolina"], "territory_by_state": { "north-carolina": "NC: Lure, Summit, Adger, Toxaway, Glenville, Moss<br>SC: Greenwood, Bowen", "south-carolina": "NC: Lure, Summit, Adger, Toxaway, Glenville, Moss<br>SC: Greenwood, Bowen" } },
+    { "dealer_name": "Shepco Development, Inc.", "slug": "shepco-development", "profile": false, "city": "Franklin", "state": "texas", "states_served": ["texas", "oklahoma"], "territory_by_state": { "texas": "Private ponds of Texas and Southern Oklahoma", "oklahoma": "Private ponds of Southern Oklahoma" } },
+    { "dealer_name": "Legacy Dock Repair, LLC", "slug": "legacy-dock-repair", "profile": false, "city": "Piedmont", "state": "south-carolina", "states_served": ["south-carolina"], "territory_by_state": { "south-carolina": "Keowee, Hartwell<br>Non-Exclusive: Lanier" } },
+    { "dealer_name": "Kirby Construction", "slug": "kirby-construction", "profile": false, "city": "Rogersville", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Cherokee<br>Non-Exclusive: Norris" } },
+    { "dealer_name": "Siegel Services", "slug": "siegel-services", "profile": false, "city": "Johnson City", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Boone, Watauga, South Holston, Patrick Henry" } },
+    { "dealer_name": "LMH Waterfront Construction, LLC", "slug": "lmh-waterfront-construction", "profile": false, "city": "Lenoir City", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Old Hickory<br>Non-Exclusive: Chickamauga, Nickajack" } },
+    { "dealer_name": "Drift Line Construction", "slug": "drift-line-construction", "profile": false, "city": "McDonald", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Exclusive: Watts Bar<br>Non-Exclusive: Chickamauga" } },
+    { "dealer_name": "Docks & Decks", "slug": "docks-and-decks", "profile": false, "city": "Sevierville", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Douglas Lake" } },
+    { "dealer_name": "Deck & Dock Builders", "slug": "deck-and-dock-builders", "profile": false, "city": "Rock Island", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Collins River, Rocky River, Caney Fork River, Center Hill" } },
+    { "dealer_name": "Winchester Boat Dock Co.", "slug": "winchester-boat-dock-co", "profile": false, "city": "Winchester", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Tims Ford" } },
+    { "dealer_name": "Lake Life Solutions, LLC", "slug": "lake-life-solutions", "profile": false, "city": "Counce", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Pickwick" } },
+    { "dealer_name": "B & F Docks & Patios, LLC", "slug": "b-and-f-docks-and-patios", "profile": false, "city": "Rhome", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Eagle Mountain, Granbury, Bridgeport, Arlington, Weatherford, Lake Worth" } },
+    { "dealer_name": "Willis Construction", "slug": "willis-construction", "profile": false, "city": "College Station", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Lake Limestone" } },
+    { "dealer_name": "FS Texas", "slug": "fs-texas", "profile": false, "city": "Gordon", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Palo Pinto" } },
+    { "dealer_name": "Voth Construction", "slug": "voth-construction", "profile": false, "city": "Gainesville", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Exclusive: Hubert H. Moss Lake" } }
+  ]
+}
