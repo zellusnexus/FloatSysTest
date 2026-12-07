@@ -80,7 +80,7 @@ for (const p of pages) {
     } else ok(!faq, `${p.rel}: no FAQPage without FAQs`);
     ok(nodes.some((n) => types(n).includes('BreadcrumbList')), `${p.rel}: BreadcrumbList`);
     ok(/<h1>Aluminum Boat Dock Builder for .+ \| .+<\/h1>/.test(html), `${p.rel}: H1 pattern`);
-    ok(html.includes(`name="dealer_slug" value="${d.slug}"`), `${p.rel}: quote form tagged with dealer slug`);
+    ok(html.includes('class="fsd-quote-embed"') && html.includes('form_embed.js'), `${p.rel}: quote form embed present`);
     ok(/href="tel:\+1\d{10}"/.test(html), `${p.rel}: click-to-call link`);
     const order = ['fsd-breadcrumbs', 'fsd-hero', 'id="territory"', 'id="local-expertise"', 'id="projects"', 'id="reviews-faqs"', 'id="quote"'].map((k) => html.indexOf(k));
     ok(order.every((v, i) => v > 0 && (i === 0 || v > order[i - 1])), `${p.rel}: sections in the required order`);

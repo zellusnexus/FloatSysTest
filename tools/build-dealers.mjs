@@ -69,7 +69,6 @@ for (const d of dealers) {
   if (!d.exclusive_lakes?.length && !d.non_exclusive_lakes?.length) fail(`${d.dealer_name}: profile dealer needs at least one lake`);
   if (!d.phone) warn(`${d.dealer_name}: no phone; the call button falls back to Flotation Systems (${FSI_PHONE}) and telephone is left out of the schema`);
   if (!d.street_address) warn(`${d.dealer_name}: no street_address; schema PostalAddress has city/state/zip only`);
-  if (!d.lead_email) warn(`${d.dealer_name}: no lead_email; quote leads go to Flotation Systems only`);
   const projects = d.local_projects || [];
   if (projects.length < 3 || projects.length > 5) warn(`${d.dealer_name}: ${projects.length} local_projects (template expects 3-5)`);
   for (const p of projects) {
@@ -105,9 +104,13 @@ const tracking = slice('<!-- Google Tag Manager -->', '</head>', 'head tracking 
 const bodyOpen = slice('<!-- Tracking tag.', '<div id="topbar">', 'body tracking tags');
 const header = slice('<div id="topbar">', '<div id="tagline"', 'site header');
 const footer = slice('<div id="breakbox"', '</body>', 'site footer');
+// Quote form: the same embedded form the national hub uses (inside #dealer-quote).
+const quoteBlock = slice('<div id="dealer-quote">', 'form_embed.js"></script>', 'dealer quote form embed');
+const quoteEmbed = quoteBlock.slice(quoteBlock.indexOf('<iframe')) + 'form_embed.js"></script>';
 
 // Chrome is written one level deep (../); dealer pages are two levels deep.
 const rebase = (html, prefix) => html
+  .replace(/\s*<i class="fa fa-caret-down"><\/i>/g, '') // menu shows arrow.png; a second caret doubles the arrow
   .replace(/(href|src)="\.\.\//g, `$1="${prefix}`)
   .replace(/<a href="#">Find A Dealer<\/a>/g, `<a href="${prefix}${HUB_DIR}/">Find A Dealer</a>`);
 
@@ -283,11 +286,6 @@ function renderDealer(d) {
 				<p>${esc(f.answer)}</p>
 			</details>`).join('');
 
-  const lakeOptions = [...allLakes, 'Other / not sure']
-    .map((l) => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
-  const styleOptions = ['Floating dock', 'Fixed dock', 'Gable roof', 'Hip roof', 'Sundeck', 'Sundeck combo', 'Pier / platform', 'Not sure yet']
-    .map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
-
   const others = dealersIn(d.state).filter((o) => o.slug !== d.slug);
 
   const body = `
@@ -372,20 +370,10 @@ ${projects ? `<section class="fsd-section" id="projects">
 <section class="fsd-section" id="quote">
 	<div class="fsd-wrap fsd-quote">
 		<h2>Request a Free Dock Quote from ${esc(d.dealer_name)}</h2>
-		<p>Tell us about your waterfront. Your request goes to Flotation Systems and ${esc(d.dealer_name)}, and a dock specialist will follow up.</p>
-		<form class="fsd-form" method="post" action="${pre}formmaildealerquote.php">
-			<input type="hidden" name="dealer_slug" value="${esc(d.slug)}">
-			<input type="hidden" name="dealer_name" value="${esc(d.dealer_name)}">
-			<input type="hidden" name="source_url" value="${canonical}">
-			<div class="fsd-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="website_hp" tabindex="-1" autocomplete="off"></label></div>
-			<label>Name <input type="text" name="name" autocomplete="name" required></label>
-			<label>Email <input type="email" name="email" autocomplete="email" required></label>
-			<label>Phone <input type="tel" name="phone" autocomplete="tel" required></label>
-			<label>Lake / Waterway <select name="lake" required>${lakeOptions}</select></label>
-			<label>Dock Style Interest <select name="dock_style">${styleOptions}</select></label>
-			<label class="fsd-full">Project details (optional) <textarea name="message" rows="4"></textarea></label>
-			<button type="submit" class="fsd-btn">Request My Free Quote</button>
-		</form>
+		<p>Tell us about your waterfront and a Flotation Systems dock specialist will follow up.</p>
+		<div class="fsd-quote-embed">
+			${quoteEmbed}
+		</div>
 	</div>
 </section>
 
