@@ -95,14 +95,15 @@
 .fsd-faq[open] summary::after { content: "\2212"; }
 .fsd-faq p { margin: 0; padding: 0 14px 14px; }
 
-/* Quote form */
-.fsd-form { display: grid; gap: 14px; grid-template-columns: 1fr; max-width: 820px; }
-.fsd-form label { display: flex; flex-direction: column; gap: 4px; font-weight: bold; font-size: .95rem; }
-.fsd-form input, .fsd-form select, .fsd-form textarea {
-	font: 1rem 'Lato', sans-serif; padding: 11px 12px; border: 1px solid #b9b9b0; border-radius: 3px; background: #fff; width: 100%;
-}
-.fsd-form input:focus, .fsd-form select:focus, .fsd-form textarea:focus { outline: 2px solid var(--fsd-teal); outline-offset: 1px; }
-.fsd-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* Quote form (embedded form, same as the national hub) */
+#quote { scroll-margin-top: 190px; } /* clears the sticky site header */
+.fsd-quote-embed { max-width: 820px; }
+.fsd-quote-embed iframe { display: block; width: 100%; min-height: 779px; border: none; }
+
+/* Site menu: arrow.png is the dropdown arrow; hide any extra caret so the
+   "Get A Quote" button keeps its place on the menu bar. */
+#myTopnav .dropbtn .fa, #myTopnav .dropbtn i { display: none !important; }
+#myTopnav .dropbtn::before, #myTopnav .dropbtn::after { content: none !important; }
 
 /* State hubs */
 .fsd-hero-slim { padding-bottom: 24px; }
@@ -131,9 +132,6 @@
 @media (min-width: 700px) {
 	#fsd-main h1 { font-size: 2.1rem; }
 	.fsd-gallery { grid-template-columns: repeat(2, 1fr); }
-	.fsd-form { grid-template-columns: 1fr 1fr; }
-	.fsd-form .fsd-full, .fsd-form button { grid-column: 1 / -1; }
-	.fsd-form button { justify-self: start; }
 	.fsd-state-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.fsd-dealer-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

@@ -18,4 +18,4 @@ node tools/build-dealers.mjs --strict   # before launch: fails while seed data i
 
 Don't edit generated pages by hand; the next build overwrites them. Commit the generated output (the site is served as static files).
 
-Quote forms on profile pages post to `/formmaildealerquote.php`, which emails Flotation Systems and copies the dealer's `lead_email` (looked up server-side from `_data/dealers.json`).
+Profile pages use the same embedded quote form as `/find-aluminum-boat-dock-dealer/`: the build copies the `<iframe>` and `form_embed.js` script from that page's `#dealer-quote` block, so change the form there and rebuild. The generator also drops the menu's `fa-caret-down` icon (the menu already shows `arrow.png`).
