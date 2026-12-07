@@ -1,0 +1,147 @@
+/* Dealer directory: national hub block, /dealers/<state>/ hubs and /dealers/<dealer>/ profiles.
+   Generated pages come from tools/build-dealers.mjs. Mobile-first; brand colors from fs-additions.css. */
+
+:root {
+	--fsd-teal: #2f5d62;
+	--fsd-teal-dark: #24484c;
+	--fsd-olive: #61714a;
+	--fsd-slate: #627e81;
+	--fsd-sand: #f4f4ef;
+	--fsd-line: #dcdcd4;
+	--fsd-text: #333;
+	--fsd-muted: #5d5d5d;
+}
+
+#fsd-main {
+	font-family: 'Lato', sans-serif;
+	color: var(--fsd-text);
+	text-align: left;
+	font-size: 16px;
+	line-height: 1.6;
+}
+#fsd-main *, #fsd-main *::before, #fsd-main *::after { box-sizing: border-box; }
+#fsd-main a { color: var(--fsd-teal); }
+#fsd-main h1, #fsd-main h2, #fsd-main h3 { font-family: 'Lato', sans-serif; color: #2b2b2b; line-height: 1.25; }
+#fsd-main h1 { font-size: 1.75rem; margin: 0 0 .75rem; text-align: left; }
+#fsd-main h2 { font-size: 1.45rem; margin: 0 0 1rem; }
+#fsd-main h3 { font-size: 1.05rem; margin: 1.25rem 0 .5rem; }
+
+.fsd-wrap { max-width: 1140px; margin: 0 auto; padding: 0 18px; }
+.fsd-section { padding: 40px 0; background: #fff; border-top: 1px solid var(--fsd-line); }
+.fsd-section.fsd-alt { background: var(--fsd-sand); }
+.fsd-muted { color: var(--fsd-muted); font-size: .92em; }
+
+/* Breadcrumbs */
+.fsd-breadcrumbs { max-width: 1140px; margin: 0 auto; padding: 14px 18px 0; font-size: .9rem; }
+.fsd-breadcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.fsd-breadcrumbs li + li::before { content: "\203A"; margin: 0 6px 0 2px; color: var(--fsd-muted); }
+.fsd-breadcrumbs [aria-current] { color: var(--fsd-muted); }
+
+/* Hero + NAP */
+.fsd-hero { padding: 20px 0 32px; background: #fff; }
+.fsd-hero-grid { display: grid; gap: 22px; }
+.fsd-eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: bold; color: var(--fsd-olive); margin: 0 0 6px; }
+.fsd-lede { font-size: 1.1rem; color: #444; }
+.fsd-ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+#fsd-main a.fsd-btn, #fsd-main button.fsd-btn, a.fsd-btn {
+	display: inline-block; min-height: 48px; padding: 13px 22px; border: 0; border-radius: 3px;
+	background: var(--fsd-teal); color: #fff; font: bold 1rem 'Lato', sans-serif; text-decoration: none; cursor: pointer; text-align: center;
+}
+#fsd-main a.fsd-btn:hover, #fsd-main button.fsd-btn:hover { background: var(--fsd-teal-dark); }
+#fsd-main a.fsd-btn-alt { background: var(--fsd-olive); }
+.fsd-nap {
+	font-style: normal; display: flex; flex-direction: column; gap: 4px;
+	background: var(--fsd-sand); border-left: 4px solid var(--fsd-teal); padding: 18px 20px; align-self: start;
+}
+.fsd-nap-name { font-size: 1.15rem; }
+#fsd-main .fsd-nap-phone { font-size: 1.3rem; font-weight: bold; text-decoration: none; }
+
+/* Tags */
+.fsd-tags { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.fsd-tags li { background: #eef3f3; border: 1px solid #cfdcdc; border-radius: 999px; padding: 4px 12px; font-size: .92rem; }
+.fsd-tags-primary li { background: var(--fsd-teal); border-color: var(--fsd-teal); color: #fff; font-weight: bold; }
+.fsd-tags-muted li { background: #fff; }
+.fsd-tags-permit li { background: #fff; border-color: var(--fsd-olive); color: #3f4a30; font-weight: bold; }
+
+/* Territory + map */
+.fsd-territory { display: grid; gap: 24px; }
+.fsd-territory-lists h3:first-child { margin-top: 0; }
+.fsd-map iframe { width: 100%; height: 300px; border: 1px solid var(--fsd-line); display: block; }
+.fsd-map a { font-size: .9rem; }
+
+/* Permitting */
+.fsd-permits { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 14px; }
+.fsd-permits-label { font-weight: bold; }
+.fsd-richtext p { margin: 0 0 1rem; }
+
+/* Gallery */
+.fsd-gallery { display: grid; gap: 18px; grid-template-columns: 1fr; }
+.fsd-project { margin: 0; background: #fff; border: 1px solid var(--fsd-line); }
+.fsd-project img { width: 100%; height: 220px; object-fit: cover; display: block; }
+.fsd-project figcaption { padding: 10px 12px; font-size: .92rem; }
+
+/* Reviews + FAQs */
+.fsd-two-col { display: grid; gap: 30px; }
+.fsd-review { margin: 0 0 14px; background: #fff; border: 1px solid var(--fsd-line); padding: 14px 16px; }
+.fsd-review p { margin: 6px 0; font-style: italic; }
+.fsd-review footer { font-size: .9rem; color: var(--fsd-muted); }
+.fsd-stars { color: #c08a1e; letter-spacing: 2px; }
+.fsd-review-sample { border-style: dashed; }
+.fsd-sample-flag { display: inline-block; background: #fff3cd; color: #6b4e00; font-size: .75rem; font-weight: bold; padding: 2px 8px; margin-bottom: 4px; }
+.fsd-faq { background: #fff; border: 1px solid var(--fsd-line); margin-bottom: 10px; }
+.fsd-faq summary { cursor: pointer; padding: 12px 40px 12px 14px; font-weight: bold; position: relative; list-style: none; }
+.fsd-faq summary::-webkit-details-marker { display: none; }
+.fsd-faq summary::after { content: "+"; position: absolute; right: 14px; top: 8px; font-size: 1.4rem; color: var(--fsd-teal); }
+.fsd-faq[open] summary::after { content: "\2212"; }
+.fsd-faq p { margin: 0; padding: 0 14px 14px; }
+
+/* Quote form */
+.fsd-form { display: grid; gap: 14px; grid-template-columns: 1fr; max-width: 820px; }
+.fsd-form label { display: flex; flex-direction: column; gap: 4px; font-weight: bold; font-size: .95rem; }
+.fsd-form input, .fsd-form select, .fsd-form textarea {
+	font: 1rem 'Lato', sans-serif; padding: 11px 12px; border: 1px solid #b9b9b0; border-radius: 3px; background: #fff; width: 100%;
+}
+.fsd-form input:focus, .fsd-form select:focus, .fsd-form textarea:focus { outline: 2px solid var(--fsd-teal); outline-offset: 1px; }
+.fsd-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* State hubs */
+.fsd-hero-slim { padding-bottom: 24px; }
+.fsd-dealer-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 14px; }
+.fsd-dealer-card { display: flex; flex-direction: column; gap: 4px; border: 1px solid var(--fsd-line); border-left: 4px solid var(--fsd-slate); padding: 14px 16px; background: #fff; }
+#fsd-main .fsd-dealer-name, .fsd-dealer-name { font-weight: bold; font-size: 1.15rem; color: var(--fsd-teal); }
+.fsd-dealer-city { color: var(--fsd-muted); }
+.fsd-more { font-weight: bold; font-size: .95rem; }
+.fsd-state-links { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.fsd-state-links a { display: inline-block; padding: 6px 12px; border: 1px solid var(--fsd-slate); border-radius: 3px; text-decoration: none; background: #fff; }
+
+/* National hub block (sits inside the existing #dealer-states column) */
+#dealer-states .fsd-state-select { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 12pt; }
+#dealer-states .fsd-state-select select { font-size: 12pt; padding: 8px 10px; min-width: 220px; }
+#dealer-states .fsd-state-links { font-size: 11pt; }
+#dealer-states .fsd-state-links a { color: #2f5d62; }
+.fsd-state-grid { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: start; }
+.fsd-state-card { border: 2px solid var(--fsd-slate); background: #fff; padding: 12px 16px; font-size: 12pt; }
+.fsd-state-card h3 { margin: 0 0 6px; font-family: 'Lato', sans-serif; font-size: 15pt; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.fsd-state-card h3 a { color: #000; }
+.fsd-state-card .state-count { font-size: 11pt; font-weight: normal; color: #555; }
+.fsd-state-dealers { margin: 0 0 8px; padding-left: 18px; }
+.fsd-state-dealers li { margin: 3px 0; }
+#dealer-states .fsd-muted { color: #555; font-size: 11pt; }
+
+@media (min-width: 700px) {
+	#fsd-main h1 { font-size: 2.1rem; }
+	.fsd-gallery { grid-template-columns: repeat(2, 1fr); }
+	.fsd-form { grid-template-columns: 1fr 1fr; }
+	.fsd-form .fsd-full, .fsd-form button { grid-column: 1 / -1; }
+	.fsd-form button { justify-self: start; }
+	.fsd-state-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.fsd-dealer-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 980px) {
+	.fsd-section { padding: 56px 0; }
+	.fsd-hero-grid { grid-template-columns: 1.7fr 1fr; align-items: start; }
+	.fsd-territory { grid-template-columns: 1fr 1fr; }
+	.fsd-map iframe { height: 380px; }
+	.fsd-gallery { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+	.fsd-two-col { grid-template-columns: 1fr 1fr; }
+}
