@@ -144,8 +144,7 @@
 	.fsd-two-col { grid-template-columns: 1fr 1fr; }
 }
 
-/* Profile additions: dealer photo, services, permit box, project highlights, review summary */
-.fsd-nap-photo { width: 120px; height: 120px; object-fit: cover; border-radius: 4px; margin-bottom: 6px; }
+/* Profile additions: services, permit box, project highlights, review summary */
 .fsd-services { margin-top: 28px; }
 .fsd-services h3:first-child { margin-top: 0; }
 .fsd-permit-box { background: #fff; border: 1px solid var(--fsd-line); border-left: 4px solid var(--fsd-olive); padding: 16px 20px; margin: 0 0 16px; }
