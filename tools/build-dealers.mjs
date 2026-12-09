@@ -70,12 +70,6 @@ for (const d of dealers) {
   if (!d.exclusive_lakes?.length && !d.non_exclusive_lakes?.length) fail(`${d.dealer_name}: profile dealer needs at least one lake`);
   if (!d.phone) warn(`${d.dealer_name}: no phone; the call button falls back to Flotation Systems (${FSI_PHONE}) and telephone is left out of the schema`);
   if (!d.street_address) warn(`${d.dealer_name}: no street_address; schema PostalAddress has city/state/zip only`);
-  const projects = d.local_projects || [];
-  if (projects.length > 5) warn(`${d.dealer_name}: ${projects.length} local_projects (only the first 5 are shown)`);
-  for (const p of projects) {
-    if (!fs.existsSync(path.join(ROOT, p.image_url))) fail(`${d.dealer_name}: project image not found: ${p.image_url}`);
-    if (!p.alt_text) fail(`${d.dealer_name}: project image ${p.image_url} needs alt_text`);
-  }
   if ((d.reviews || []).some((r) => r.placeholder)) warn(`${d.dealer_name}: has placeholder reviews (shown with a "Sample review" label)`);
   if (d._needs_verification?.length) warn(`${d.dealer_name}: unverified seed data: ${d._needs_verification.join('; ')}`);
 }
@@ -248,7 +242,6 @@ function renderDealer(d) {
       ...counties.map((name) => ({ '@type': 'AdministrativeArea', name })),
       ...allLakes.map((name) => ({ '@type': 'LakeBodyOfWater', name })),
     ],
-    ...(d.local_projects?.length ? { image: d.local_projects.map((p) => `${SITE}/${encodeURI(p.image_url)}`) } : {}),
     ...(sameAs.length ? { sameAs } : {}),
     knowsAbout: ['Aluminum boat docks', 'Floating boat docks', 'Fixed boat docks', 'Boat dock permitting'],
     parentOrganization: PARENT_ORG,
@@ -276,19 +269,6 @@ function renderDealer(d) {
   const mapLink = `https://www.openstreetmap.org/?mlat=${lat}&amp;mlon=${lng}#map=11/${lat}/${lng}`;
   const reviewed = d.last_reviewed ? new Date(`${d.last_reviewed}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
 
-  const projects = (d.local_projects || []).slice(0, 5).map((p) => `
-			<figure class="fsd-project">
-				<img src="${pre}${encodeURI(p.image_url)}" alt="${esc(p.alt_text)}" loading="lazy" width="600" height="400">
-				<figcaption><strong>${esc(p.dock_style)} &middot; ${esc(p.lake_name)}</strong><br>${esc(p.caption)}</figcaption>
-			</figure>`).join('');
-  const highlights = (d.project_highlights || []).map((h) => `<li>${esc(h)}</li>`).join('');
-  const dealerLinks = [
-    ...(d.website ? [{ label: `${d.short_name || d.dealer_name} website`, url: d.website }] : []),
-    ...(d.links || []),
-  ];
-
-  const reviews = (d.review_summary || []).map((r) => `
-			<li>${esc(r.text)}${r.url ? ` <span class="fsd-muted">(${ext(r.url, 'source')})</span>` : ''}</li>`).join('');
 
   const faqs = (d.local_faqs || []).map((f, i) => `
 			<details class="fsd-faq"${i === 0 ? ' open' : ''}>
@@ -379,24 +359,9 @@ function renderDealer(d) {
 	</div>
 </section>
 
-${projects || highlights || dealerLinks.length ? `<section class="fsd-section" id="projects">
-	<div class="fsd-wrap">
-		<h2>Projects &amp; Work</h2>
-		${projects ? `<div class="fsd-gallery">${projects}
-		</div>` : ''}
-		${highlights ? `<ul class="fsd-highlights">${highlights}</ul>` : ''}
-		${dealerLinks.length ? `<p>See more from this dealer: ${dealerLinks.map((l) => ext(l.url, l.label)).join(' &middot; ')}</p>` : ''}
-		<p class="fsd-muted">See Flotation Systems dock styles in our <a href="${pre}flotation-systems-galleries/">dock galleries</a>.</p>
-	</div>
-</section>` : ''}
 
 <section class="fsd-section fsd-alt" id="reviews-faqs">
-	<div class="fsd-wrap fsd-two-col">
-		${reviews ? `<div>
-			<h2>What Customers Say</h2>
-			<ul class="fsd-review-summary">${reviews}
-			</ul>
-		</div>` : ''}
+	<div class="fsd-wrap">
 		${faqs ? `<div>
 			<h2>Local Dock FAQs</h2>${faqs}
 		</div>` : ''}

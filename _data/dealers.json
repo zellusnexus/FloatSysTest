@@ -1,5 +1,5 @@
 {
-  "_comment": "Dealer data model for the /dealers/ hub-and-spoke directory. Edit this file, then run `node tools/build-dealers.mjs`. Every dealer appears on the State Hub of each state in states_served. Only dealers with \"profile\": true get their own /dealers/<slug>/ page, so thin listings never become doorway pages. Fields listed in _needs_verification are seed values that must be confirmed with the dealer before launch (the build warns, and --strict fails, while any remain). Every dealer has \"profile\": true. Data source: flotation-systems-dealer-info-list.xlsx (reviewed 2026-12-08/09); counties_inferred marks county lists inferred from the lakes served. dealer_permit_help is filled only where the company itself says it handles permits. review_summary entries describe public ratings or testimonials as of the review date; they are shown as text, never as review schema.",
+  "_comment": "Dealer data model for the /dealers/ hub-and-spoke directory. Edit this file, then run `node tools/build-dealers.mjs`. Every dealer appears on the State Hub of each state in states_served. Only dealers with \"profile\": true get their own /dealers/<slug>/ page, so thin listings never become doorway pages. Fields listed in _needs_verification are seed values that must be confirmed with the dealer before launch (the build warns, and --strict fails, while any remain). Every dealer has \"profile\": true. Data source: flotation-systems-dealer-info-list.xlsx (reviewed 2026-12-08/09); counties_inferred marks county lists inferred from the lakes served. dealer_permit_help is filled only where the company itself says it handles permits.",
   "dealers": [
     {
       "dealer_name": "Waterfront Solutions, LLC",
@@ -66,11 +66,6 @@
           "url": "https://www.sam.usace.army.mil/Missions/Regulatory/Source-Book/Alabama-General-Permits/"
         }
       ],
-      "project_highlights": [
-        "Marina work at Sunset Marina in Brandon, Mississippi (shown in public company posts)."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on the Black Warrior River?",
@@ -171,11 +166,6 @@
           "url": "https://www.sam.usace.army.mil/portals/46/docs/recreation/wfg/docs/wfg_shoreline_management_plan.pdf"
         }
       ],
-      "project_highlights": [
-        "Wood piling docks and waterfront projects around Eufaula (company website gallery)."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Can I build a private dock anywhere on Lake Eufaula?",
@@ -287,11 +277,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [
-        "Completed dock build in Florence, Alabama, posted on the company Facebook page in November 2026."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit to build a dock on Wheeler Lake and Wilson Lake?",
@@ -315,8 +300,7 @@
       "last_reviewed": "2026-12-09",
       "_needs_verification": [
         "permit drawing / application help (claimed in prototype, not confirmed)",
-        "Marion County, TN coverage inferred",
-        "verified reviews"
+        "Marion County, TN coverage inferred"
       ]
     },
     {
@@ -380,14 +364,6 @@
         {
           "label": "PG&E: Watershed land leases and licenses FAQ",
           "url": "https://www.pge.com/assets/pge/docs/about/land-use-and-sales/Watershed-lands-leases-licences-faq.pdf"
-        }
-      ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "84% recommend from 5 Facebook reviews (December 2026).",
-          "url": "https://www.facebook.com/p/Dock-Pro-USA-100065040189121/"
         }
       ],
       "local_faqs": [
@@ -468,9 +444,6 @@
           "url": "https://www.countyofmonterey.gov/government/government-links/water-resources-agency/programs/boat-docks"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Who issues dock permits on Lake Nacimiento?",
@@ -600,11 +573,6 @@
           "url": "https://www.georgiapower.com/our-impact/lakes-rivers/shoreline-management.html"
         }
       ],
-      "project_highlights": [
-        "Single-slip gable-roof dock installation in Hayesville, North Carolina (company Facebook post)."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "How do aluminum docks handle the winter drawdown on Lake Chatuge and Lake Hiwassee?",
@@ -710,12 +678,6 @@
           "url": "https://www.georgiapower.com/our-impact/lakes-rivers/shoreline-management.html"
         }
       ],
-      "project_highlights": [
-        "Dock float replacement on Lake Jackson, Georgia (October 2026).",
-        "Waterfront project using a repurposed suspension bridge (November 2026)."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on West Point Lake?",
@@ -837,16 +799,6 @@
           "url": "https://dnr.illinois.gov/waterresources/permitprograms.html"
         }
       ],
-      "project_highlights": [
-        "Shoreline work, permanent and floating docks, excavation, retaining walls and decks (company service-page photos)."
-      ],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "Google reviews shown on Birdeye mention lift work and shoreline repairs.",
-          "url": "https://reviews.birdeye.com/rock-n-shoreline-167664103016352"
-        }
-      ],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on Governor Bond Lake?",
@@ -954,11 +906,6 @@
           "url": "https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Programs/WRD/Inland-Lakes-and-Streams/Docks-Boat-Hoists-Swim-Raft-Handout.pdf"
         }
       ],
-      "project_highlights": [
-        "Before-and-after dock replacement photos on the McCoy Marine docks page."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock in Michigan?",
@@ -1063,12 +1010,6 @@
           "url": "https://www.wichita.gov/DocumentCenter/View/11074/Volume-3-99---Appendix-G---Construction-Plan-Checklist-PDF"
         }
       ],
-      "project_highlights": [
-        "Refurbished dock and beachfront examples (company website).",
-        "Custom dock project outside Emporia, Kansas (company Facebook)."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on a private lake near Wichita?",
@@ -1214,16 +1155,6 @@
           "url": "https://publibrary.sec.usace.army.mil/api/download?filename=25-RGP-01+for+Website.pdf&id=f9085c42-f7ac-4658-bde1-e6e803573b3c&preview=true&token="
         }
       ],
-      "project_highlights": [
-        "Lake Hickman dock in Lexington with powder coating, WearDeck decking and stabilizers (company website)."
-      ],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "Website testimonials praise reliability, communication and design help.",
-          "url": "https://www.kydocks.com/"
-        }
-      ],
       "local_faqs": [
         {
           "question": "Do I need a permit for a floating dock on Herrington Lake?",
@@ -1344,12 +1275,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [
-        "Lake Barkley dock installation video (July 2024).",
-        "Dock photos and reels on the company Facebook page."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Who approves docks on Kentucky Lake and Lake Barkley?",
@@ -1450,9 +1375,6 @@
           "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Who approves docks on Lake James?",
@@ -1556,16 +1478,6 @@
           "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
         }
       ],
-      "project_highlights": [
-        "Stationary dock for the Mills family (company Facebook, November 2026)."
-      ],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "4.5 stars from 32 Google reviews, shown on Birdeye (December 2026).",
-          "url": "https://reviews.birdeye.com/jarman-piers-construction-147133371209358"
-        }
-      ],
       "local_faqs": [
         {
           "question": "Who issues dock permits on High Rock Lake and Badin Lake?",
@@ -1657,16 +1569,6 @@
         {
           "label": "Duke Energy: Lake permits and shoreline activities",
           "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
-        }
-      ],
-      "project_highlights": [
-        "Before-and-after and gallery sections on the 760 Docks website."
-      ],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "5.0 out of 5 from 4 Facebook reviews (December 2026).",
-          "url": ""
         }
       ],
       "local_faqs": [
@@ -1793,16 +1695,6 @@
           "url": "https://www.hendersoncountync.gov/permitcenter"
         }
       ],
-      "project_highlights": [
-        "Marina renovation for the Town of Lake Lure."
-      ],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "100% recommend from 9 Facebook reviews (December 2026), plus a Town of Lake Lure testimonial about the marina renovation.",
-          "url": "https://www.csdb.builders/about/testimonials"
-        }
-      ],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on Lake Lure?",
@@ -1813,12 +1705,7 @@
           "answer": "Lake Greenwood docks need a Greenwood County Lake Management or Dock Repair permit. On Lake Bowen, new or replacement docks need Spartanburg Water approval."
         }
       ],
-      "links": [
-        {
-          "label": "CSDB testimonials",
-          "url": "https://www.csdb.builders/about/testimonials"
-        }
-      ],
+      "links": [],
       "last_reviewed": "2026-12-09",
       "_needs_verification": [
         "dock configurations and dock permitting support not established",
@@ -1914,12 +1801,6 @@
           "url": "https://www.mecklenburgva.com/DocumentCenter/View/1233/Mecklenburg-Zoning-Ordinance-FINAL-10-13-2026#page=149"
         }
       ],
-      "project_highlights": [
-        "Accessible dock built for veterans (company website).",
-        "Aluminum gangway examples (company website)."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on Kerr Lake (Buggs Island Lake)?",
@@ -2033,9 +1914,6 @@
           "url": "https://www.swf.usace.army.mil/Missions/Regulatory/Permitting/"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on my private pond?",
@@ -2145,16 +2023,6 @@
           "url": "https://www.sas.usace.army.mil/About/Divisions-and-Offices/Operations-Division/Hartwell-Dam-and-Lake/Shoreline-Management/Hartwell-Permits/"
         }
       ],
-      "project_highlights": [
-        "Project photo gallery on the company website."
-      ],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "Website testimonials mention clear communication, fair pricing, dock restoration, lift repositioning and steps.",
-          "url": "https://legacydockrepair.com/"
-        }
-      ],
       "local_faqs": [
         {
           "question": "Can Legacy Dock Repair fix my existing aluminum dock?",
@@ -2243,9 +2111,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit to build a dock on Cherokee Lake and Norris Lake?",
@@ -2335,9 +2200,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit to build a dock on Boone Lake, Watauga Lake or South Holston Lake?",
@@ -2474,11 +2336,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [
-        "Dock project posts and photos on the company Facebook page."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit for a dock on Old Hickory Lake?",
@@ -2583,11 +2440,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [
-        "Custom build and repair photos on the company Facebook page, including a custom project posted in November 2026."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Will Drift Line help with my Watts Bar dock permit?",
@@ -2673,9 +2525,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Do I need a permit to build a dock on Douglas Lake?",
@@ -2774,13 +2623,6 @@
           "url": "https://www.lrd.usace.army.mil/Missions/Recreation/Display/Article/3640529/center-hill-lake/"
         }
       ],
-      "project_highlights": [
-        "Gable-roof dock on Center Hill Lake (company Facebook, 2020).",
-        "Double-slip gable-roof dock (company Facebook, 2020).",
-        "Dock on the Caney Fork River (company Facebook, 2020)."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Can I build a new private dock on Center Hill Lake?",
@@ -2886,16 +2728,6 @@
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
         }
       ],
-      "project_highlights": [
-        "Our Work gallery of completed projects on the company website."
-      ],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "Website testimonials praise professionalism, build quality and follow-through.",
-          "url": "https://www.winchesterboatdocks.com/"
-        }
-      ],
       "local_faqs": [
         {
           "question": "Do I need a TVA permit for a dock on Tims Ford Lake?",
@@ -2994,14 +2826,6 @@
         {
           "label": "TVA: Section 26a jurisdiction",
           "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
-        }
-      ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [
-        {
-          "text": "100% recommend from 5 Facebook reviews (December 2026).",
-          "url": ""
         }
       ],
       "local_faqs": [
@@ -3117,11 +2941,6 @@
           "url": "https://www.fortworthtexas.gov/departments/property-management/real-estate-division/lake-worth-lease-management-section/lake-worth-construction-permit"
         }
       ],
-      "project_highlights": [
-        "Previous Jobs and Gallery sections on the company website."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "What permit do I need for a dock on Eagle Mountain Lake?",
@@ -3208,9 +3027,6 @@
           "url": "https://brazos.org/about-us/reservoirs/lake-limestone/lake-regulations"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "What permit do I need for a dock on Lake Limestone?",
@@ -3292,17 +3108,6 @@
           "url": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/palo_pinto/index.phtml"
         }
       ],
-      "project_highlights": [],
-      "local_projects": [
-        {
-          "image_url": "images/dealer/Caleb-Burke-Triple-Slip-GR.jpg",
-          "alt_text": "Triple-slip gable-roof aluminum boat dock built by FS Texas",
-          "lake_name": "Texas",
-          "dock_style": "Triple-Slip Gable Roof",
-          "caption": "Triple-slip gable-roof dock by FS Texas."
-        }
-      ],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "Who approves docks on Lake Palo Pinto?",
@@ -3414,11 +3219,6 @@
           "url": "https://gainesville.tx.us/DocumentCenter/View/3606"
         }
       ],
-      "project_highlights": [
-        "Completed Voth installations shown on the company dock construction page."
-      ],
-      "local_projects": [],
-      "review_summary": [],
       "local_faqs": [
         {
           "question": "What do I need to build a dock on Moss Lake?",

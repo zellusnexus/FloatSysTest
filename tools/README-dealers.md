@@ -6,7 +6,7 @@
 | State hubs | `/dealers/<state-slug>/` | `_data/states.json` + every dealer whose `states_served` includes the state |
 | Dealer profiles | `/dealers/<dealer-slug>/` | dealers in `_data/dealers.json` with `"profile": true` |
 
-A multi-state dealer has one profile page, linked from each of its state hubs. Dealers without `"profile": true` are listed on hubs but get no page, so thin listings never become doorway pages. Give a dealer a profile once it has unique shoreline notes, projects and FAQs.
+A multi-state dealer has one profile page, linked from each of its state hubs. Dealers without `"profile": true` are listed on hubs but get no page, so thin listings never become doorway pages. Give a dealer a profile once it has unique shoreline notes, permit details and FAQs.
 
 ## Workflow
 

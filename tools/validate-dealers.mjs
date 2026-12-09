@@ -82,13 +82,11 @@ for (const p of pages) {
     ok(/<h1>Aluminum Boat Docks on .+ \| .+<\/h1>/.test(html), `${p.rel}: H1 pattern`);
     ok(html.includes('class="fsd-quote-embed"') && html.includes('form_embed.js'), `${p.rel}: quote form embed present`);
     ok(/href="tel:\+1\d{10}"/.test(html), `${p.rel}: click-to-call link`);
-    // The projects section is optional (only shown when the dealer has documented work).
-    const order = ['fsd-breadcrumbs', 'fsd-hero', 'id="territory"', 'id="local-expertise"', 'id="projects"', 'id="reviews-faqs"', 'id="quote"']
-      .map((k) => html.indexOf(k)).filter((v, i) => v > 0 || i !== 4);
+    const order = ['fsd-breadcrumbs', 'fsd-hero', 'id="territory"', 'id="local-expertise"', 'id="reviews-faqs"', 'id="quote"'].map((k) => html.indexOf(k));
     ok(order.every((v, i) => v > 0 && (i === 0 || v > order[i - 1])), `${p.rel}: sections in the required order`);
     ok(html.includes('Local Permit Requirements') && html.includes(d.permit_requirements.slice(0, 40)), `${p.rel}: local permit requirements shown`);
     for (const s of d.permit_sources || []) ok(html.includes(`href="${s.url.replace(/&/g, '&amp;')}"`), `${p.rel}: permit source linked (${s.label})`);
-    ok(!/fsd-sample-flag|Sample review/.test(html), `${p.rel}: no sample reviews`);
+    ok(!/fsd-sample-flag|Sample review|id="projects"/.test(html), `${p.rel}: no sample reviews or projects section`);
   }
   if (p.kind === 'state') {
     ok(nodes.some((n) => types(n).includes('CollectionPage')), `${p.rel}: CollectionPage`);
