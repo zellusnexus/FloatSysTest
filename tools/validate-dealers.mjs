@@ -44,7 +44,7 @@ for (const p of pages) {
   // Head tags
   const canon = [...html.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map((m) => m[1]);
   ok(canon.length === 1 && canon[0] === p.url, `${p.rel}: one self-referencing canonical (${canon.join(', ')})`);
-  const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
+  const title = ((html.match(/<title>([^<]*)<\/title>/) || [])[1] || '').replace(/&amp;/g, '&').replace(/&quot;/g, '"'); // count characters, not entities
   ok(title.length > 0 && title.length <= 65, `${p.rel}: title 1-65 chars (${title.length}: "${title}")`);
   ok(/<meta name="description" content="[^"]{50,170}">/.test(html), `${p.rel}: meta description 50-170 chars`);
   ok(!/noindex/.test(html), `${p.rel}: indexable`);
@@ -66,7 +66,7 @@ for (const p of pages) {
       ok(biz.url === p.url, `${p.rel}: schema url = canonical`);
       ok(d.phone ? /^\+1-\d{3}-\d{3}-\d{4}$/.test(biz.telephone || '') : !biz.telephone, `${p.rel}: telephone (${biz.telephone || 'omitted; no dealer phone'})`);
       const a = biz.address || {};
-      ok(types(a).includes('PostalAddress') && a.addressLocality && a.addressRegion && a.postalCode && a.addressCountry, `${p.rel}: PostalAddress complete`);
+      ok(types(a).includes('PostalAddress') && a.addressLocality && a.addressRegion && a.addressCountry && (!d.zip || a.postalCode === d.zip), `${p.rel}: PostalAddress complete`);
       ok(types(biz.geo || {}).includes('GeoCoordinates') && typeof biz.geo.latitude === 'number' && typeof biz.geo.longitude === 'number', `${p.rel}: GeoCoordinates`);
       const areaNames = (biz.areaServed || []).map((x) => x.name);
       const expected = [...(d.counties_served || []), ...(d.exclusive_lakes || []), ...(d.non_exclusive_lakes || [])];
@@ -79,11 +79,16 @@ for (const p of pages) {
       for (const f of d.local_faqs) ok(html.includes(`<summary>${f.question.replace(/&/g, '&amp;')}</summary>`), `${p.rel}: FAQ "${f.question.slice(0, 40)}..." visible on page`);
     } else ok(!faq, `${p.rel}: no FAQPage without FAQs`);
     ok(nodes.some((n) => types(n).includes('BreadcrumbList')), `${p.rel}: BreadcrumbList`);
-    ok(/<h1>Aluminum Boat Dock Builder for .+ \| .+<\/h1>/.test(html), `${p.rel}: H1 pattern`);
+    ok(/<h1>Aluminum Boat Docks on .+ \| .+<\/h1>/.test(html), `${p.rel}: H1 pattern`);
     ok(html.includes('class="fsd-quote-embed"') && html.includes('form_embed.js'), `${p.rel}: quote form embed present`);
     ok(/href="tel:\+1\d{10}"/.test(html), `${p.rel}: click-to-call link`);
-    const order = ['fsd-breadcrumbs', 'fsd-hero', 'id="territory"', 'id="local-expertise"', 'id="projects"', 'id="reviews-faqs"', 'id="quote"'].map((k) => html.indexOf(k));
+    // The projects section is optional (only shown when the dealer has documented work).
+    const order = ['fsd-breadcrumbs', 'fsd-hero', 'id="territory"', 'id="local-expertise"', 'id="projects"', 'id="reviews-faqs"', 'id="quote"']
+      .map((k) => html.indexOf(k)).filter((v, i) => v > 0 || i !== 4);
     ok(order.every((v, i) => v > 0 && (i === 0 || v > order[i - 1])), `${p.rel}: sections in the required order`);
+    ok(html.includes('Local Permit Requirements') && html.includes(d.permit_requirements.slice(0, 40)), `${p.rel}: local permit requirements shown`);
+    for (const s of d.permit_sources || []) ok(html.includes(`href="${s.url.replace(/&/g, '&amp;')}"`), `${p.rel}: permit source linked (${s.label})`);
+    ok(!/fsd-sample-flag|Sample review/.test(html), `${p.rel}: no sample reviews`);
   }
   if (p.kind === 'state') {
     ok(nodes.some((n) => types(n).includes('CollectionPage')), `${p.rel}: CollectionPage`);

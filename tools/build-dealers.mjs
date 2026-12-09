@@ -65,12 +65,14 @@ for (const d of dealers) {
   for (const s of d.states_served || []) if (!stateBySlug.has(s)) fail(`${d.dealer_name}: states_served has unknown state "${s}"`);
   if (!d.states_served?.includes(d.state)) fail(`${d.dealer_name}: base state "${d.state}" must be in states_served`);
   if (!d.profile) continue;
-  for (const f of ['city', 'zip', 'primary_region', 'shoreline_notes', 'geo_coordinates']) if (!d[f]) fail(`${d.dealer_name}: profile dealer needs ${f}`);
+  for (const f of ['city', 'primary_region', 'summary', 'shoreline_notes', 'geo_coordinates']) if (!d[f]) fail(`${d.dealer_name}: profile dealer needs ${f}`);
+  if (!d.zip) warn(`${d.dealer_name}: no zip; schema PostalAddress has city/state only`);
   if (!d.exclusive_lakes?.length && !d.non_exclusive_lakes?.length) fail(`${d.dealer_name}: profile dealer needs at least one lake`);
   if (!d.phone) warn(`${d.dealer_name}: no phone; the call button falls back to Flotation Systems (${FSI_PHONE}) and telephone is left out of the schema`);
   if (!d.street_address) warn(`${d.dealer_name}: no street_address; schema PostalAddress has city/state/zip only`);
   const projects = d.local_projects || [];
-  if (projects.length < 3 || projects.length > 5) warn(`${d.dealer_name}: ${projects.length} local_projects (template expects 3-5)`);
+  if (projects.length > 5) warn(`${d.dealer_name}: ${projects.length} local_projects (only the first 5 are shown)`);
+  if (d.photo && !fs.existsSync(path.join(ROOT, d.photo.src))) fail(`${d.dealer_name}: photo not found: ${d.photo.src}`);
   for (const p of projects) {
     if (!fs.existsSync(path.join(ROOT, p.image_url))) fail(`${d.dealer_name}: project image not found: ${p.image_url}`);
     if (!p.alt_text) fail(`${d.dealer_name}: project image ${p.image_url} needs alt_text`);
@@ -139,7 +141,7 @@ ${geo ? `	<meta name="geo.region" content="US-${geo.region}">
 	<link rel="stylesheet" href="${pre}css/mainsub.css" type="text/css">
 	<link rel="stylesheet" href="${pre}css/menuham.css" type="text/css">
 	<link rel="stylesheet" href="${pre}css/fs-additions.css?20261118" type="text/css">
-	<link rel="stylesheet" href="${pre}css/dealers.css?20261207" type="text/css">
+	<link rel="stylesheet" href="${pre}css/dealers.css?20261209" type="text/css">
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato|Roboto+Condensed&display=swap">
 	<link rel="stylesheet" href="${pre}css/flexslidersub.css" type="text/css">
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Muli:wght@300;500;700&display=swap">
@@ -168,13 +170,14 @@ const breadcrumbLd = (items) => ({
   itemListElement: items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })),
 });
 
-// Title: "Aluminum Boat Dock Builder in [Lakes or City, ST] | [Dealer]", trimmed to fit.
+// Title: "Aluminum Boat Docks on [Lakes] | [Dealer]" (or "in [City, ST]"), trimmed to fit.
+const decode = (s = '') => String(s).replace(/&ndash;/g, '\u2013').replace(/&amp;/g, '&');
 function dealerTitle(d, st) {
   if (d.seo_title) return d.seo_title;
-  const places = [d.primary_region, `${d.city}, ${st.abbr}`];
+  const places = [`on ${decode(d.primary_region)}`, `in ${d.city}, ${st.abbr}`];
   const names = [d.dealer_name, d.short_name].filter(Boolean);
   const options = [];
-  for (const n of names) for (const p of places) options.push(`Aluminum Boat Dock Builder in ${p} | ${n}`);
+  for (const p of places) for (const n of names) options.push(`Aluminum Boat Docks ${p} | ${n}`);
   const fit = options.find((t) => t.length <= TITLE_MAX);
   if (fit) return fit;
   const shortest = options.sort((a, b) => a.length - b.length)[0];
@@ -188,6 +191,9 @@ function dealerDescription(d) {
   const st = stateBySlug.get(d.state);
   const where = `${d.city}, ${st.abbr}`;
   const options = [
+    `${decode(d.summary)} Based in ${where}. Request a free quote.`,
+    `${decode(d.summary)} Request a free dock quote.`,
+    decode(d.summary),
     `${d.dealer_name} builds Flotation Systems aluminum boat docks on ${listJoin(lakes)}. Based in ${where}. Request a free dock quote today.`,
     `${d.dealer_name} builds aluminum boat docks on ${listJoin(lakes)}. Based in ${where}. Request a free dock quote today.`,
     `${d.dealer_name} builds aluminum boat docks on ${listJoin(lakes)}. Request a free dock quote today.`,
@@ -210,12 +216,14 @@ function renderDealer(d) {
   const allLakes = [...exclusive, ...additional];
   const { lat, lng } = d.geo_coordinates;
   const phone = d.phone || FSI_PHONE;
+  const morePhones = d.phone ? (d.additional_phones || []) : [];
   const crumbs = [
     { name: 'Home', href: pre, url: `${SITE}/` },
     { name: 'Find a Dealer', href: `${pre}${HUB_DIR}/`, url: HUB_URL },
     { name: st.name, href: `../${st.slug}/`, url: stateUrl(st) },
     { name: d.dealer_name, url: canonical },
   ];
+  const fmtTel = (p) => '+1-' + p.replace(/\D/g, '').replace(/^(\d{3})(\d{3})(\d{4})$/, '$1-$2-$3');
 
   // ----- JSON-LD -----
   const address = {
@@ -223,16 +231,18 @@ function renderDealer(d) {
     ...(d.street_address ? { streetAddress: d.street_address } : {}),
     addressLocality: d.city,
     addressRegion: st.abbr,
-    postalCode: d.zip,
+    ...(d.zip ? { postalCode: d.zip } : {}),
     addressCountry: 'US',
   };
+  const sameAs = [d.website, ...(d.links || []).map((l) => l.url).filter((u) => /facebook\.com/.test(u))].filter(Boolean);
   const business = {
     '@type': 'HomeAndConstructionBusiness',
     '@id': `${canonical}#business`,
     name: d.dealer_name,
+    ...(d.aka?.length ? { alternateName: d.aka } : {}),
     url: canonical,
     description,
-    ...(d.phone ? { telephone: '+1-' + d.phone.replace(/\D/g, '').replace(/^(\d{3})(\d{3})(\d{4})$/, '$1-$2-$3') } : {}),
+    ...(d.phone ? { telephone: fmtTel(d.phone) } : {}),
     address,
     geo: { '@type': 'GeoCoordinates', latitude: lat, longitude: lng },
     areaServed: [
@@ -240,7 +250,7 @@ function renderDealer(d) {
       ...allLakes.map((name) => ({ '@type': 'LakeBodyOfWater', name })),
     ],
     ...(d.local_projects?.length ? { image: d.local_projects.map((p) => `${SITE}/${encodeURI(p.image_url)}`) } : {}),
-    ...(d.website ? { sameAs: [d.website] } : {}),
+    ...(sameAs.length ? { sameAs } : {}),
     knowsAbout: ['Aluminum boat docks', 'Floating boat docks', 'Fixed boat docks', 'Boat dock permitting'],
     parentOrganization: PARENT_ORG,
   };
@@ -258,27 +268,28 @@ function renderDealer(d) {
   const tagList = (items, cls) => items.length
     ? `<ul class="fsd-tags ${cls}">${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`
     : '<p class="fsd-muted">None listed.</p>';
+  const ext = (url, text) => `<a href="${esc(url)}" rel="noopener" target="_blank">${esc(text)}</a>`;
   const otherStates = d.states_served.filter((s) => s !== d.state).map((s) => stateBySlug.get(s));
   const servedLinks = d.states_served.map((s) => stateBySlug.get(s))
     .map((s) => `<a href="../${s.slug}/">${esc(s.name)} dealers</a>`).join(' &middot; ');
   const bbox = [lng - 0.35, lat - 0.22, lng + 0.35, lat + 0.22].map((n) => n.toFixed(4)).join('%2C');
   const mapSrc = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&amp;layer=mapnik&amp;marker=${lat}%2C${lng}`;
   const mapLink = `https://www.openstreetmap.org/?mlat=${lat}&amp;mlon=${lng}#map=11/${lat}/${lng}`;
+  const reviewed = d.last_reviewed ? new Date(`${d.last_reviewed}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
 
   const projects = (d.local_projects || []).slice(0, 5).map((p) => `
 			<figure class="fsd-project">
 				<img src="${pre}${encodeURI(p.image_url)}" alt="${esc(p.alt_text)}" loading="lazy" width="600" height="400">
 				<figcaption><strong>${esc(p.dock_style)} &middot; ${esc(p.lake_name)}</strong><br>${esc(p.caption)}</figcaption>
 			</figure>`).join('');
+  const highlights = (d.project_highlights || []).map((h) => `<li>${esc(h)}</li>`).join('');
+  const dealerLinks = [
+    ...(d.website ? [{ label: `${d.short_name || d.dealer_name} website`, url: d.website }] : []),
+    ...(d.links || []),
+  ];
 
-  const stars = (n) => `<span class="fsd-stars" aria-label="${n} out of 5 stars">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</span>`;
-  const reviews = (d.reviews || []).map((r) => `
-			<blockquote class="fsd-review${r.placeholder ? ' fsd-review-sample' : ''}">
-				${r.placeholder ? '<span class="fsd-sample-flag">Sample review &ndash; replace before launch</span>' : ''}
-				${stars(r.rating)}
-				<p>&ldquo;${esc(r.quote)}&rdquo;</p>
-				<footer>&mdash; ${esc(r.author)}, ${esc(r.location)}</footer>
-			</blockquote>`).join('');
+  const reviews = (d.review_summary || []).map((r) => `
+			<li>${esc(r.text)}${r.url ? ` <span class="fsd-muted">(${ext(r.url, 'source')})</span>` : ''}</li>`).join('');
 
   const faqs = (d.local_faqs || []).map((f, i) => `
 			<details class="fsd-faq"${i === 0 ? ' open' : ''}>
@@ -286,27 +297,37 @@ function renderDealer(d) {
 				<p>${esc(f.answer)}</p>
 			</details>`).join('');
 
+  const services = [
+    d.core_services?.length ? `<h3>Services</h3>${tagList(d.core_services, 'fsd-tags-primary')}` : '',
+    d.products?.length ? `<h3>Products &amp; Dock Types</h3>${tagList(d.products, '')}` : '',
+    d.site_planning?.length ? `<h3>Site Planning</h3>${tagList(d.site_planning, 'fsd-tags-muted')}` : '',
+  ].join('\n\t\t\t');
+
   const others = dealersIn(d.state).filter((o) => o.slug !== d.slug);
 
   const body = `
 <section class="fsd-hero">
 	<div class="fsd-wrap fsd-hero-grid">
 		<div>
-			<p class="fsd-eyebrow">Authorized Flotation Systems Dealer</p>
-			<h1>Aluminum Boat Dock Builder for ${esc(d.primary_region)} | ${esc(d.dealer_name)}</h1>
-			<p class="fsd-lede">${esc(d.dealer_name)} designs, permits and installs Flotation Systems aluminum boat docks on ${esc(listJoin(allLakes.slice(0, 4)))}${allLakes.length > 4 ? ' and other nearby waters' : ''}.</p>
+			<p class="fsd-eyebrow">Flotation Systems Dealer</p>
+			<h1>Aluminum Boat Docks on ${esc(d.primary_region)} | ${esc(d.dealer_name)}</h1>
+			<p class="fsd-lede">${esc(d.summary)}</p>
 			<div class="fsd-ctas">
 				<a class="fsd-btn" href="#quote" data-dealer="${esc(d.slug)}">Request a Free Dock Quote</a>
 				<a class="fsd-btn fsd-btn-alt" href="${telHref(phone)}">Call ${esc(phone)}</a>
 			</div>
 		</div>
 		<address class="fsd-nap">
+			${d.photo ? `<img class="fsd-nap-photo" src="${pre}${encodeURI(d.photo.src)}" alt="${esc(d.photo.alt)}" width="120" height="120" loading="lazy">` : ''}
 			<strong class="fsd-nap-name">${esc(d.dealer_name)}</strong>
+			${d.aka?.length ? `<span class="fsd-muted">Also known as ${esc(listJoin(d.aka))}</span>` : ''}
+			${d.contact_name ? `<span>Contact: ${esc(d.contact_name)}</span>` : ''}
 			${d.street_address ? `<span>${esc(d.street_address)}</span>` : ''}
-			<span>${esc(d.city)}, ${esc(st.abbr)} ${esc(d.zip)}</span>
+			<span>${esc(d.city)}, ${esc(st.abbr)}${d.zip ? ` ${esc(d.zip)}` : ''}</span>
 			<a class="fsd-nap-phone" href="${telHref(phone)}">${esc(phone)}</a>
+			${morePhones.map((p) => `<a href="${telHref(p.number)}">${esc(p.number)}${p.label ? ` (${esc(p.label)})` : ''}</a>`).join('\n\t\t\t')}
 			${d.phone ? '' : '<span class="fsd-muted">Calls are routed through Flotation Systems</span>'}
-			${d.website ? `<a href="${esc(d.website)}" rel="noopener">Dealer website</a>` : ''}
+			${d.website ? `<a href="${esc(d.website)}" rel="noopener" target="_blank">Dealer website</a>` : ''}
 			<span class="fsd-muted">Serves: ${servedLinks}</span>
 		</address>
 	</div>
@@ -317,12 +338,14 @@ function renderDealer(d) {
 		<h2>Territory &amp; Waterways Served</h2>
 		<div class="fsd-territory">
 			<div class="fsd-territory-lists">
-				<h3>Exclusive Lakes</h3>
+				<h3>${d.exclusive ? 'Exclusive Territory' : 'Primary Lakes &amp; Waterways'}</h3>
 				${tagList(exclusive, 'fsd-tags-primary')}
-				<h3>Additional Waterways</h3>
-				${tagList(additional, '')}
+				${additional.length ? `<h3>Additional Waterways</h3>
+				${tagList(additional, '')}` : ''}
+				${d.other_service_areas ? `<p>${d.other_service_areas}</p>` : ''}
 				<h3>Counties Served</h3>
 				${tagList(counties, 'fsd-tags-muted')}
+				${d.counties_inferred ? '<p class="fsd-muted">Counties are based on the lakes this dealer serves. Confirm that your address is in the service area when you request a quote.</p>' : ''}
 				${otherStates.length ? `<p class="fsd-muted">This dealer also serves ${otherStates.map((s) => `<a href="../${s.slug}/">${esc(s.name)}</a>`).join(' and ')}. Its one profile page covers every state it serves.</p>` : ''}
 			</div>
 			<div class="fsd-map">
@@ -330,6 +353,9 @@ function renderDealer(d) {
 				<a href="${mapLink}" rel="noopener">View larger map</a>
 			</div>
 		</div>
+		${services ? `<div class="fsd-services">
+			${services}
+		</div>` : ''}
 	</div>
 </section>
 
@@ -343,23 +369,35 @@ function renderDealer(d) {
 		<div class="fsd-richtext">
 			${d.shoreline_notes}
 		</div>
+		<div class="fsd-permit-box">
+			<h3>Local Permit Requirements</h3>
+			<p>${d.permit_requirements}</p>
+			<p><strong>Permit help from this dealer:</strong> ${d.dealer_permit_help ? esc(d.dealer_permit_help) : `Ask ${esc(d.short_name || d.dealer_name)} whether it prepares or submits permit applications for your project.`}</p>
+			${d.permit_sources?.length ? `<h4>Official sources</h4>
+			<ul class="fsd-sources">${d.permit_sources.map((s) => `<li>${ext(s.url, s.label)}</li>`).join('')}</ul>` : ''}
+			<p class="fsd-muted">Requirements are summarized from the agencies above for the lakes this dealer serves. Rules change and vary by parcel, so confirm with the permitting authority before you build.</p>
+		</div>
 		<p class="fsd-muted">Learn more in our <a href="${pre}blog/waterfront-dock-permits-guide/">dock permit guide</a> and our comparison of <a href="${pre}blog/floating-vs-fixed-aluminum-docks/">floating vs. fixed aluminum docks</a>.</p>
 	</div>
 </section>
 
-${projects ? `<section class="fsd-section" id="projects">
+${projects || highlights || dealerLinks.length ? `<section class="fsd-section" id="projects">
 	<div class="fsd-wrap">
-		<h2>Local Flotation Systems Dock Projects</h2>
-		<div class="fsd-gallery">${projects}
-		</div>
-		<p class="fsd-muted">See more styles in our <a href="${pre}flotation-systems-galleries/">dock galleries</a>.</p>
+		<h2>Projects &amp; Work</h2>
+		${projects ? `<div class="fsd-gallery">${projects}
+		</div>` : ''}
+		${highlights ? `<ul class="fsd-highlights">${highlights}</ul>` : ''}
+		${dealerLinks.length ? `<p>See more from this dealer: ${dealerLinks.map((l) => ext(l.url, l.label)).join(' &middot; ')}</p>` : ''}
+		<p class="fsd-muted">See Flotation Systems dock styles in our <a href="${pre}flotation-systems-galleries/">dock galleries</a>.</p>
 	</div>
 </section>` : ''}
 
 <section class="fsd-section fsd-alt" id="reviews-faqs">
 	<div class="fsd-wrap fsd-two-col">
 		${reviews ? `<div>
-			<h2>Homeowner Reviews</h2>${reviews}
+			<h2>What Customers Say</h2>
+			<ul class="fsd-review-summary">${reviews}
+			</ul>
 		</div>` : ''}
 		${faqs ? `<div>
 			<h2>Local Dock FAQs</h2>${faqs}
@@ -374,13 +412,15 @@ ${projects ? `<section class="fsd-section" id="projects">
 		<div class="fsd-quote-embed">
 			${quoteEmbed}
 		</div>
+		${reviewed ? `<p class="fsd-muted">Dealer information last reviewed ${reviewed}. Contact the dealer to confirm current services and availability.</p>` : ''}
 	</div>
 </section>
 
 ${others.length ? `<section class="fsd-section fsd-alt">
 	<div class="fsd-wrap">
 		<h2>Other ${esc(st.name)} Dock Dealers</h2>
-		<p>Not on ${esc(listJoin(allLakes.slice(0, 2)))}? See <a href="../${st.slug}/">all ${esc(st.name)} aluminum boat dock dealers</a> or <a href="${pre}${HUB_DIR}/">find a dealer in another state</a>.</p>
+		<ul class="fsd-state-links">${others.map((o) => `<li><a href="../${o.slug}/">${esc(o.dealer_name)}</a></li>`).join('')}</ul>
+		<p>See <a href="../${st.slug}/">all ${esc(st.name)} aluminum boat dock dealers</a> or <a href="${pre}${HUB_DIR}/">find a dealer in another state</a>.</p>
 	</div>
 </section>` : ''}
 `;
@@ -403,6 +443,7 @@ function dealerCard(d, stSlug, pre) {
 					${name}
 					<span class="fsd-dealer-city">Based in ${esc(d.city)}, ${esc(st.abbr)}</span>
 					${territory ? `<span class="fsd-dealer-territory"><strong>Lakes &amp; waterways:</strong> ${territory}</span>` : ''}
+					${d.summary ? `<span class="fsd-dealer-summary">${esc(d.summary)}</span>` : ''}
 					${d.profile ? `<a class="fsd-more" href="${pre}dealers/${d.slug}/">View ${esc(d.dealer_name)} profile &amp; request a quote</a>` : ''}
 				</li>`;
 }
