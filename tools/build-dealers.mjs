@@ -287,9 +287,6 @@ function renderDealer(d) {
     ...(d.links || []),
   ];
 
-  const reviews = (d.review_summary || []).map((r) => `
-			<li>${esc(r.text)}${r.url ? ` <span class="fsd-muted">(${ext(r.url, 'source')})</span>` : ''}</li>`).join('');
-
   const faqs = (d.local_faqs || []).map((f, i) => `
 			<details class="fsd-faq"${i === 0 ? ' open' : ''}>
 				<summary>${esc(f.question)}</summary>
@@ -391,12 +388,7 @@ ${projects || highlights || dealerLinks.length ? `<section class="fsd-section" i
 </section>` : ''}
 
 <section class="fsd-section fsd-alt" id="reviews-faqs">
-	<div class="fsd-wrap fsd-two-col">
-		${reviews ? `<div>
-			<h2>What Customers Say</h2>
-			<ul class="fsd-review-summary">${reviews}
-			</ul>
-		</div>` : ''}
+	<div class="fsd-wrap">
 		${faqs ? `<div>
 			<h2>Local Dock FAQs</h2>${faqs}
 		</div>` : ''}
