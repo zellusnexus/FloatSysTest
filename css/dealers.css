@@ -143,3 +143,19 @@
 	.fsd-gallery { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 	.fsd-two-col { grid-template-columns: 1fr 1fr; }
 }
+
+/* Profile additions: dealer photo, services, permit box, project highlights, review summary */
+.fsd-nap-photo { width: 120px; height: 120px; object-fit: cover; border-radius: 4px; margin-bottom: 6px; }
+.fsd-services { margin-top: 28px; }
+.fsd-services h3:first-child { margin-top: 0; }
+.fsd-permit-box { background: #fff; border: 1px solid var(--fsd-line); border-left: 4px solid var(--fsd-olive); padding: 16px 20px; margin: 0 0 16px; }
+.fsd-permit-box h3 { margin-top: 0; }
+#fsd-main .fsd-permit-box h4 { margin: 14px 0 6px; font-size: 1rem; text-align: left; }
+.fsd-permit-box p { margin: 0 0 .75rem; }
+.fsd-sources { margin: 0 0 12px; padding-left: 20px; font-size: .95rem; }
+.fsd-sources li { margin: 3px 0; overflow-wrap: anywhere; }
+.fsd-highlights { margin: 0 0 16px; padding-left: 20px; }
+.fsd-highlights li { margin: 4px 0; }
+.fsd-review-summary { margin: 0; padding: 0; list-style: none; }
+.fsd-review-summary li { background: #fff; border: 1px solid var(--fsd-line); padding: 12px 14px; margin-bottom: 10px; }
+.fsd-dealer-summary { font-size: .95rem; }

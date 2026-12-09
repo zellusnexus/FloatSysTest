@@ -1,154 +1,3466 @@
 {
-  "_comment": "Dealer data model for the /dealers/ hub-and-spoke directory. Edit this file, then run `node tools/build-dealers.mjs`. Every dealer appears on the State Hub of each state in states_served. Only dealers with \"profile\": true get their own /dealers/<slug>/ page, so thin listings never become doorway pages. Fields listed in _needs_verification are seed values that must be confirmed with the dealer before launch (the build warns, and --strict fails, while any remain). Reviews with \"placeholder\": true render with a visible 'Sample review' label.",
+  "_comment": "Dealer data model for the /dealers/ hub-and-spoke directory. Edit this file, then run `node tools/build-dealers.mjs`. Every dealer appears on the State Hub of each state in states_served. Only dealers with \"profile\": true get their own /dealers/<slug>/ page, so thin listings never become doorway pages. Fields listed in _needs_verification are seed values that must be confirmed with the dealer before launch (the build warns, and --strict fails, while any remain). Every dealer has \"profile\": true. Data source: flotation-systems-dealer-info-list.xlsx (reviewed 2026-12-08/09); counties_inferred marks county lists inferred from the lakes served. dealer_permit_help is filled only where the company itself says it handles permits. review_summary entries describe public ratings or testimonials as of the review date; they are shown as text, never as review schema.",
   "dealers": [
+    {
+      "dealer_name": "Waterfront Solutions, LLC",
+      "short_name": "Waterfront Solutions",
+      "aka": [],
+      "slug": "waterfront-solutions",
+      "profile": true,
+      "contact_name": "Shannon Burnett",
+      "street_address": "20781 Max Vintson Rd",
+      "city": "Northport",
+      "state": "alabama",
+      "zip": "35475",
+      "phone": "(205) 292-8681",
+      "additional_phones": [],
+      "lead_email": "burnettshannon99@gmail.com",
+      "website": "",
+      "states_served": [
+        "alabama"
+      ],
+      "primary_region": "the Black Warrior River",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Black Warrior River"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "Public company posts also show marina work in Mississippi, including Sunset Marina in Brandon.",
+      "counties_served": [
+        "Tuscaloosa County, AL",
+        "Hale County, AL"
+      ],
+      "counties_inferred": false,
+      "territory_by_state": {
+        "alabama": "Tuscaloosa and Hale County; Black Warrior River"
+      },
+      "geo_coordinates": {
+        "lat": 33.229,
+        "lng": -87.5772
+      },
+      "summary": "Waterfront Solutions sells and installs Flotation Systems aluminum boat docks, lifts and seawalls on the Black Warrior River around Tuscaloosa and Hale County.",
+      "core_services": [
+        "Aluminum boat dock sales",
+        "Marine dock installation"
+      ],
+      "products": [
+        "Boat docks",
+        "Waterfront steps",
+        "Boat lifts",
+        "Seawalls"
+      ],
+      "site_planning": [],
+      "shoreline_notes": "<p>The Black Warrior River is part of the Black Warrior&ndash;Tombigbee Waterway, a chain of navigation pools held by U.S. Army Corps of Engineers locks and dams. Pools are managed for barge traffic, so day-to-day levels are fairly steady, but the river can rise quickly after heavy rain upstream. Docks here need anchoring and walkways that allow for high water and for wakes from commercial traffic.</p><p>Waterfront Solutions handles residential and marina waterfront construction in west Alabama and Mississippi, including docks, waterfront steps, boat lifts and seawalls.</p>",
+      "permitting_authorities": [
+        "USACE (Mobile District)"
+      ],
+      "permit_requirements": "On Black Warrior&ndash;Tombigbee waters, docks and other structures in or over Corps project waters need U.S. Army Corps of Engineers (Mobile District) shoreline authorization. Confirm the shoreline allocation and any flowage-easement restrictions for your lot. Minor dock work may qualify for a general permit; other projects need individual review.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "U.S. Army Corps of Engineers, Mobile District: Black Warrior-Tombigbee shoreline permits",
+          "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Black-Warrior-Tombigbee-BWT-Lakes/Shoreline-Permits/"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, Mobile District: Alabama general permits",
+          "url": "https://www.sam.usace.army.mil/Missions/Regulatory/Source-Book/Alabama-General-Permits/"
+        }
+      ],
+      "project_highlights": [
+        "Marina work at Sunset Marina in Brandon, Mississippi (shown in public company posts)."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "photo": {
+        "src": "images/dealer/Dealer-Shannon-Burnett.jpg",
+        "alt": "Shannon Burnett of Waterfront Solutions, LLC"
+      },
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock on the Black Warrior River?",
+          "answer": "Usually, yes. Docks and other structures in or over Black Warrior-Tombigbee project waters need shoreline authorization from the U.S. Army Corps of Engineers, Mobile District. Small projects may qualify for a general permit; others need individual review. Confirm your lot's shoreline allocation and any flowage-easement limits first."
+        },
+        {
+          "question": "Does Waterfront Solutions work outside Tuscaloosa County?",
+          "answer": "Its dealer territory covers Tuscaloosa and Hale County on the Black Warrior River, and public company posts also show marina work in Mississippi. Call Shannon Burnett at (205) 292-8681 to confirm your location."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed",
+        "website not found"
+      ]
+    },
+    {
+      "dealer_name": "Big Water Docks, LLC",
+      "short_name": "Big Water Docks",
+      "aka": [],
+      "slug": "big-water-docks",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "11415 State Highway 10 East",
+      "city": "Shorterville",
+      "state": "alabama",
+      "zip": "36373",
+      "phone": "(334) 441-5069",
+      "additional_phones": [],
+      "lead_email": "Sales@BigWaterDocks.com",
+      "website": "https://bigwaterdocks.com/",
+      "states_served": [
+        "alabama"
+      ],
+      "primary_region": "Lake Eufaula",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Eufaula (Walter F. George Lake)"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "Surrounding Alabama and Georgia communities around Lake Eufaula, plus government marine projects.",
+      "counties_served": [
+        "Barbour County, AL",
+        "Henry County, AL",
+        "Russell County, AL",
+        "Clay County, GA",
+        "Quitman County, GA",
+        "Stewart County, GA",
+        "Chattahoochee County, GA"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "alabama": "Lake Eufaula"
+      },
+      "geo_coordinates": {
+        "lat": 31.561,
+        "lng": -85.104
+      },
+      "summary": "Big Water Docks builds aluminum, steel and wood docks, seawalls and boat lifts on Lake Eufaula for residential, commercial and government clients.",
+      "core_services": [
+        "Dock construction",
+        "Seawalls",
+        "Boat lifts",
+        "Dock and boathouse repair",
+        "Retaining wall repair",
+        "Marine construction"
+      ],
+      "products": [
+        "Aluminum docks",
+        "Wood piling docks",
+        "Steel docks",
+        "IMM Quality fixed lifts",
+        "HydroHoist floating lifts",
+        "Wave Armor ports",
+        "Everlast vinyl seawalls",
+        "Wood and steel seawalls"
+      ],
+      "site_planning": [
+        "Budgeting",
+        "Project coordination",
+        "Installation planning",
+        "Seawall selection for wave exposure"
+      ],
+      "shoreline_notes": "<p>Lake Eufaula, officially Walter F. George Lake, is a U.S. Army Corps of Engineers reservoir on the Chattahoochee River along the Alabama&ndash;Georgia line. It is a big, open lake, and long wind fetches can push waves hard against docks and seawalls, so wave exposure shapes both dock design and the choice of seawall.</p><p>Private docks are considered only along shoreline the Corps has allocated for limited development. Big Water Docks works around Eufaula on residential, commercial and government projects and offers aluminum, wood piling and steel docks with fixed and floating lift options.</p>",
+      "permitting_authorities": [
+        "USACE (Mobile District)"
+      ],
+      "permit_requirements": "Lake Eufaula / Walter F. George: eligible private facilities need a U.S. Army Corps of Engineers shoreline-use permit or license, and private docks are considered only in designated Limited Development areas. Confirm your parcel's shoreline allocation and whether a separate Section 10/404 authorization applies before work starts.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "U.S. Army Corps of Engineers, Mobile District: Walter F. George Lake shoreline management",
+          "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Walter-F-George-Lake-Lake-George-W-Andrews/Shoreline-Management/"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, Mobile District: Walter F. George shoreline management plan",
+          "url": "https://www.sam.usace.army.mil/portals/46/docs/recreation/wfg/docs/wfg_shoreline_management_plan.pdf"
+        }
+      ],
+      "project_highlights": [
+        "Wood piling docks and waterfront projects around Eufaula (company website gallery)."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Can I build a private dock anywhere on Lake Eufaula?",
+          "answer": "No. Lake Eufaula (Walter F. George Lake) is a Corps of Engineers reservoir, and private docks are considered only along shoreline allocated for Limited Development. Eligible docks need a Corps shoreline-use permit or license. Check your lot's allocation before you plan a dock."
+        },
+        {
+          "question": "Does Big Water Docks build seawalls as well as docks?",
+          "answer": "Yes. Big Water Docks installs Everlast vinyl, wood and steel seawalls and helps choose a seawall for your shoreline's wave exposure, along with docks, boat lifts and repairs."
+        }
+      ],
+      "links": [
+        {
+          "label": "Big Water Docks gallery",
+          "url": "https://bigwaterdocks.com/gallery"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "directory lists Abbeville; company address in Shorterville used",
+        "counties inferred from lake footprint"
+      ]
+    },
     {
       "dealer_name": "North AL Marine Construction",
       "short_name": "North AL Marine",
+      "aka": [],
       "slug": "north-al-marine-construction",
       "profile": true,
+      "contact_name": "",
       "street_address": "",
       "city": "Athens",
       "state": "alabama",
       "zip": "35611",
-      "phone": "",
-      "lead_email": "",
+      "phone": "(256) 750-2155",
+      "additional_phones": [],
+      "lead_email": "Northalmarineconstruction@gmail.com",
       "website": "",
-      "states_served": ["alabama"],
+      "states_served": [
+        "alabama"
+      ],
       "primary_region": "Wilson & Wheeler Lakes",
-      "exclusive_lakes": ["Wilson Lake", "Wheeler Lake"],
-      "non_exclusive_lakes": ["Lake Guntersville"],
-      "counties_served": ["Limestone County, AL", "Lauderdale County, AL", "Colbert County, AL", "Lawrence County, AL", "Morgan County, AL", "Madison County, AL", "Marshall County, AL"],
+      "exclusive": true,
+      "exclusive_lakes": [
+        "Wilson Lake",
+        "Wheeler Lake"
+      ],
+      "non_exclusive_lakes": [
+        "Lake Guntersville"
+      ],
+      "other_service_areas": "",
+      "counties_served": [
+        "Colbert County, AL",
+        "Lauderdale County, AL",
+        "Lawrence County, AL",
+        "Limestone County, AL",
+        "Madison County, AL",
+        "Marshall County, AL",
+        "Morgan County, AL",
+        "Jackson County, AL",
+        "Marion County, TN"
+      ],
+      "counties_inferred": true,
       "territory_by_state": {
         "alabama": "Exclusive: Wilson Lake, Wheeler Lake<br>Non-Exclusive: Guntersville"
       },
-      "permitting_authorities": ["TVA (Section 26a)", "USACE (Mobile District)"],
-      "shoreline_notes": "<p>Wilson, Wheeler and Guntersville are Tennessee Valley Authority main-stem reservoirs on the Tennessee River. Compared with TVA's tributary lakes they hold fairly steady pools, with a modest winter drawdown of a few feet and a summer pool that returns in spring. That stability makes <strong>fixed aluminum docks</strong> a strong option in protected coves with firm bottoms, while <strong>floating docks</strong> remain the better fit on main-channel frontage, where barge wakes, wind fetch and spring high water are a factor.</p><p>Wilson Lake's bluffs and deep water near the dam often call for long gangways and engineered anchoring, while Wheeler's broad, shallower flats and the Elk River arm can require extra walkway length to reach usable depth at winter pool.</p><p>Any new dock, boathouse or shoreline change on a TVA reservoir needs a <strong>TVA Section 26a permit</strong> before construction. TVA reviews size, footprint and placement against its shoreline management rules, and the U.S. Army Corps of Engineers may review the same application. North AL Marine Construction prepares drawings to TVA's standards and coordinates the application for you.</p>",
-      "geo_coordinates": { "lat": 34.8023, "lng": -86.9717 },
-      "local_projects": [
-        { "image_url": "images/gallery-hip/Double-Slip-Hip-Roof.jpg", "alt_text": "Double-slip hip-roof aluminum boat dock with LockDry decking on Wheeler Lake", "lake_name": "Wheeler Lake", "dock_style": "Hip Roof", "caption": "Double-slip hip-roof dock with LockDry decking on Wheeler Lake." },
-        { "image_url": "images/gallery-gable/Double-slip-gabl-roof.jpg", "alt_text": "Double-slip gable-roof aluminum boat dock on Wilson Lake near Florence, Alabama", "lake_name": "Wilson Lake", "dock_style": "Gable Roof", "caption": "Double-slip gable-roof dock on Wilson Lake." },
-        { "image_url": "images/gallery-pp/Pier.jpg", "alt_text": "Aluminum fishing pier and swim platform on Lake Guntersville", "lake_name": "Lake Guntersville", "dock_style": "Pier & Platform", "caption": "Aluminum pier and platform on Lake Guntersville." }
+      "geo_coordinates": {
+        "lat": 34.8023,
+        "lng": -86.9717
+      },
+      "summary": "North AL Marine Construction designs and installs Flotation Systems aluminum boat docks on Wilson Lake and Wheeler Lake, with additional work on Lake Guntersville.",
+      "core_services": [
+        "Aluminum boat dock design",
+        "Installation",
+        "Custom dock construction and repair"
       ],
-      "reviews": [
-        { "author": "Homeowner", "location": "Wheeler Lake, AL", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true },
-        { "author": "Homeowner", "location": "Wilson Lake, AL", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true }
+      "products": [
+        "Fixed aluminum docks",
+        "Floating docks",
+        "Hip-roof docks",
+        "Gable-roof docks",
+        "Double-slip docks",
+        "Piers",
+        "Platforms",
+        "LockDry decking"
+      ],
+      "site_planning": [
+        "Fixed vs. floating dock selection",
+        "Gangway length",
+        "Walkway length",
+        "Engineered anchoring"
+      ],
+      "shoreline_notes": "<p>Wilson, Wheeler and Guntersville are Tennessee Valley Authority main-stem reservoirs on the Tennessee River. Compared with TVA's tributary lakes they hold fairly steady pools, with a modest winter drawdown and a summer pool that returns in spring. That stability makes <strong>fixed aluminum docks</strong> a strong option in protected coves with firm bottoms, while <strong>floating docks</strong> remain the better fit on main-channel frontage, where barge wakes, wind fetch and spring high water are a factor.</p><p>Wilson Lake's bluffs and deep water near the dam often call for long gangways and engineered anchoring, while Wheeler's broad, shallower flats can require extra walkway length to reach usable depth at winter pool.</p><p>Any new dock, boathouse or dock alteration within TVA jurisdiction needs a <strong>TVA Section 26a permit</strong> before construction.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Wilson, Wheeler and Guntersville lakes: TVA Section 26a approval before dock construction or alterations within TVA jurisdiction. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical approvals for the project address.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [
+        "Completed dock build in Florence, Alabama, posted on the company Facebook page in November 2026."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit to build a dock on Wheeler Lake and Wilson Lake?",
+          "answer": "Yes. Wheeler Lake and Wilson Lake are TVA reservoirs, so a new dock, boathouse or dock alteration within TVA jurisdiction needs TVA Section 26a approval before construction starts. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical requirements for the property as well."
+        },
+        {
+          "question": "Should I choose a fixed or floating dock on Wheeler Lake?",
+          "answer": "Wheeler holds a fairly steady pool with a modest winter drawdown, so a fixed aluminum dock can work well in protected coves. On main-channel lots exposed to barge wakes and wind, a floating dock with a hinged gangway usually performs better. Your dealer will recommend a style after a site visit."
+        },
+        {
+          "question": "Do you build docks on Lake Guntersville?",
+          "answer": "Yes. North AL Marine Construction serves Lake Guntersville on a non-exclusive basis, in addition to its exclusive Wilson Lake and Wheeler Lake territory."
+        }
+      ],
+      "links": [
+        {
+          "label": "North AL Marine on Facebook",
+          "url": "https://www.facebook.com/people/North-AL-Marine/61576874339124/"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit drawing / application help (claimed in prototype, not confirmed)",
+        "Marion County, TN coverage inferred",
+        "verified reviews"
+      ]
+    },
+    {
+      "dealer_name": "DockPro USA",
+      "short_name": "DockPro USA",
+      "aka": [],
+      "slug": "dockpro-usa",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "",
+      "city": "Oakhurst",
+      "state": "california",
+      "zip": "93644",
+      "phone": "(559) 785-0682",
+      "additional_phones": [],
+      "lead_email": "",
+      "website": "",
+      "states_served": [
+        "california"
+      ],
+      "primary_region": "Bass Lake",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Bass Lake"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "Madera County, CA"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "california": "Bass Lake"
+      },
+      "geo_coordinates": {
+        "lat": 37.328,
+        "lng": -119.6493
+      },
+      "summary": "DockPro USA builds new aluminum dock systems, custom docks and dock repairs on Bass Lake in the Sierra Nevada foothills.",
+      "core_services": [
+        "New dock systems",
+        "Dock repairs",
+        "Custom aluminum docks"
+      ],
+      "products": [
+        "Aluminum modular dock systems"
+      ],
+      "site_planning": [],
+      "shoreline_notes": "<p>Bass Lake is a PG&amp;E hydroelectric reservoir in Madera County, just south of Yosemite. Its level changes through the year with snowmelt and power operations, so modular aluminum docks are typically set up to follow the water rather than sit at a fixed height.</p><p>Docks on PG&amp;E shoreline lands need a <strong>PG&amp;E dock license</strong> and prior project approval. New licenses depend on location and reservoir conditions, and construction starts only after approvals and a signed agreement are in place.</p>",
+      "permitting_authorities": [
+        "PG&E (dock license)",
+        "Madera County"
+      ],
+      "permit_requirements": "Bass Lake: a PG&amp;E dock license and prior project approval are needed to use its shoreline lands. Whether a new license is available depends on location and reservoir conditions, and construction begins only after the required approvals and a signed agreement. Verify any additional Madera County, state and federal approvals for the specific work.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "PG&E: Land use and licenses",
+          "url": "https://www.pge.com/en/about/land-use-and-sales.html"
+        },
+        {
+          "label": "PG&E: Watershed land leases and licenses FAQ",
+          "url": "https://www.pge.com/assets/pge/docs/about/land-use-and-sales/Watershed-lands-leases-licences-faq.pdf"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "84% recommend from 5 Facebook reviews (December 2026).",
+          "url": "https://www.facebook.com/p/Dock-Pro-USA-100065040189121/"
+        }
       ],
       "local_faqs": [
-        { "question": "Do I need a permit to build a boat dock on Wheeler or Wilson Lake?", "answer": "Yes. Both lakes are TVA reservoirs, so any new dock, boathouse or major dock modification needs a TVA Section 26a permit before work starts. North AL Marine Construction prepares the drawings and helps you submit the application." },
-        { "question": "Should I choose a fixed or floating dock on Wheeler Lake?", "answer": "Wheeler holds a fairly steady pool with a modest winter drawdown, so a fixed aluminum dock can work well in protected coves. On main-channel lots exposed to barge wakes and wind, a floating dock with a hinged gangway usually performs better. Your dealer will recommend a style after a site visit." },
-        { "question": "Do you build docks on Lake Guntersville?", "answer": "Yes. North AL Marine Construction serves Lake Guntersville on a non-exclusive basis, in addition to its exclusive Wilson Lake and Wheeler Lake territory." }
+        {
+          "question": "Who approves boat docks on Bass Lake?",
+          "answer": "Bass Lake's shoreline is PG&E land, so a dock needs a PG&E dock license and prior project approval. New licenses depend on the location and reservoir conditions, and work starts only after approvals and a signed agreement. Madera County, state or federal approvals may also apply."
+        },
+        {
+          "question": "Does DockPro USA repair existing docks?",
+          "answer": "Yes. DockPro USA builds new dock systems and custom aluminum docks and also repairs existing docks on Bass Lake. Call (559) 785-0682."
+        }
       ],
-      "_needs_verification": ["street_address", "phone", "lead_email", "counties_served", "local_projects", "reviews"]
+      "links": [
+        {
+          "label": "DockPro USA on Facebook",
+          "url": "https://www.facebook.com/p/Dock-Pro-USA-100065040189121/"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "public listings show different phone numbers (559-760-9820 on Nextdoor)",
+        "website did not resolve"
+      ]
+    },
+    {
+      "dealer_name": "Bobsin Construction, Inc.",
+      "short_name": "Bobsin Construction",
+      "aka": [],
+      "slug": "bobsin-construction",
+      "profile": true,
+      "contact_name": "David Bobsin",
+      "street_address": "8555 Portola Rd",
+      "city": "Atascadero",
+      "state": "california",
+      "zip": "93422",
+      "phone": "(805) 460-6958",
+      "additional_phones": [],
+      "lead_email": "",
+      "website": "",
+      "states_served": [
+        "california"
+      ],
+      "primary_region": "Lake Nacimiento",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Nacimiento"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "San Luis Obispo County, CA"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "california": "Lake Nacimiento"
+      },
+      "geo_coordinates": {
+        "lat": 35.4894,
+        "lng": -120.6707
+      },
+      "summary": "Bobsin Construction is an Atascadero general contractor and listed Flotation Systems aluminum boat dock dealer for Lake Nacimiento.",
+      "core_services": [
+        "Flotation Systems aluminum dock sales",
+        "General building construction",
+        "Concrete work"
+      ],
+      "products": [],
+      "site_planning": [],
+      "shoreline_notes": "<p>Lake Nacimiento is a long, winding reservoir in northern San Luis Obispo County with steep shorelines and large swings in water level between wet and dry years. Docks here are licensed and inspected by the <strong>Monterey County Water Resources Agency</strong>, which operates the reservoir, even though the lake itself sits in San Luis Obispo County.</p><p>Because the agency also oversees anchoring and mooring in the drawdown area, plan the dock's anchoring and access for low water as well as full pool.</p>",
+      "permitting_authorities": [
+        "Monterey County Water Resources Agency"
+      ],
+      "permit_requirements": "Lake Nacimiento: the Monterey County Water Resources Agency licenses and inspects private recreational docks and their anchoring and mooring systems in the reservoir and drawdown area. Coordinate dock approval with the agency even though the lake is in San Luis Obispo County, and confirm separate land-side approvals for the parcel.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Monterey County Water Resources Agency: Boat dock program",
+          "url": "https://www.countyofmonterey.gov/government/government-links/water-resources-agency/programs/boat-docks"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Who issues dock permits on Lake Nacimiento?",
+          "answer": "The Monterey County Water Resources Agency licenses and inspects private docks, anchoring and mooring systems on Lake Nacimiento, even though the lake is in San Luis Obispo County. Land-side work on your parcel may need separate approvals."
+        },
+        {
+          "question": "How do I get a quote from Bobsin Construction?",
+          "answer": "Call Bobsin Construction at (805) 460-6958 or use the quote form on this page, and a Flotation Systems dock specialist will follow up."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "marine-specific services beyond dealership not documented",
+        "manufacturer listing names Brandon Bobsin as contact"
+      ]
     },
     {
       "dealer_name": "Precision Docks",
       "short_name": "Precision Docks",
+      "aka": [],
       "slug": "precision-docks",
       "profile": true,
+      "contact_name": "Jeff Stamey",
       "street_address": "132 Ruel Hall Road",
       "city": "Hayesville",
       "state": "north-carolina",
       "zip": "28904",
       "phone": "(828) 389-1212",
+      "additional_phones": [
+        {
+          "number": "(706) 897-2787",
+          "label": "cell"
+        }
+      ],
       "lead_email": "precisionfab@hotmail.com",
       "website": "",
-      "states_served": ["north-carolina", "georgia", "south-carolina"],
+      "states_served": [
+        "north-carolina",
+        "georgia",
+        "south-carolina"
+      ],
       "primary_region": "Lake Chatuge & the NC/GA Mountain Lakes",
-      "exclusive_lakes": ["Lake Chatuge", "Lake Hiwassee", "Lake Santeetlah", "Nantahala Lake", "Lake Appalachia", "Lake Burton", "Lake Rabun", "Lake Nottely", "Lake Blue Ridge"],
-      "non_exclusive_lakes": ["Watts Bar Lake"],
-      "counties_served": ["Clay County, NC", "Cherokee County, NC", "Graham County, NC", "Macon County, NC", "Towns County, GA", "Union County, GA", "Fannin County, GA", "Rabun County, GA"],
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Chatuge",
+        "Lake Hiwassee",
+        "Apalachia Lake",
+        "Lake Santeetlah",
+        "Nantahala Lake",
+        "Lake Burton",
+        "Lake Rabun",
+        "Lake Nottely",
+        "Lake Blue Ridge"
+      ],
+      "non_exclusive_lakes": [
+        "Watts Bar Lake"
+      ],
+      "other_service_areas": "",
+      "counties_served": [
+        "Cherokee County, NC",
+        "Clay County, NC",
+        "Graham County, NC",
+        "Macon County, NC",
+        "Towns County, GA",
+        "Rabun County, GA",
+        "Union County, GA",
+        "Fannin County, GA",
+        "Loudon County, TN",
+        "Meigs County, TN",
+        "Rhea County, TN",
+        "Roane County, TN"
+      ],
+      "counties_inferred": true,
       "territory_by_state": {
         "north-carolina": "Hiwassee, Santeetlah, Nantahala, Appalachia, Chatuge<br>Non-Exclusive: Watts Bar (TN)",
         "georgia": "Burton, Rabun, Nottely, Blue Ridge, Chatuge<br>Non-Exclusive: Watts Bar (TN)",
         "south-carolina": "Hiwassee, Santeetlah, Nantahala, Burton, Rabun, Nottely, Blue Ridge, Appalachia, Chatuge<br>Non-Exclusive: Watts Bar"
       },
-      "permitting_authorities": ["TVA (Section 26a)", "Duke Energy", "Georgia Power", "Brookfield Renewable (Lake Santeetlah)", "USACE"],
-      "shoreline_notes": "<p>The mountain lakes Precision Docks serves are among the most demanding dock sites in the Southeast. <strong>TVA tributary reservoirs</strong> such as Chatuge, Hiwassee, Nottely and Blue Ridge are drawn down each fall for flood storage, and on several of them the winter pool can sit well over ten feet below summer pool, leaving long stretches of exposed, steep, rocky bottom. On these lakes a <strong>floating aluminum dock</strong> with a long hinged gangway and an anchoring system that tracks the full drawdown is almost always the right choice.</p><p>Each lake has its own rulebook. TVA lakes require a <strong>Section 26a permit</strong>. <strong>Nantahala Lake</strong> is a Duke Energy hydro lake, <strong>Lake Burton and Lake Rabun</strong> are Georgia Power lakes with their own shoreline licensing, and <strong>Lake Santeetlah</strong> is a hydro lake surrounded largely by national forest. Precision Docks handles drawings and applications for each authority so your dock is approved the first time.</p><p>Steep mountain lots also affect access. Precision Docks plans walkways, gangways and landings around your slope so you can reach the dock safely at both summer and winter pool.</p>",
-      "geo_coordinates": { "lat": 35.0462, "lng": -83.8185 },
-      "local_projects": [
-        { "image_url": "images/gallery-hip/Hip-Roof_Lake-George.jpg", "alt_text": "Hip-roof floating aluminum boat dock on Lake Chatuge in Hayesville, North Carolina", "lake_name": "Lake Chatuge", "dock_style": "Hip Roof", "caption": "Floating hip-roof dock on Lake Chatuge, built for TVA winter drawdown." },
-        { "image_url": "images/gallery-gable/g1.jpg", "alt_text": "Gable-roof aluminum boat dock with long gangway on Lake Nottely, Georgia", "lake_name": "Lake Nottely", "dock_style": "Gable Roof", "caption": "Gable-roof dock with a long gangway on Lake Nottely." },
-        { "image_url": "images/gallery-hip/Single-slip-hip-shade.jpg", "alt_text": "Single-slip hip-roof aluminum boat dock on Lake Hiwassee, North Carolina", "lake_name": "Lake Hiwassee", "dock_style": "Hip Roof", "caption": "Single-slip hip-roof dock on Lake Hiwassee." },
-        { "image_url": "images/gallery-pp/Platform-1.jpg", "alt_text": "Floating aluminum swim platform on Lake Burton, Georgia", "lake_name": "Lake Burton", "dock_style": "Pier & Platform", "caption": "Floating swim platform on Lake Burton." }
+      "geo_coordinates": {
+        "lat": 35.0462,
+        "lng": -83.8185
+      },
+      "summary": "Precision Docks builds and installs Flotation Systems aluminum boat docks on Lake Chatuge and the mountain lakes of western North Carolina and north Georgia.",
+      "core_services": [
+        "Boat dock construction",
+        "Installation"
       ],
-      "reviews": [
-        { "author": "Homeowner", "location": "Lake Chatuge, NC", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true },
-        { "author": "Homeowner", "location": "Lake Nottely, GA", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true }
+      "products": [
+        "One-story docks",
+        "Two-story docks",
+        "Single-slip gable-roof docks"
+      ],
+      "site_planning": [],
+      "shoreline_notes": "<p>The mountain lakes Precision Docks serves are among the most demanding dock sites in the Southeast. <strong>TVA tributary reservoirs</strong> such as Chatuge, Hiwassee, Nottely and Blue Ridge are drawn down each fall for flood storage, leaving long stretches of exposed, steep, rocky bottom at winter pool. On these lakes a <strong>floating aluminum dock</strong> with a long hinged gangway and anchoring that tracks the full drawdown is usually the right choice.</p><p>Each lake has its own rulebook. TVA lakes require a <strong>Section 26a permit</strong>. <strong>Nantahala Lake</strong> is a Duke Energy lake, <strong>Lake Burton and Lake Rabun</strong> are Georgia Power lakes with their own shoreline approvals, and <strong>Lake Santeetlah</strong> needs prior written approval from Brookfield Smoky Mountain Hydropower plus town zoning review where it applies.</p><p>Steep mountain lots also affect access, so plan walkways, gangways and landings around your slope to reach the dock safely at both summer and winter pool.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)",
+        "Duke Energy",
+        "Georgia Power",
+        "Brookfield Smoky Mountain Hydropower"
+      ],
+      "permit_requirements": "Hiwassee, Apalachia, Chatuge, Nottely, Blue Ridge and Watts Bar: TVA Section 26a review. Nantahala: Duke Energy lake-access permit with site survey and dock drawings. Santeetlah: prior written approval from Brookfield Smoky Mountain Hydropower, plus town zoning review where applicable. Burton and Rabun: Georgia Power shoreline-construction approval. Requirements follow the project lake and parcel.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        },
+        {
+          "label": "Duke Energy: Lake permits and shoreline activities",
+          "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
+        },
+        {
+          "label": "Town of Lake Santeetlah: Zoning",
+          "url": "https://www.townoflakesanteetlah.org/zoning.html"
+        },
+        {
+          "label": "Georgia Power: Shoreline management",
+          "url": "https://www.georgiapower.com/our-impact/lakes-rivers/shoreline-management.html"
+        }
+      ],
+      "project_highlights": [
+        "Single-slip gable-roof dock installation in Hayesville, North Carolina (company Facebook post)."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "photo": {
+        "src": "images/dealer/Dealer-Jeff-Stamey.jpg",
+        "alt": "Jeff Stamey of Precision Docks"
+      },
+      "local_faqs": [
+        {
+          "question": "How do aluminum docks handle the winter drawdown on Lake Chatuge and Lake Hiwassee?",
+          "answer": "Both are TVA tributary reservoirs with large seasonal drawdowns. A floating aluminum dock with a hinged gangway and anchoring that follows the water down and back up stays level and usable all year."
+        },
+        {
+          "question": "Who issues dock permits on Lake Burton and Lake Rabun?",
+          "answer": "Lake Burton and Lake Rabun are Georgia Power lakes, so docks need Georgia Power shoreline-construction approval rather than a TVA permit."
+        },
+        {
+          "question": "What approvals does a dock on Nantahala Lake or Lake Santeetlah need?",
+          "answer": "Nantahala Lake is a Duke Energy lake; a dock needs a Duke Energy lake-access permit with a site survey and dock drawings. Lake Santeetlah needs prior written approval from Brookfield Smoky Mountain Hydropower, plus town zoning review where it applies."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "South Carolina directory listing (all listed lakes are in NC, GA and TN)",
+        "manufacturer spotlight also lists Fontana Lake and Lake Allatoona",
+        "permit application help not confirmed"
+      ]
+    },
+    {
+      "dealer_name": "Neptune Docks",
+      "short_name": "Neptune Docks",
+      "aka": [],
+      "slug": "neptune-docks",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "2001 Lukken Industrial Dr",
+      "city": "LaGrange",
+      "state": "georgia",
+      "zip": "30240",
+      "phone": "(706) 594-5290",
+      "additional_phones": [],
+      "lead_email": "Neptunedock@gmail.com",
+      "website": "",
+      "states_served": [
+        "georgia"
+      ],
+      "primary_region": "West Point Lake",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "West Point Lake"
+      ],
+      "non_exclusive_lakes": [
+        "Lake Wedowee (R.L. Harris Lake)"
+      ],
+      "other_service_areas": "Documented float-replacement work on Lake Jackson, Georgia.",
+      "counties_served": [
+        "Troup County, GA",
+        "Heard County, GA",
+        "Chambers County, AL",
+        "Randolph County, AL"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "georgia": "West Point Lake<br>Non-Exclusive: Wedowee"
+      },
+      "geo_coordinates": {
+        "lat": 33.039,
+        "lng": -85.031
+      },
+      "summary": "Neptune Docks builds and repairs custom docks, seawalls and boat lifts on West Point Lake, with additional work on Lake Wedowee.",
+      "core_services": [
+        "New dock construction",
+        "Dock repairs",
+        "Seawalls",
+        "Boat lifts",
+        "Jet ski ports",
+        "Dock supplies"
+      ],
+      "products": [
+        "Custom docks",
+        "Seawalls",
+        "Boat lifts",
+        "Jet ski ports",
+        "Replacement floats",
+        "Dock supplies"
+      ],
+      "site_planning": [
+        "Custom docks matched to each owner's needs on large and small lakes"
+      ],
+      "shoreline_notes": "<p>West Point Lake is a U.S. Army Corps of Engineers reservoir on the Chattahoochee River, straddling the Georgia&ndash;Alabama line near LaGrange. Like other Corps lakes it is drawn down in winter and refilled in spring, and private docks are allowed only on shoreline the Corps has allocated for them.</p><p>Lake Wedowee (R.L. Harris Lake) is an Alabama Power lake with its own Lakeshore Use Permit, and Lake Jackson, where Neptune Docks has replaced dock floats, is a Georgia Power lake. Each needs approval from its own operator.</p>",
+      "permitting_authorities": [
+        "USACE (Mobile District)",
+        "Alabama Power",
+        "Georgia Power"
+      ],
+      "permit_requirements": "West Point: U.S. Army Corps of Engineers shoreline-use approval on eligible shoreline. Wedowee / Harris: Alabama Power Lakeshore Use Permit for construction, repair or modification in the lakebed or company easement, with a deed, dimensioned drawing and any HOA approvals. Lake Jackson: Georgia Power shoreline-construction approval.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "U.S. Army Corps of Engineers, Mobile District: West Point Lake shoreline management",
+          "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/West-Point-Lake/Shoreline-Management/"
+        },
+        {
+          "label": "Alabama Power Shorelines: Lakeshore use permits",
+          "url": "https://apcshorelines.com/permits/"
+        },
+        {
+          "label": "Georgia Power: Shoreline management",
+          "url": "https://www.georgiapower.com/our-impact/lakes-rivers/shoreline-management.html"
+        }
+      ],
+      "project_highlights": [
+        "Dock float replacement on Lake Jackson, Georgia (October 2026).",
+        "Waterfront project using a repurposed suspension bridge (November 2026)."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock on West Point Lake?",
+          "answer": "Yes. West Point Lake is a Corps of Engineers reservoir, so a private dock needs Corps shoreline-use approval, and only shoreline allocated for private docks is eligible."
+        },
+        {
+          "question": "Who approves docks on Lake Wedowee?",
+          "answer": "Lake Wedowee (R.L. Harris Lake) is an Alabama Power lake. Building, repairing or modifying a dock in the lakebed or company easement needs an Alabama Power Lakeshore Use Permit, which asks for a deed, a dimensioned drawing and any HOA approvals."
+        },
+        {
+          "question": "Can Neptune Docks replace the floats on my existing dock?",
+          "answer": "Yes. Neptune Docks repairs docks and replaces floats; it completed a float replacement on Lake Jackson, Georgia, in October 2026."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed",
+        "Lake Jackson is a project, not a formal territory"
+      ]
+    },
+    {
+      "dealer_name": "Rock-N-Shoreline Inc.",
+      "short_name": "Rock-N-Shoreline",
+      "aka": [],
+      "slug": "rock-n-shoreline",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "",
+      "city": "Newton",
+      "state": "illinois",
+      "zip": "62448",
+      "phone": "(618) 554-1822",
+      "additional_phones": [],
+      "lead_email": "Rocknshoreline@yahoo.com",
+      "website": "https://rocknshoreline.com/",
+      "states_served": [
+        "illinois"
+      ],
+      "primary_region": "Governor Bond Lake",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Governor Bond Lake"
+      ],
+      "non_exclusive_lakes": [
+        "Vandalia Lake",
+        "Lake Sara",
+        "Lake Centralia",
+        "Lake Mattoon",
+        "Lake Lou Yaeger",
+        "Glenn Shoals Lake",
+        "Carlyle Lake",
+        "Raccoon Lake",
+        "Holiday Shores"
+      ],
+      "other_service_areas": "Private lakes and ponds across southern Illinois.",
+      "counties_served": [
+        "Bond County, IL",
+        "Fayette County, IL",
+        "Effingham County, IL",
+        "Marion County, IL",
+        "Coles County, IL",
+        "Shelby County, IL",
+        "Cumberland County, IL",
+        "Montgomery County, IL",
+        "Clinton County, IL",
+        "Madison County, IL"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "illinois": "Governor Bond"
+      },
+      "geo_coordinates": {
+        "lat": 38.9906,
+        "lng": -88.1626
+      },
+      "summary": "Rock-N-Shoreline builds and repairs docks, boat lifts, riprap and retaining walls on Governor Bond Lake and lakes across southern Illinois.",
+      "core_services": [
+        "Dock construction and repair",
+        "Boat lifts",
+        "Riprap",
+        "Retaining walls",
+        "Drainage",
+        "Excavation",
+        "Demolition",
+        "Barge services"
+      ],
+      "products": [
+        "Boat docks",
+        "Permanent and freestanding boat lifts",
+        "Jet ski ports",
+        "Decks",
+        "Erosion-control materials"
+      ],
+      "site_planning": [
+        "Inspection of existing structures and shoreline",
+        "Computerized blueprints and video walkthroughs",
+        "Barge access to limit lawn disturbance"
+      ],
+      "shoreline_notes": "<p>Southern Illinois lakes are a mix of city-owned water-supply lakes, state and federal reservoirs and private lake communities, and each owner sets its own dock rules. On <strong>Governor Bond Lake</strong>, the City of Greenville issues dock building permits, requires a shoreline permit for seawall or riprap work and lists annual dock inspections.</p><p>Shoreline erosion is a common problem on these lakes. Rock-N-Shoreline pairs dock work with riprap, retaining walls and drainage, and uses barge access where it can to keep heavy equipment off your lawn.</p>",
+      "permitting_authorities": [
+        "City of Greenville, IL",
+        "Illinois DNR Office of Water Resources",
+        "Lake owners"
+      ],
+      "permit_requirements": "Governor Bond Lake: City of Greenville boat-dock building permit, plus a shoreline permit for seawall or riprap work; the city also lists annual dock inspections. Other Illinois lakes: confirm lake-owner approval and Illinois DNR Office of Water Resources authorization when work affects public waters or a regulated floodway.",
+      "dealer_permit_help": "Rock-N-Shoreline states that it handles the permitting process.",
+      "permit_sources": [
+        {
+          "label": "City of Greenville, IL: Building permits",
+          "url": "https://www.greenvilleillinois.com/buildingpermits"
+        },
+        {
+          "label": "City of Greenville, IL: Governor Bond Lake",
+          "url": "https://www.greenvilleillinois.com/governorbondlake"
+        },
+        {
+          "label": "Illinois DNR Office of Water Resources: Water resources permit programs",
+          "url": "https://dnr.illinois.gov/waterresources/permitprograms.html"
+        }
+      ],
+      "project_highlights": [
+        "Shoreline work, permanent and floating docks, excavation, retaining walls and decks (company service-page photos)."
+      ],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "Google reviews shown on Birdeye mention lift work and shoreline repairs.",
+          "url": "https://reviews.birdeye.com/rock-n-shoreline-167664103016352"
+        }
       ],
       "local_faqs": [
-        { "question": "How do aluminum docks handle the winter drawdown on Lake Chatuge and Lake Hiwassee?", "answer": "Both are TVA tributary reservoirs with large seasonal drawdowns. Precision Docks builds floating aluminum docks with hinged gangways and anchoring that follows the water down and back up, so the dock stays level and usable all year." },
-        { "question": "Who issues dock permits on Lake Burton and Lake Rabun?", "answer": "Lake Burton and Lake Rabun are Georgia Power lakes, so docks follow Georgia Power's shoreline management rules and permitting process rather than TVA's. Precision Docks will prepare the drawings for your application." },
-        { "question": "Does Precision Docks build on Nantahala Lake?", "answer": "Yes. Nantahala Lake is a Duke Energy hydro lake in Macon County, NC, and is part of Precision Docks' exclusive territory. Docks there follow Duke Energy's shoreline rules." }
+        {
+          "question": "Do I need a permit for a dock on Governor Bond Lake?",
+          "answer": "Yes. The City of Greenville requires a boat-dock building permit on Governor Bond Lake and a shoreline permit for seawall or riprap work, and it lists annual dock inspections. Rock-N-Shoreline states that it handles the permitting process."
+        },
+        {
+          "question": "Should I choose a seawall or riprap?",
+          "answer": "It depends on wave exposure, slope and the lake's rules. Rock-N-Shoreline builds both and will inspect your shoreline before recommending one."
+        },
+        {
+          "question": "Which other lakes does Rock-N-Shoreline serve?",
+          "answer": "Besides Governor Bond Lake, the company lists Vandalia, Sara, Centralia, Mattoon, Lou Yaeger, Glenn Shoals, Carlyle and Raccoon lakes, Holiday Shores and private lakes and ponds across southern Illinois."
+        }
       ],
-      "_needs_verification": ["states_served (South Carolina listing)", "exclusive_lakes (spotlight also lists Fontana Lake and Lake Allatoona)", "counties_served", "permitting_authorities", "local_projects", "reviews"]
+      "links": [
+        {
+          "label": "Rock-N-Shoreline contact page",
+          "url": "https://rocknshoreline.com/contact-us"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "company-listed lake 'Jasper' not identified"
+      ]
+    },
+    {
+      "dealer_name": "McCoy Marine",
+      "short_name": "McCoy Marine",
+      "aka": [],
+      "slug": "mccoy-marine",
+      "profile": true,
+      "contact_name": "George McCoy",
+      "street_address": "805 E Division St",
+      "city": "Coal City",
+      "state": "illinois",
+      "zip": "60416",
+      "phone": "(815) 634-4248",
+      "additional_phones": [],
+      "lead_email": "george@mccoymarine.com",
+      "website": "https://mccoymarine.com/",
+      "states_served": [
+        "illinois",
+        "michigan"
+      ],
+      "primary_region": "Illinois & Michigan Lakes",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Illinois lakes statewide (except Lake of Egypt and Mill Creek)",
+        "Michigan inland lakes"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "Regular work at Goose Lake, Shadow Lakes, CECO and the Coal City Area Club.",
+      "counties_served": [
+        "Grundy County, IL"
+      ],
+      "counties_inferred": false,
+      "territory_by_state": {
+        "illinois": "State of Illinois (with the exception of Lake Egypt and Mill Creek)",
+        "michigan": "Michigan"
+      },
+      "geo_coordinates": {
+        "lat": 41.2873,
+        "lng": -88.2856
+      },
+      "summary": "McCoy Marine installs, replaces and repairs aluminum floating and stationary docks across Illinois and Michigan from its Coal City dealership.",
+      "core_services": [
+        "Dock installation",
+        "Dock replacement and repair",
+        "Boat sales",
+        "Marine service"
+      ],
+      "products": [
+        "Aluminum floating docks",
+        "Aluminum stationary docks",
+        "Berkshire and Tahoe pontoons",
+        "Honda Marine outboards"
+      ],
+      "site_planning": [
+        "Floating vs. stationary dock selection",
+        "Replacement of existing docks"
+      ],
+      "shoreline_notes": "<p>Around Coal City, many lakes are former strip-mine lakes and private lake communities such as Goose Lake, Shadow Lakes and the Coal City Area Club, where water levels can rise and fall with the seasons. McCoy Marine helps owners choose between <strong>floating</strong> docks, which follow changing water, and <strong>stationary</strong> docks for steadier shorelines.</p><p>In Illinois, work that affects public waters or a regulated floodway needs Illinois DNR Office of Water Resources authorization, along with the lake owner's approval. In Michigan, permanent inland-lake docks generally need EGLE Part 301 authorization, while a seasonal private dock that is removed each year may be exempt.</p>",
+      "permitting_authorities": [
+        "Illinois DNR Office of Water Resources",
+        "Michigan EGLE (Part 301)",
+        "Lake owners"
+      ],
+      "permit_requirements": "Illinois: Illinois DNR Office of Water Resources authorization for regulated public-water or floodway work, plus lake-owner and local approval. Michigan: permanent inland-lake docks generally need EGLE Part 301 authorization; a seasonal private noncommercial dock may be exempt if it is removed seasonally and does not unreasonably interfere with others or with water flow. Confirm the lake and parcel jurisdiction.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Illinois DNR Office of Water Resources: Water resources permit programs",
+          "url": "https://dnr.illinois.gov/waterresources/permitprograms.html"
+        },
+        {
+          "label": "Illinois DNR Office of Water Resources: Water resources FAQ",
+          "url": "https://dnr.illinois.gov/waterresources/faq-s.html"
+        },
+        {
+          "label": "Michigan EGLE: Inland lakes and streams",
+          "url": "https://www.michigan.gov/egle/about/organization/water-resources/inland-lakes-and-streams/overview"
+        },
+        {
+          "label": "Michigan EGLE: Docks, boat hoists and swim rafts handout",
+          "url": "https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Programs/WRD/Inland-Lakes-and-Streams/Docks-Boat-Hoists-Swim-Raft-Handout.pdf"
+        }
+      ],
+      "project_highlights": [
+        "Before-and-after dock replacement photos on the McCoy Marine docks page."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "photo": {
+        "src": "images/dealer/george-McCoy-dealer-profile.jpg",
+        "alt": "George McCoy of McCoy Marine"
+      },
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock in Michigan?",
+          "answer": "Permanent docks on Michigan inland lakes generally need EGLE Part 301 authorization. A seasonal private dock that is removed each year may be exempt if it does not unreasonably interfere with others or with water flow. Confirm the rules for your lake and parcel."
+        },
+        {
+          "question": "Which Illinois lakes does McCoy Marine serve?",
+          "answer": "McCoy Marine's territory covers Illinois statewide, except Lake of Egypt and Mill Creek, and it regularly works at Goose Lake, Shadow Lakes, CECO and the Coal City Area Club."
+        },
+        {
+          "question": "Should I choose a floating or stationary dock?",
+          "answer": "Floating docks follow changing water levels, while stationary docks suit shorelines with steady water and a firm bottom. McCoy Marine helps you pick the right type for your lake."
+        }
+      ],
+      "links": [
+        {
+          "label": "McCoy Marine docks",
+          "url": "https://mccoymarine.com/docks"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed"
+      ]
+    },
+    {
+      "dealer_name": "Midwest Lakeside Solutions",
+      "short_name": "Midwest Lakeside",
+      "aka": [],
+      "slug": "midwest-lakeside-solutions",
+      "profile": true,
+      "contact_name": "George Papacek",
+      "street_address": "2697 N Bayside St",
+      "city": "Wichita",
+      "state": "kansas",
+      "zip": "67205",
+      "phone": "(316) 302-3191",
+      "additional_phones": [],
+      "lead_email": "georgepapacek@midwestlakesidesolutions.com",
+      "website": "https://www.midwestlakesidesolutions.com/",
+      "states_served": [
+        "kansas"
+      ],
+      "primary_region": "Wichita-Area Private Lakes",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Wichita-area private lakes"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "A documented dock project outside Emporia, Kansas; confirm availability elsewhere with the company.",
+      "counties_served": [
+        "Sedgwick County, KS",
+        "Lyon County, KS"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "kansas": "Wichita, KS and surrounding private lakes"
+      },
+      "geo_coordinates": {
+        "lat": 37.745,
+        "lng": -97.43
+      },
+      "summary": "Midwest Lakeside Solutions builds custom floating docks and maintains docks, lifts and beaches on private lakes around Wichita.",
+      "core_services": [
+        "Custom floating docks",
+        "Dock and lift repair and relocation",
+        "Dock cleaning",
+        "Beach maintenance",
+        "Seaweed removal",
+        "Boat detailing"
+      ],
+      "products": [
+        "Flotation Systems aluminum docks",
+        "EZ Dock polyethylene systems",
+        "Gable, hip, sundeck and combination docks",
+        "Piers",
+        "Platforms",
+        "PWC ports",
+        "Kayak launches"
+      ],
+      "site_planning": [
+        "Custom dock layouts",
+        "Lift positioning",
+        "Dock refurbishment",
+        "Beachfront improvements"
+      ],
+      "shoreline_notes": "<p>Most docks around Wichita sit on private residential lakes, where the lake association or owner sets the rules. Kansas wind, summer heat and winter ice are hard on docks, so low-maintenance aluminum framing and floating designs are popular.</p><p>Before you build, confirm permission from the lake owner or association and check city or county building and floodplain review. Kansas Division of Water Resources permits apply to qualifying stream obstructions and floodplain work; a private pond address alone does not settle which permits apply.</p>",
+      "permitting_authorities": [
+        "Lake owner / association",
+        "City or county building & floodplain review",
+        "Kansas Division of Water Resources"
+      ],
+      "permit_requirements": "Wichita-area and other Kansas private lakes: confirm owner or association permission and city or county building and floodplain review. Kansas Division of Water Resources permits apply to qualifying stream obstructions and floodplain work. A private pond address alone does not establish which permits apply.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Kansas Division of Water Resources: Stream and floodplain permits",
+          "url": "https://www.agriculture.ks.gov/divisions-programs/division-of-water-resources/water-structures/stream-and-floodplain-permits"
+        },
+        {
+          "label": "City of Wichita: Construction plan checklist",
+          "url": "https://www.wichita.gov/DocumentCenter/View/11074/Volume-3-99---Appendix-G---Construction-Plan-Checklist-PDF"
+        }
+      ],
+      "project_highlights": [
+        "Refurbished dock and beachfront examples (company website).",
+        "Custom dock project outside Emporia, Kansas (company Facebook)."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock on a private lake near Wichita?",
+          "answer": "Start with permission from the lake owner or association, then check city or county building and floodplain review. Kansas Division of Water Resources permits apply only to qualifying stream obstructions and floodplain work."
+        },
+        {
+          "question": "Does Midwest Lakeside Solutions maintain existing docks?",
+          "answer": "Yes. Besides new floating docks, the company repairs and relocates docks and lifts, cleans docks, maintains beaches and removes seaweed."
+        }
+      ],
+      "links": [
+        {
+          "label": "Midwest Lakeside dock styles",
+          "url": "https://www.midwestlakesidesolutions.com/dockstyles"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed"
+      ]
+    },
+    {
+      "dealer_name": "Dock Solutions of Kentucky",
+      "short_name": "Dock Solutions of KY",
+      "aka": [],
+      "slug": "dock-solutions-of-kentucky",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "",
+      "city": "Harrodsburg",
+      "state": "kentucky",
+      "zip": "40330",
+      "phone": "(859) 695-2580",
+      "additional_phones": [],
+      "lead_email": "info@kydocks.com",
+      "website": "https://www.kydocks.com/",
+      "states_served": [
+        "kentucky"
+      ],
+      "primary_region": "Herrington & Laurel River Lakes",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Herrington Lake",
+        "Laurel River Lake"
+      ],
+      "non_exclusive_lakes": [
+        "Lake Cumberland",
+        "Dale Hollow Lake",
+        "Barren River Lake",
+        "Cave Run Lake",
+        "Green River Lake",
+        "Nolin River Lake",
+        "Rough River Lake",
+        "Taylorsville Lake"
+      ],
+      "other_service_areas": "Other public and private Kentucky lakes listed on the company website.",
+      "counties_served": [
+        "Boyle County, KY",
+        "Mercer County, KY",
+        "Garrard County, KY",
+        "Laurel County, KY",
+        "Whitley County, KY",
+        "Wayne County, KY",
+        "Russell County, KY",
+        "Pulaski County, KY",
+        "Clinton County, KY",
+        "McCreary County, KY",
+        "Cumberland County, KY",
+        "Allen County, KY",
+        "Barren County, KY",
+        "Monroe County, KY",
+        "Bath County, KY",
+        "Rowan County, KY",
+        "Menifee County, KY",
+        "Morgan County, KY",
+        "Taylor County, KY",
+        "Adair County, KY",
+        "Edmonson County, KY",
+        "Grayson County, KY",
+        "Hart County, KY",
+        "Breckinridge County, KY",
+        "Hardin County, KY",
+        "Spencer County, KY",
+        "Nelson County, KY",
+        "Anderson County, KY"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "kentucky": "Herrington Lake, Laurel Lake"
+      },
+      "geo_coordinates": {
+        "lat": 37.7623,
+        "lng": -84.8433
+      },
+      "summary": "Dock Solutions of Kentucky designs and installs custom aluminum docks, including accessible dock systems, on Herrington Lake, Laurel River Lake and lakes across Kentucky.",
+      "core_services": [
+        "Custom aluminum dock design",
+        "Installation",
+        "Residential and commercial docks",
+        "Accessible dock systems"
+      ],
+      "products": [
+        "Piers",
+        "Gable and hip roofs",
+        "Sundecks",
+        "Combination roofs",
+        "Self-adjusting gangways",
+        "Boat lifts",
+        "PWC docks",
+        "Railings",
+        "Outdoor kitchens"
+      ],
+      "site_planning": [
+        "CAD layouts",
+        "Engineer-supported design",
+        "Waterfront assessment",
+        "Accessibility",
+        "Project budget"
+      ],
+      "shoreline_notes": "<p><strong>Herrington Lake</strong> is a deep, narrow utility lake in a limestone gorge on the Dix River. Floating docks there go through county review: Boyle County publishes a Floating Boat Docks Ordinance, and the Herrington Lake Conservation League notes matching permit requirements in Garrard and Mercer counties.</p><p><strong>Laurel River Lake</strong> and Kentucky's other Corps of Engineers lakes, such as Lake Cumberland, Dale Hollow and Barren River, have strict shoreline rules. On Laurel River Lake, new private docks are not an authorized activity under the Corps' regional general permit, so verify shoreline eligibility with the Forest Service and the Corps before you plan a dock.</p><p>Dock Solutions of Kentucky uses CAD layouts and engineer-supported design, and builds accessible docks and self-adjusting gangways for lakes with changing water levels.</p>",
+      "permitting_authorities": [
+        "Boyle, Garrard & Mercer counties (Herrington Lake)",
+        "USACE (Nashville District)",
+        "U.S. Forest Service (Laurel River Lake)"
+      ],
+      "permit_requirements": "Herrington Lake: building or improving a floating dock requires county review; Boyle County publishes Floating Boat Docks Ordinance 340.9, and the Herrington Lake Conservation League identifies matching Boyle, Garrard and Mercer permit requirements. Laurel River Lake: verify shoreline eligibility with the U.S. Forest Service and Corps of Engineers; new private docks are not an authorized activity under USACE regional general permit 25-RGP-01. Other Kentucky lakes require their own lake-manager review.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Boyle County, KY: Building inspection",
+          "url": "https://www.boylecountyky.gov/161/Building-Inspection"
+        },
+        {
+          "label": "Herrington Lake Conservation League: Herrington docks and dock maintenance",
+          "url": "https://www.hlcl.org/herrington-docks-and-dock-maintenance"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers: Laurel River Lake",
+          "url": "https://www.lrd.usace.army.mil/Missions/Projects/Display/Article/3640615/laurel-river-lake/"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers: Regional general permit 25-RGP-01",
+          "url": "https://publibrary.sec.usace.army.mil/api/download?filename=25-RGP-01+for+Website.pdf&id=f9085c42-f7ac-4658-bde1-e6e803573b3c&preview=true&token="
+        }
+      ],
+      "project_highlights": [
+        "Lake Hickman dock in Lexington with powder coating, WearDeck decking and stabilizers (company website)."
+      ],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "Website testimonials praise reliability, communication and design help.",
+          "url": "https://www.kydocks.com/"
+        }
+      ],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a floating dock on Herrington Lake?",
+          "answer": "Yes. Floating docks on Herrington Lake go through county review. Boyle County publishes a Floating Boat Docks Ordinance, and the Herrington Lake Conservation League notes matching requirements in Garrard and Mercer counties."
+        },
+        {
+          "question": "Can I build a new private dock on Laurel River Lake?",
+          "answer": "Check first. New private docks are not an authorized activity under the Corps of Engineers' regional general permit for Laurel River Lake, so verify shoreline eligibility with the U.S. Forest Service and the Corps before planning a dock."
+        },
+        {
+          "question": "Does Dock Solutions of Kentucky build accessible docks?",
+          "answer": "Yes. The company designs accessible dock systems and self-adjusting gangways, and works from CAD layouts and engineer-supported designs."
+        }
+      ],
+      "links": [
+        {
+          "label": "Dock Solutions of Kentucky FAQ",
+          "url": "https://www.kydocks.com/frequently-asked-questions"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed",
+        "Harrodsburg locality vs. Lexington mailing address"
+      ]
+    },
+    {
+      "dealer_name": "Bar H Solutions, LLC",
+      "short_name": "Bar H Solutions",
+      "aka": [],
+      "slug": "bar-h-solutions",
+      "profile": true,
+      "contact_name": "Tristan Hagan",
+      "street_address": "6998 US Highway 41A S",
+      "city": "Providence",
+      "state": "kentucky",
+      "zip": "42450",
+      "phone": "(270) 869-5580",
+      "additional_phones": [],
+      "lead_email": "thagan@barhsolutions.com",
+      "website": "https://barhsolutions.com/",
+      "states_served": [
+        "kentucky"
+      ],
+      "primary_region": "Kentucky Lake & Lake Barkley",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Kentucky Lake",
+        "Lake Barkley"
+      ],
+      "non_exclusive_lakes": [
+        "Lake Beshear",
+        "Ohio River"
+      ],
+      "other_service_areas": "Western Kentucky, southern Indiana and Middle Tennessee, including Henderson, Evansville, Owensboro, Clarksville and Nashville.",
+      "counties_served": [
+        "Webster County, KY",
+        "Hopkins County, KY",
+        "Crittenden County, KY"
+      ],
+      "counties_inferred": false,
+      "territory_by_state": {
+        "kentucky": "Barkley, Kentucky Lake"
+      },
+      "geo_coordinates": {
+        "lat": 37.3973,
+        "lng": -87.7628
+      },
+      "summary": "Bar H Solutions designs, fabricates and installs aluminum and steel docks for homes, marinas and HOAs on Kentucky Lake, Lake Barkley and waters across western Kentucky.",
+      "core_services": [
+        "Custom dock design",
+        "Fabrication",
+        "Delivery",
+        "Installation",
+        "Anchoring"
+      ],
+      "products": [
+        "Aluminum and steel docks",
+        "Platforms",
+        "Gable and hip roofs",
+        "Sundecks",
+        "Residential docks",
+        "Commercial and community dock systems"
+      ],
+      "site_planning": [
+        "Water depth",
+        "Seasonal water changes",
+        "Wind and waves",
+        "Shoreline conditions",
+        "Slip sizing"
+      ],
+      "shoreline_notes": "<p>Kentucky Lake and Lake Barkley sit side by side, joined by a canal, but they are run by different agencies. <strong>Kentucky Lake</strong> is a TVA reservoir, so docks need TVA Section 26a approval. <strong>Lake Barkley</strong> is a U.S. Army Corps of Engineers lake, where private docks need a Corps shoreline-use permit and are allowed only on eligible shoreline.</p><p>Both lakes are lowered several feet each winter and refilled in spring, and both have long stretches of open water where wind and waves build. Bar H Solutions plans each dock around water depth, seasonal water changes, wind and wave exposure, shoreline conditions and slip size.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)",
+        "USACE (Nashville District)"
+      ],
+      "permit_requirements": "Lake Barkley: U.S. Army Corps of Engineers shoreline-use permit for eligible sites, subject to the shoreline allocation and lake management plan. Kentucky Lake: TVA Section 26a approval for dock construction or alterations. Confirm the lake authority and local approvals before preparing the application.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "U.S. Army Corps of Engineers: Lake Barkley",
+          "url": "https://www.lrd.usace.army.mil/Missions/Recreation/Display/Article/3640773/lake-barkley/"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers: Lake Barkley shoreline management plan",
+          "url": "https://usace.contentdm.oclc.org/digital/api/collection/p16021coll7/id/19402/download"
+        },
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [
+        "Lake Barkley dock installation video (July 2024).",
+        "Dock photos and reels on the company Facebook page."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Who approves docks on Kentucky Lake and Lake Barkley?",
+          "answer": "Kentucky Lake is a TVA reservoir, so a dock needs TVA Section 26a approval. Lake Barkley is a Corps of Engineers lake, where a private dock needs a Corps shoreline-use permit and the site must be eligible under the shoreline allocation."
+        },
+        {
+          "question": "Does Bar H Solutions build community and marina docks?",
+          "answer": "Yes. Bar H Solutions builds residential docks as well as commercial, marina and HOA dock systems in aluminum and steel."
+        },
+        {
+          "question": "Does Bar H Solutions work outside western Kentucky?",
+          "answer": "The company lists southern Indiana and Middle Tennessee, including Evansville, Clarksville and Nashville, along with Lake Beshear and the Ohio River. Contact Bar H to confirm availability for your location."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application handling not confirmed (website explains TVA and USACE requirements)"
+      ]
+    },
+    {
+      "dealer_name": "Legacy Docks & Shoreline / Bennick Enterprises",
+      "short_name": "Legacy Docks & Shoreline",
+      "aka": [
+        "Legacy Docks & Shoreline",
+        "Bennick Enterprises"
+      ],
+      "slug": "legacy-docks-and-shoreline",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "",
+      "city": "Nebo",
+      "state": "north-carolina",
+      "zip": "28761",
+      "phone": "(828) 659-1000",
+      "additional_phones": [],
+      "lead_email": "LegacyDocksLKJ@gmail.com",
+      "website": "https://www.legacydockandshoreline.com/",
+      "states_served": [
+        "north-carolina"
+      ],
+      "primary_region": "Lake James & the Upper Catawba",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake James",
+        "Lake Rhodhiss",
+        "Lookout Shoals Lake",
+        "Lake Hickory"
+      ],
+      "non_exclusive_lakes": [
+        "Lake Norman"
+      ],
+      "other_service_areas": "Surrounding western North Carolina.",
+      "counties_served": [
+        "McDowell County, NC",
+        "Burke County, NC",
+        "Caldwell County, NC",
+        "Alexander County, NC",
+        "Catawba County, NC",
+        "Iredell County, NC",
+        "Lincoln County, NC",
+        "Mecklenburg County, NC"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "north-carolina": "James, Rhodhiss, Lookout, Hickory"
+      },
+      "geo_coordinates": {
+        "lat": 35.7151,
+        "lng": -81.9254
+      },
+      "summary": "Legacy Docks & Shoreline builds custom docks, boat lifts and shoreline stabilization on Lake James and the upper Catawba River lakes.",
+      "core_services": [
+        "Custom dock construction",
+        "Boat lifts",
+        "Shoreline stabilization",
+        "Erosion protection"
+      ],
+      "products": [
+        "Custom boat docks",
+        "Boat lifts",
+        "Shoreline stabilization systems"
+      ],
+      "site_planning": [
+        "Dock design and installation",
+        "Shoreline protection"
+      ],
+      "shoreline_notes": "<p>Lake James, Rhodhiss, Hickory, Lookout Shoals and Norman are all part of Duke Energy's <strong>Catawba-Wateree</strong> chain of hydro lakes. Duke Energy approves docks and shoreline work on these lakes through its shoreline/lake-access program, and the application includes a survey and plan and profile drawings.</p><p>County building and shoreline-stabilization approvals are separate, and using a Duke public access area to stage materials or equipment needs its own authorization. Legacy Docks & Shoreline pairs dock work with shoreline stabilization and erosion protection.</p>",
+      "permitting_authorities": [
+        "Duke Energy (Catawba-Wateree)",
+        "County building departments"
+      ],
+      "permit_requirements": "James, Rhodhiss, Hickory, Lookout Shoals and Norman: Duke Energy shoreline/lake-access approval under the Catawba-Wateree program; application documents include a survey and plan/profile drawings. Obtain applicable county or local building and shoreline-stabilization approvals. Using a Duke access area for construction materials or equipment requires separate authorization.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Duke Energy: Lake permits and shoreline activities",
+          "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Who approves docks on Lake James?",
+          "answer": "Lake James is a Duke Energy lake on the Catawba River. Docks need Duke Energy shoreline/lake-access approval, with a survey and plan and profile drawings, plus any county building and shoreline-stabilization approvals."
+        },
+        {
+          "question": "Does Legacy Docks & Shoreline do erosion control?",
+          "answer": "Yes. Along with custom docks and boat lifts, the company installs shoreline stabilization and erosion protection systems."
+        }
+      ],
+      "links": [
+        {
+          "label": "About Legacy Docks & Shoreline",
+          "url": "https://www.legacydockandshoreline.com/about"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed"
+      ]
+    },
+    {
+      "dealer_name": "Jarman Piers & Construction",
+      "short_name": "Jarman Piers",
+      "aka": [],
+      "slug": "jarman-piers-and-construction",
+      "profile": true,
+      "contact_name": "Jason Jarman",
+      "street_address": "",
+      "city": "Southmont",
+      "state": "north-carolina",
+      "zip": "27351",
+      "phone": "(336) 250-8185",
+      "additional_phones": [],
+      "lead_email": "jarmanjason@yahoo.com",
+      "website": "https://aluminummarineconstruction.com/",
+      "states_served": [
+        "north-carolina"
+      ],
+      "primary_region": "High Rock, Badin & Tillery",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "High Rock Lake",
+        "Badin Lake",
+        "Lake Tillery"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "Davidson County, NC",
+        "Rowan County, NC",
+        "Stanly County, NC",
+        "Montgomery County, NC"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "north-carolina": "High Rock, Badin, Tillery"
+      },
+      "geo_coordinates": {
+        "lat": 35.6612,
+        "lng": -80.2681
+      },
+      "summary": "Jarman Piers & Construction designs, builds and restores docks, piers, seawalls and boat lifts on High Rock Lake, Badin Lake and Lake Tillery.",
+      "core_services": [
+        "Dock and pier construction",
+        "Boat lifts",
+        "Seawalls",
+        "Waterfront restoration",
+        "Inland construction"
+      ],
+      "products": [
+        "Aluminum docks",
+        "Wood docks",
+        "Piers",
+        "Seawalls",
+        "Decks",
+        "Pilings",
+        "Boat lifts"
+      ],
+      "site_planning": [
+        "Design, construction and restoration of waterfront structures"
+      ],
+      "shoreline_notes": "<p>High Rock, Badin and Tillery are hydro lakes on the Yadkin&ndash;Pee Dee River, but they have different operators. <strong>High Rock</strong> and <strong>Badin (Narrows)</strong> are managed by <strong>Cube Carolinas</strong>, which issues written construction permits for eligible private recreational facilities after an on-site meeting and a shoreline eligibility review. <strong>Lake Tillery</strong> is a Duke Energy lake that follows Duke's shoreline/lake-access approval process.</p><p>High Rock is known for larger seasonal water-level changes than its downstream neighbors, which affects whether a stationary or floating dock is the better fit. Jarman Piers builds both aluminum and wood docks and piers.</p>",
+      "permitting_authorities": [
+        "Cube Carolinas (High Rock & Badin)",
+        "Duke Energy (Tillery)"
+      ],
+      "permit_requirements": "High Rock and Badin / Narrows: Cube Carolinas written construction permit for eligible private recreational facilities, including the required on-site meeting and shoreline eligibility review. Tillery: Duke Energy shoreline/lake-access approval. Check county building and shoreline-work requirements for the project parcel.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Cube Carolinas: Shoreline management",
+          "url": "https://cubecarolinas.com/shoreline-management/"
+        },
+        {
+          "label": "Cube Carolinas: Private recreation facility specifications",
+          "url": "https://cubecarolinas.com/wp-content/uploads/2024/07/Yadkin-SMP-Revision-Appendix-E-Private-Recreation-Facility-Specifications-6.7.2024.pdf"
+        },
+        {
+          "label": "Duke Energy: Lake permits and shoreline activities",
+          "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
+        }
+      ],
+      "project_highlights": [
+        "Stationary dock for the Mills family (company Facebook, November 2026)."
+      ],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "4.5 stars from 32 Google reviews, shown on Birdeye (December 2026).",
+          "url": "https://reviews.birdeye.com/jarman-piers-construction-147133371209358"
+        }
+      ],
+      "local_faqs": [
+        {
+          "question": "Who issues dock permits on High Rock Lake and Badin Lake?",
+          "answer": "Cube Carolinas manages High Rock and Badin (Narrows). It issues written construction permits for eligible private recreational facilities after an on-site meeting and a shoreline eligibility review."
+        },
+        {
+          "question": "Who approves docks on Lake Tillery?",
+          "answer": "Lake Tillery is a Duke Energy lake, so docks need Duke Energy shoreline/lake-access approval, plus any county building requirements."
+        }
+      ],
+      "links": [
+        {
+          "label": "About Jarman Piers",
+          "url": "https://aluminummarineconstruction.com/about-us-1"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "Riverwood Rd street number conflicts between listings; directory lists Lexington",
+        "permit application help not confirmed"
+      ]
+    },
+    {
+      "dealer_name": "760 Docks, LLC",
+      "short_name": "760 Docks",
+      "aka": [],
+      "slug": "760-docks",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "",
+      "city": "Denver",
+      "state": "north-carolina",
+      "zip": "28037",
+      "phone": "(704) 966-9437",
+      "additional_phones": [],
+      "lead_email": "hello@760docks.com",
+      "website": "https://www.760docks.com/",
+      "states_served": [
+        "north-carolina"
+      ],
+      "primary_region": "Lake Norman",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Norman"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "Catawba County, NC",
+        "Iredell County, NC",
+        "Lincoln County, NC",
+        "Mecklenburg County, NC"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "north-carolina": "Lake Norman"
+      },
+      "geo_coordinates": {
+        "lat": 35.5312,
+        "lng": -81.0298
+      },
+      "summary": "760 Docks designs, builds, remodels and repairs fixed and floating aluminum docks on Lake Norman, and includes dock permitting among its services.",
+      "core_services": [
+        "Dock design and construction",
+        "Remodeling",
+        "Dock repairs",
+        "Float replacement",
+        "Boat and PWC lift maintenance",
+        "Dock permitting"
+      ],
+      "products": [
+        "Fixed aluminum docks",
+        "Floating aluminum docks",
+        "Boat lifts",
+        "PWC lifts"
+      ],
+      "site_planning": [
+        "CAD dock layouts matched to shoreline topography",
+        "Lake Norman full-pond elevation and shoreline review"
+      ],
+      "shoreline_notes": "<p>Lake Norman is Duke Energy's largest lake on the Catawba River, and its full-pond elevation of 760 feet gives 760 Docks its name. Every dock is laid out against that elevation and the lot's shoreline, and the company's founder brings a background in surveying and CAD to that work.</p><p>Docks on Lake Norman need a <strong>Duke Energy shoreline/lake-access permit</strong>, supported by a survey and dock plan and profile drawings. County building and electrical approvals are separate, and staging construction through a Duke public access area needs its own authorization.</p>",
+      "permitting_authorities": [
+        "Duke Energy (Catawba-Wateree)",
+        "County building & electrical"
+      ],
+      "permit_requirements": "Lake Norman: Duke Energy shoreline/lake-access permit, supported by a survey and dock plan/profile drawings. County and local building and electrical approvals are separate. Staging construction through Duke public access areas requires access-area authorization.",
+      "dealer_permit_help": "760 Docks lists dock permitting among its services.",
+      "permit_sources": [
+        {
+          "label": "Duke Energy: Lake permits and shoreline activities",
+          "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
+        }
+      ],
+      "project_highlights": [
+        "Before-and-after and gallery sections on the 760 Docks website."
+      ],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "5.0 out of 5 from 4 Facebook reviews (December 2026).",
+          "url": ""
+        }
+      ],
+      "local_faqs": [
+        {
+          "question": "What permit do I need for a dock on Lake Norman?",
+          "answer": "Lake Norman docks need a Duke Energy shoreline/lake-access permit supported by a survey and dock plan and profile drawings. County building and electrical approvals are separate. 760 Docks lists dock permitting among its services."
+        },
+        {
+          "question": "Does 760 Docks repair or remodel existing docks?",
+          "answer": "Yes. 760 Docks remodels and repairs docks, replaces floats and maintains boat and PWC lifts on Lake Norman."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": []
+    },
+    {
+      "dealer_name": "Construction Specialties & Design Builders",
+      "short_name": "CSDB",
+      "aka": [],
+      "slug": "construction-specialties-and-design-builders",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "6475 Brevard Rd",
+      "city": "Etowah",
+      "state": "north-carolina",
+      "zip": "28729",
+      "phone": "(828) 890-3507",
+      "additional_phones": [],
+      "lead_email": "stephanie@csdb.builders",
+      "website": "https://www.csdb.builders/",
+      "states_served": [
+        "north-carolina",
+        "south-carolina"
+      ],
+      "primary_region": "Western NC & Upstate SC Lakes",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Lure",
+        "Summit Lake",
+        "Lake Adger",
+        "Lake Toxaway",
+        "Lake Glenville",
+        "Moss Lake",
+        "Lake Greenwood",
+        "Lake Bowen"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "General construction across western North Carolina and South Carolina; confirm dock-project availability for your lake.",
+      "counties_served": [
+        "Rutherford County, NC",
+        "Henderson County, NC",
+        "Polk County, NC",
+        "Transylvania County, NC",
+        "Jackson County, NC",
+        "Cleveland County, NC",
+        "Greenwood County, SC",
+        "Laurens County, SC",
+        "Newberry County, SC",
+        "Spartanburg County, SC"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "north-carolina": "NC: Lure, Summit, Adger, Toxaway, Glenville, Moss<br>SC: Greenwood, Bowen",
+        "south-carolina": "NC: Lure, Summit, Adger, Toxaway, Glenville, Moss<br>SC: Greenwood, Bowen"
+      },
+      "geo_coordinates": {
+        "lat": 35.3176,
+        "lng": -82.5937
+      },
+      "summary": "Construction Specialties & Design Builders is a western North Carolina builder and Flotation Systems dock dealer for lakes from Lake Lure to Lake Greenwood, with marina renovation experience.",
+      "core_services": [
+        "Flotation Systems aluminum dock sales",
+        "Marina renovation",
+        "Custom home construction",
+        "Remodeling"
+      ],
+      "products": [],
+      "site_planning": [
+        "Individual project planning and specifications"
+      ],
+      "shoreline_notes": "<p>Almost every lake in this territory has a different owner and its own dock rules. <strong>Lake Lure</strong> is owned by the town and needs a Lake Structure Permit. <strong>Lake Glenville</strong> is a Duke Energy lake. <strong>Lake Toxaway</strong> is a private community with architectural review for docks and boathouses. <strong>Moss Lake</strong> belongs to the City of Kings Mountain, <strong>Lake Greenwood</strong> needs a Greenwood County lake management or dock repair permit, and <strong>Lake Bowen</strong> docks need Spartanburg Water approval.</p><p>Construction Specialties &amp; Design Builders renovated the Town of Lake Lure's marina, and its general construction background covers custom residential and commercial projects.</p>",
+      "permitting_authorities": [
+        "Town of Lake Lure",
+        "Duke Energy",
+        "Lake Toxaway Community",
+        "City of Kings Mountain",
+        "Greenwood County",
+        "Spartanburg Water"
+      ],
+      "permit_requirements": "Lake Lure: town Lake Structure Permit. Glenville: Duke Energy lake-access approval. Toxaway: community architectural review for docks and boathouses. Moss Lake, NC: Kings Mountain lake permit and building permit. Greenwood: county Lake Management / Dock Repair permit. Bowen: Spartanburg Water approval for new or replacement docks. Summit and Adger: confirm current lake-specific procedures, shoreline rights and association or owner requirements, plus Henderson or Polk County review, before design.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Town of Lake Lure: Working on the lake",
+          "url": "https://www.townoflakelure.com/sites/default/files/fileattachments/community_development/page/2677/working_on_the_lake.pdf"
+        },
+        {
+          "label": "Duke Energy: Lake permits and shoreline activities",
+          "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
+        },
+        {
+          "label": "Lake Toxaway Community: Boathouse, dock and lake wall application",
+          "url": "https://laketoxawaycommunity.net/wp-content/uploads/2024/02/New-Boathouse-Dock-or-Lake-Wall-app-and-checklist.pdf"
+        },
+        {
+          "label": "City of Kings Mountain: Moss Lake permit",
+          "url": "https://www.cityofkm.com/DocumentCenter/View/5585/Moss-Lake-Permit"
+        },
+        {
+          "label": "City of Kings Mountain: Moss Lake plan review application",
+          "url": "https://www.cityofkm.com/DocumentCenter/View/72/Moss-Lake-Plan-Review-Application"
+        },
+        {
+          "label": "Greenwood County, SC: Permits",
+          "url": "https://www.greenwoodcounty-sc.gov/permits"
+        },
+        {
+          "label": "Spartanburg Water: Lake Bowen dock approvals (board minutes)",
+          "url": "https://www.spartanburgwater.org/files/files/MinutesWaterAugust2026.pdf#page=19"
+        },
+        {
+          "label": "Henderson County, NC: Permit center",
+          "url": "https://www.hendersoncountync.gov/permitcenter"
+        }
+      ],
+      "project_highlights": [
+        "Marina renovation for the Town of Lake Lure."
+      ],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "100% recommend from 9 Facebook reviews (December 2026), plus a Town of Lake Lure testimonial about the marina renovation.",
+          "url": "https://www.csdb.builders/about/testimonials"
+        }
+      ],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock on Lake Lure?",
+          "answer": "Yes. Lake Lure is owned by the town, and docks and other lake structures need a Town of Lake Lure Lake Structure Permit."
+        },
+        {
+          "question": "Who approves docks on Lake Greenwood and Lake Bowen?",
+          "answer": "Lake Greenwood docks need a Greenwood County Lake Management or Dock Repair permit. On Lake Bowen, new or replacement docks need Spartanburg Water approval."
+        }
+      ],
+      "links": [
+        {
+          "label": "CSDB testimonials",
+          "url": "https://www.csdb.builders/about/testimonials"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "dock configurations and dock permitting support not established",
+        "Summit Lake and Lake Adger permit procedures"
+      ]
     },
     {
       "dealer_name": "Buggs Island Dock Service",
       "short_name": "Buggs Island Dock",
+      "aka": [],
       "slug": "buggs-island-dock-service",
       "profile": true,
+      "contact_name": "Mike & Terry Denton",
       "street_address": "11632 Highway 15",
       "city": "Clarksville",
       "state": "virginia",
       "zip": "23927",
       "phone": "(434) 374-8028",
+      "additional_phones": [],
       "lead_email": "kerrlakedocks@gmail.com",
-      "website": "https://www.kerrlakedocks.com",
-      "states_served": ["virginia", "north-carolina"],
+      "website": "https://kerr-lake-docks.com/",
+      "states_served": [
+        "virginia",
+        "north-carolina"
+      ],
       "primary_region": "Kerr Lake (Buggs Island Lake)",
-      "exclusive_lakes": ["Kerr Lake (Buggs Island Lake)"],
-      "non_exclusive_lakes": [],
-      "counties_served": ["Mecklenburg County, VA", "Halifax County, VA", "Charlotte County, VA", "Vance County, NC", "Warren County, NC", "Granville County, NC"],
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Kerr Lake (Buggs Island Lake)"
+      ],
+      "non_exclusive_lakes": [
+        "Lake Gaston"
+      ],
+      "other_service_areas": "Surrounding Virginia and North Carolina communities.",
+      "counties_served": [
+        "Mecklenburg County, VA",
+        "Charlotte County, VA",
+        "Halifax County, VA",
+        "Vance County, NC",
+        "Warren County, NC",
+        "Halifax County, NC",
+        "Northampton County, NC"
+      ],
+      "counties_inferred": false,
       "territory_by_state": {
         "virginia": "Kerr Lake &ndash; Virginia",
         "north-carolina": "Kerr Lake &ndash; the portion that runs through North Carolina (not Scott Kerr Lake Reservoir, NC)"
       },
-      "permitting_authorities": ["USACE (Wilmington District)"],
-      "shoreline_notes": "<p>Kerr Lake, known locally as Buggs Island Lake, is a U.S. Army Corps of Engineers flood-control reservoir on the Roanoke River, straddling the Virginia&ndash;North Carolina line. Because the Corps stores floodwater here, the lake can rise many feet above normal pool after heavy rain upstream and then fall back over the following weeks. That makes <strong>floating aluminum docks</strong> the standard choice: the dock rides the water up and down while the anchoring and gangway keep it in place.</p><p>Private docks on Kerr Lake require a <strong>Shoreline Use Permit</strong> from the Corps of Engineers, and only lots next to areas zoned for limited development are eligible. The Corps sets limits on dock size, location and electrical service. Buggs Island Dock Service has built on Kerr Lake since 2006, and owners Mike and Terry Denton live on the lake, so they know the permitting process and the coves well.</p>",
-      "geo_coordinates": { "lat": 36.6243, "lng": -78.5572 },
-      "local_projects": [
-        { "image_url": "images/gallery-hip/Shannon-Miller-DS-Hip-2020.jpg", "alt_text": "Double-slip hip-roof floating aluminum boat dock on Kerr Lake near Clarksville, Virginia", "lake_name": "Kerr Lake", "dock_style": "Hip Roof", "caption": "Double-slip floating hip-roof dock on Kerr Lake." },
-        { "image_url": "images/gallery-gable/flotation-systems-gable-roof1.jpg", "alt_text": "Gable-roof floating aluminum boat dock on Buggs Island Lake", "lake_name": "Kerr Lake", "dock_style": "Gable Roof", "caption": "Gable-roof floating dock on Buggs Island Lake." },
-        { "image_url": "images/gallery-pp/flotation-systems-aluminum-pier-platform.jpg", "alt_text": "Floating aluminum pier and platform on Kerr Lake, North Carolina", "lake_name": "Kerr Lake", "dock_style": "Pier & Platform", "caption": "Floating pier and platform on the North Carolina side of Kerr Lake." }
+      "geo_coordinates": {
+        "lat": 36.6243,
+        "lng": -78.5572
+      },
+      "summary": "Buggs Island Dock Service designs and builds custom docks, decks and stairs on Kerr Lake (Buggs Island Lake) and Lake Gaston.",
+      "core_services": [
+        "Custom docks",
+        "Decks",
+        "Stairs",
+        "Dock monitoring",
+        "Boat dock accessories"
       ],
-      "reviews": [
-        { "author": "Homeowner", "location": "Kerr Lake, VA", "rating": 5, "quote": "Sample review text. Replace with a verified homeowner review before launch.", "placeholder": true }
+      "products": [
+        "Wood and aluminum docks",
+        "Floats",
+        "Buoys",
+        "Bumpers",
+        "Rub pads",
+        "Ladders",
+        "Rails",
+        "Boat and PWC accessories"
+      ],
+      "site_planning": [
+        "Custom design of docks, decks and stairs for lakefront lots"
+      ],
+      "shoreline_notes": "<p>Kerr Lake, known locally as Buggs Island Lake, is a U.S. Army Corps of Engineers flood-control reservoir on the Roanoke River, straddling the Virginia&ndash;North Carolina line. Because the Corps stores floodwater here, the lake can rise many feet above normal pool after heavy rain upstream and then fall back over the following weeks. That makes <strong>floating docks</strong> the standard choice: the dock rides the water up and down while the anchoring and gangway keep it in place.</p><p>Private docks on Kerr Lake need a Corps <strong>shoreline-use permit or license</strong> and are allowed only on eligible shoreline. Downstream, <strong>Lake Gaston</strong> is a Dominion Energy lake where docks need a Dominion Construction and Use Agreement. In Mecklenburg County, Virginia, the lake authority's approval comes before local building review.</p><p>Mike and Terry Denton have been Flotation Systems dealers since 2006 and build docks, decks and stairs for lakefront lots.</p>",
+      "permitting_authorities": [
+        "USACE (Wilmington District)",
+        "Dominion Energy (Lake Gaston)",
+        "Mecklenburg County, VA"
+      ],
+      "permit_requirements": "Buggs Island / John H. Kerr: U.S. Army Corps of Engineers shoreline-use permit or license for eligible private facilities on project lands and waters. Lake Gaston: Dominion Energy Construction and Use Agreement. Mecklenburg County zoning requires the lake authority's approval before local building review; confirm the requirements of the actual project county.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "U.S. Army Corps of Engineers, Wilmington District: John H. Kerr Lake shoreline management",
+          "url": "https://www.saw.usace.army.mil/Locations/District-Lakes-and-Dams/John-H-Kerr-1/Shoreline/"
+        },
+        {
+          "label": "Dominion Energy: Lake Gaston permitting",
+          "url": "https://www.dominionenergy.com/about/lakes-and-recreation/lake-gaston-and-roanoke-rapids-lake-nc/lake-gaston-roanoke-rapids-lake-permitting"
+        },
+        {
+          "label": "Mecklenburg County, VA: Zoning ordinance",
+          "url": "https://www.mecklenburgva.com/DocumentCenter/View/1233/Mecklenburg-Zoning-Ordinance-FINAL-10-13-2026#page=149"
+        }
+      ],
+      "project_highlights": [
+        "Accessible dock built for veterans (company website).",
+        "Aluminum gangway examples (company website)."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "photo": {
+        "src": "images/dealer/Mike-denton--Buggs-ilsand-dock-service.jpg",
+        "alt": "Mike Denton of Buggs Island Dock Service"
+      },
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock on Kerr Lake (Buggs Island Lake)?",
+          "answer": "Yes. Kerr Lake is managed by the U.S. Army Corps of Engineers, and private docks need a Corps shoreline-use permit or license on eligible shoreline. In Mecklenburg County, Virginia, that approval comes before local building review."
+        },
+        {
+          "question": "Why are floating docks recommended on Kerr Lake?",
+          "answer": "Kerr Lake is a flood-control reservoir, so its level can rise several feet after heavy rain and fall again over the following weeks. A floating dock rises and falls with the water, while a fixed dock can be flooded or left high and dry."
+        },
+        {
+          "question": "Do you serve the North Carolina side of Kerr Lake and Lake Gaston?",
+          "answer": "Yes. Buggs Island Dock Service serves the Virginia and North Carolina portions of Kerr Lake and also works on Lake Gaston. This does not include Scott Kerr Lake Reservoir, a different lake in western North Carolina."
+        }
+      ],
+      "links": [
+        {
+          "label": "Buggs Island Dock Service contact page",
+          "url": "https://kerr-lake-docks.com/contact-us/"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed",
+        "Facebook lists 916 Noblin Farm Rd; website address used"
+      ]
+    },
+    {
+      "dealer_name": "Shepco Development, Inc.",
+      "short_name": "Shepco Development",
+      "aka": [],
+      "slug": "shepco-development",
+      "profile": true,
+      "contact_name": "Matt Hageman",
+      "street_address": "",
+      "city": "Franklin",
+      "state": "texas",
+      "zip": "77856",
+      "phone": "(979) 810-0891",
+      "additional_phones": [],
+      "lead_email": "mhageman@shepcodevelopment.com",
+      "website": "https://shepcodevelopment.com/floating-docks/",
+      "states_served": [
+        "texas",
+        "oklahoma"
+      ],
+      "primary_region": "Texas & Southern Oklahoma Ponds",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Private ponds and lakes in Texas and southern Oklahoma"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "Company-wide service areas include the Brazos Valley, Bryan&ndash;College Station, Central Texas, the Hill Country, the I-35 corridor, the Texas Gulf Coast and South Texas; confirm dock availability for your location.",
+      "counties_served": [
+        "Robertson County, TX",
+        "Brazos County, TX"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "texas": "Private ponds of Texas and Southern Oklahoma",
+        "oklahoma": "Private ponds of Southern Oklahoma"
+      },
+      "geo_coordinates": {
+        "lat": 31.026,
+        "lng": -96.4853
+      },
+      "summary": "Shepco Development designs and installs custom aluminum floating docks for private ponds and lakes in Texas and southern Oklahoma, alongside pond and ranch development.",
+      "core_services": [
+        "Custom floating dock design and installation",
+        "Pond and lake development",
+        "Land and ranch construction"
+      ],
+      "products": [
+        "Aluminum floating docks",
+        "Hinged gangways",
+        "Stiff-arm anchoring",
+        "Cable anchoring",
+        "Bank mounts",
+        "Slide pipes"
+      ],
+      "site_planning": [
+        "Site visit",
+        "Shoreline slope",
+        "Water depth",
+        "Dock size and shape",
+        "Access",
+        "Gangway and anchor selection"
+      ],
+      "shoreline_notes": "<p>Private ponds in Texas and Oklahoma can drop sharply in drought and rise quickly after heavy rain. Shepco Development designs <strong>floating docks</strong> for those swings, with hinged gangways and a choice of stiff-arm or cable anchoring, bank mounts and slide pipes depending on slope and depth.</p><p>On private water, permits depend on the parcel. Start with owner permission and the property's jurisdiction; near the Texas base, Robertson County floodplain administration or Brazos County planning handles local floodplain review. Oklahoma floodplain approval depends on the local community, and Corps of Engineers authorization may apply where work affects federally regulated waters, even on private property.</p>",
+      "permitting_authorities": [
+        "Robertson County / Brazos County floodplain review",
+        "Oklahoma local floodplain administrators",
+        "USACE (where federally regulated waters are affected)"
+      ],
+      "permit_requirements": "Private ponds in Texas and southern Oklahoma: establish owner permission and parcel jurisdiction first. Robertson County floodplain administration or Brazos County planning handles local floodplain review near the Texas base; Oklahoma floodplain approval depends on the local community. U.S. Army Corps of Engineers authorization may apply where work affects federally regulated waters; private ownership alone does not establish an exemption.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Robertson County, TX: Floodplain administration",
+          "url": "https://www.co.robertson.tx.us/page/robertson.Emergency"
+        },
+        {
+          "label": "Brazos County, TX: Planning and development",
+          "url": "https://brazoscountytx.gov/road-and-bridge/planning-and-development/"
+        },
+        {
+          "label": "Oklahoma Water Resources Board: Water law and management in Oklahoma",
+          "url": "https://www.owrb.ok.gov/supply/ocwp/pdf_ocwp/WaterPlanUpdate/joint_committee/WATER%20LAW_MANAGEMENT%20IN%20OKLAHOMA.pdf#page=16"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, Fort Worth District: Regulatory permitting",
+          "url": "https://www.swf.usace.army.mil/Missions/Regulatory/Permitting/"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock on my private pond?",
+          "answer": "Possibly. Owner permission and the parcel's jurisdiction come first, then local floodplain review. Corps of Engineers authorization may apply if the work affects federally regulated waters; owning the pond does not by itself make it exempt."
+        },
+        {
+          "question": "How does Shepco plan a floating dock?",
+          "answer": "Shepco starts with a site visit and looks at shoreline slope, water depth, dock size and shape, and access, then chooses the gangway and anchoring, such as stiff-arm or cable anchoring, to suit your pond."
+        }
+      ],
+      "links": [
+        {
+          "label": "About Shepco Development",
+          "url": "https://shepcodevelopment.com/who-we-are/"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "phone numbers vary between homepage, Facebook and older dock page",
+        "local completed-dock gallery"
+      ]
+    },
+    {
+      "dealer_name": "Legacy Dock Repair, LLC",
+      "short_name": "Legacy Dock Repair",
+      "aka": [],
+      "slug": "legacy-dock-repair",
+      "profile": true,
+      "contact_name": "Brenden Milstead",
+      "street_address": "",
+      "city": "Piedmont",
+      "state": "south-carolina",
+      "zip": "29673",
+      "phone": "(864) 760-7838",
+      "additional_phones": [
+        {
+          "number": "(770) 329-3371",
+          "label": "Colin Burris"
+        }
+      ],
+      "lead_email": "Legacydocks@gmail.com",
+      "website": "https://legacydockrepair.com/",
+      "states_served": [
+        "south-carolina"
+      ],
+      "primary_region": "Lake Keowee & Lake Hartwell",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Keowee",
+        "Lake Hartwell"
+      ],
+      "non_exclusive_lakes": [
+        "Lake Lanier"
+      ],
+      "other_service_areas": "",
+      "counties_served": [
+        "Oconee County, SC",
+        "Pickens County, SC",
+        "Anderson County, SC",
+        "Hart County, GA",
+        "Franklin County, GA",
+        "Stephens County, GA"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "south-carolina": "Keowee, Hartwell<br>Non-Exclusive: Lanier"
+      },
+      "geo_coordinates": {
+        "lat": 34.7015,
+        "lng": -82.4643
+      },
+      "summary": "Legacy Dock Repair builds, restores, welds and redecks aluminum docks and installs shoreline steps on Lake Keowee and Lake Hartwell.",
+      "core_services": [
+        "Aluminum dock construction",
+        "Dock repair and restoration",
+        "Welding",
+        "Redecking",
+        "Shoreline steps"
+      ],
+      "products": [
+        "Aluminum docks",
+        "Wood and composite decking",
+        "Boat lift adjustments",
+        "Corps-approved step systems"
+      ],
+      "site_planning": [
+        "Quote intake with property address, photo of existing dock and project details"
+      ],
+      "shoreline_notes": "<p><strong>Lake Keowee</strong> is a Duke Energy lake that follows Duke's Keowee-Toxaway shoreline/lake-access approval process. <strong>Lake Hartwell</strong> is a U.S. Army Corps of Engineers reservoir on the South Carolina&ndash;Georgia line, where private docks need a Corps shoreline-use permit and the shoreline must be allocated for them.</p><p>Many docks on these lakes are aging, and Legacy Dock Repair focuses on restoring them: welding, redecking with wood or composite, repositioning lifts and adding Corps-approved shoreline steps.</p>",
+      "permitting_authorities": [
+        "Duke Energy (Keowee-Toxaway)",
+        "USACE (Savannah District)"
+      ],
+      "permit_requirements": "Keowee: Duke Energy shoreline/lake-access approval under the Keowee-Toxaway program. Hartwell: U.S. Army Corps of Engineers shoreline-use permit, subject to eligible shoreline allocation and site review. For Lake Lanier, confirm the state and exact lake before assigning a permitting authority.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Duke Energy: Lake permits and shoreline activities",
+          "url": "https://www.duke-energy.com/community/lakes/services/permits-shoreline-activities"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, Savannah District: Hartwell shoreline management",
+          "url": "https://www.sas.usace.army.mil/About/Divisions-and-Offices/Operations-Division/Hartwell-Dam-and-Lake/Shoreline-Management/"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, Savannah District: Hartwell shoreline management",
+          "url": "https://www.sas.usace.army.mil/About/Divisions-and-Offices/Operations-Division/Hartwell-Dam-and-Lake/Shoreline-Management/Hartwell-Permits/"
+        }
+      ],
+      "project_highlights": [
+        "Project photo gallery on the company website."
+      ],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "Website testimonials mention clear communication, fair pricing, dock restoration, lift repositioning and steps.",
+          "url": "https://legacydockrepair.com/"
+        }
       ],
       "local_faqs": [
-        { "question": "Do I need a permit for a dock on Kerr Lake (Buggs Island Lake)?", "answer": "Yes. Kerr Lake is managed by the U.S. Army Corps of Engineers, and private docks need a Corps Shoreline Use Permit. Your lot must border shoreline zoned for limited development. Buggs Island Dock Service can walk you through the process." },
-        { "question": "Why are floating docks recommended on Kerr Lake?", "answer": "Kerr Lake is a flood-control reservoir, so its level can rise several feet after heavy rain and fall again over the following weeks. A floating aluminum dock rises and falls with the water, while a fixed dock can be flooded or left high and dry." },
-        { "question": "Do you serve the North Carolina side of Kerr Lake?", "answer": "Yes. Buggs Island Dock Service serves both the Virginia and North Carolina portions of Kerr Lake. This does not include Scott Kerr Lake Reservoir, which is a different lake in western North Carolina." }
+        {
+          "question": "Can Legacy Dock Repair fix my existing aluminum dock?",
+          "answer": "Yes. The company restores aluminum docks with welding and redecking, adjusts and repositions boat lifts and adds shoreline steps. Send your address, a photo of the dock and project details for a free estimate."
+        },
+        {
+          "question": "Who approves docks on Lake Hartwell and Lake Keowee?",
+          "answer": "Lake Hartwell is a Corps of Engineers lake, so private docks need a Corps shoreline-use permit on allocated shoreline. Lake Keowee is a Duke Energy lake that uses Duke's Keowee-Toxaway shoreline approval process."
+        }
       ],
-      "_needs_verification": ["counties_served", "exclusive_lakes (spotlight also lists Lake Gaston, Lake Chesdin, Leesville Lake, Smith Mountain Lake)", "local_projects", "reviews"]
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "which Lake Lanier is meant",
+        "permit application help not confirmed"
+      ]
     },
-
-    { "dealer_name": "Waterfront Solutions, LLC", "slug": "waterfront-solutions", "profile": false, "city": "Northport", "state": "alabama", "states_served": ["alabama"], "territory_by_state": { "alabama": "Tuscaloosa and Hale County; Black Warrior River" } },
-    { "dealer_name": "Big Water Docks, LLC", "slug": "big-water-docks", "profile": false, "city": "Abbeville", "state": "alabama", "states_served": ["alabama"], "territory_by_state": { "alabama": "Lake Eufaula" } },
-    { "dealer_name": "DockPro USA", "slug": "dockpro-usa", "profile": false, "city": "Oakhurst", "state": "california", "states_served": ["california"], "territory_by_state": { "california": "Bass Lake" } },
-    { "dealer_name": "Bobsin Construction, Inc.", "slug": "bobsin-construction", "profile": false, "city": "Atascadero", "state": "california", "states_served": ["california"], "territory_by_state": { "california": "Lake Nacimiento" } },
-    { "dealer_name": "Neptune Docks", "slug": "neptune-docks", "profile": false, "city": "LaGrange", "state": "georgia", "states_served": ["georgia"], "territory_by_state": { "georgia": "West Point Lake<br>Non-Exclusive: Wedowee" } },
-    { "dealer_name": "Rock-N-Shoreline Inc.", "slug": "rock-n-shoreline", "profile": false, "city": "Newton", "state": "illinois", "states_served": ["illinois"], "territory_by_state": { "illinois": "Governor Bond" } },
-    { "dealer_name": "McCoy Marine", "slug": "mccoy-marine", "profile": false, "city": "Coal City", "state": "illinois", "states_served": ["illinois", "michigan"], "territory_by_state": { "illinois": "State of Illinois (with the exception of Lake Egypt and Mill Creek)", "michigan": "Michigan" } },
-    { "dealer_name": "Midwest Lakeside Solutions", "slug": "midwest-lakeside-solutions", "profile": false, "city": "Wichita", "state": "kansas", "states_served": ["kansas"], "territory_by_state": { "kansas": "Wichita, KS and surrounding private lakes" } },
-    { "dealer_name": "Dock Solutions of Kentucky", "slug": "dock-solutions-of-kentucky", "profile": false, "city": "Harrodsburg", "state": "kentucky", "states_served": ["kentucky"], "territory_by_state": { "kentucky": "Herrington Lake, Laurel Lake" } },
-    { "dealer_name": "Bar H Solutions, LLC", "slug": "bar-h-solutions", "profile": false, "city": "Providence", "state": "kentucky", "states_served": ["kentucky"], "territory_by_state": { "kentucky": "Barkley, Kentucky Lake" } },
-    { "dealer_name": "Legacy Docks & Shoreline / Bennick Enterprises", "slug": "legacy-docks-and-shoreline", "profile": false, "city": "Nebo", "state": "north-carolina", "states_served": ["north-carolina"], "territory_by_state": { "north-carolina": "James, Rhodhiss, Lookout, Hickory" } },
-    { "dealer_name": "Jarman Piers & Construction", "slug": "jarman-piers-and-construction", "profile": false, "city": "Lexington", "state": "north-carolina", "states_served": ["north-carolina"], "territory_by_state": { "north-carolina": "High Rock, Badin, Tillery" } },
-    { "dealer_name": "760 Docks, LLC", "slug": "760-docks", "profile": false, "city": "Denver", "state": "north-carolina", "states_served": ["north-carolina"], "territory_by_state": { "north-carolina": "Lake Norman" } },
-    { "dealer_name": "Construction Specialties & Design Builders", "slug": "construction-specialties-and-design-builders", "profile": false, "city": "Etowah", "state": "north-carolina", "states_served": ["north-carolina", "south-carolina"], "territory_by_state": { "north-carolina": "NC: Lure, Summit, Adger, Toxaway, Glenville, Moss<br>SC: Greenwood, Bowen", "south-carolina": "NC: Lure, Summit, Adger, Toxaway, Glenville, Moss<br>SC: Greenwood, Bowen" } },
-    { "dealer_name": "Shepco Development, Inc.", "slug": "shepco-development", "profile": false, "city": "Franklin", "state": "texas", "states_served": ["texas", "oklahoma"], "territory_by_state": { "texas": "Private ponds of Texas and Southern Oklahoma", "oklahoma": "Private ponds of Southern Oklahoma" } },
-    { "dealer_name": "Legacy Dock Repair, LLC", "slug": "legacy-dock-repair", "profile": false, "city": "Piedmont", "state": "south-carolina", "states_served": ["south-carolina"], "territory_by_state": { "south-carolina": "Keowee, Hartwell<br>Non-Exclusive: Lanier" } },
-    { "dealer_name": "Kirby Construction", "slug": "kirby-construction", "profile": false, "city": "Rogersville", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Cherokee<br>Non-Exclusive: Norris" } },
-    { "dealer_name": "Siegel Services", "slug": "siegel-services", "profile": false, "city": "Johnson City", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Boone, Watauga, South Holston, Patrick Henry" } },
-    { "dealer_name": "LMH Waterfront Construction, LLC", "slug": "lmh-waterfront-construction", "profile": false, "city": "Lenoir City", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Old Hickory<br>Non-Exclusive: Chickamauga, Nickajack" } },
-    { "dealer_name": "Drift Line Construction", "slug": "drift-line-construction", "profile": false, "city": "McDonald", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Exclusive: Watts Bar<br>Non-Exclusive: Chickamauga" } },
-    { "dealer_name": "Docks & Decks", "slug": "docks-and-decks", "profile": false, "city": "Sevierville", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Douglas Lake" } },
-    { "dealer_name": "Deck & Dock Builders", "slug": "deck-and-dock-builders", "profile": false, "city": "Rock Island", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Collins River, Rocky River, Caney Fork River, Center Hill" } },
-    { "dealer_name": "Winchester Boat Dock Co.", "slug": "winchester-boat-dock-co", "profile": false, "city": "Winchester", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Tims Ford" } },
-    { "dealer_name": "Lake Life Solutions, LLC", "slug": "lake-life-solutions", "profile": false, "city": "Counce", "state": "tennessee", "states_served": ["tennessee"], "territory_by_state": { "tennessee": "Pickwick" } },
-    { "dealer_name": "B & F Docks & Patios, LLC", "slug": "b-and-f-docks-and-patios", "profile": false, "city": "Rhome", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Eagle Mountain, Granbury, Bridgeport, Arlington, Weatherford, Lake Worth" } },
-    { "dealer_name": "Willis Construction", "slug": "willis-construction", "profile": false, "city": "College Station", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Lake Limestone" } },
-    { "dealer_name": "FS Texas", "slug": "fs-texas", "profile": false, "city": "Gordon", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Palo Pinto" } },
-    { "dealer_name": "Voth Construction", "slug": "voth-construction", "profile": false, "city": "Gainesville", "state": "texas", "states_served": ["texas"], "territory_by_state": { "texas": "Exclusive: Hubert H. Moss Lake" } }
+    {
+      "dealer_name": "Kirby Construction",
+      "short_name": "Kirby Construction",
+      "aka": [],
+      "slug": "kirby-construction",
+      "profile": true,
+      "contact_name": "Daniel Kirby",
+      "street_address": "",
+      "city": "Rogersville",
+      "state": "tennessee",
+      "zip": "37857",
+      "phone": "",
+      "additional_phones": [],
+      "lead_email": "",
+      "website": "",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Cherokee Lake",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Cherokee Lake"
+      ],
+      "non_exclusive_lakes": [
+        "Norris Lake"
+      ],
+      "other_service_areas": "",
+      "counties_served": [
+        "Jefferson County, TN",
+        "Grainger County, TN",
+        "Hamblen County, TN",
+        "Hawkins County, TN",
+        "Anderson County, TN",
+        "Campbell County, TN",
+        "Claiborne County, TN",
+        "Union County, TN"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "tennessee": "Cherokee<br>Non-Exclusive: Norris"
+      },
+      "geo_coordinates": {
+        "lat": 36.4073,
+        "lng": -83.0057
+      },
+      "summary": "Kirby Construction is the listed Flotation Systems aluminum boat dock dealer for Cherokee Lake, with additional service on Norris Lake.",
+      "core_services": [
+        "Flotation Systems aluminum dock sales"
+      ],
+      "products": [],
+      "site_planning": [],
+      "shoreline_notes": "<p>Cherokee Lake on the Holston River and Norris Lake on the Clinch and Powell rivers are TVA tributary reservoirs. Both are drawn down substantially each fall and winter for flood storage, so docks here are almost always <strong>floating</strong>, with gangways and anchoring designed for the full range between summer and winter pool.</p><p>Any new dock or dock alteration within TVA jurisdiction needs <strong>TVA Section 26a</strong> approval before construction.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Cherokee and Norris lakes: TVA Section 26a approval before dock construction or alterations within TVA jurisdiction. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical approvals for the project address.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit to build a dock on Cherokee Lake and Norris Lake?",
+          "answer": "Yes. Cherokee Lake and Norris Lake are TVA reservoirs, so a new dock, boathouse or dock alteration within TVA jurisdiction needs TVA Section 26a approval before construction starts. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical requirements for the property as well."
+        },
+        {
+          "question": "How do I reach Kirby Construction?",
+          "answer": "Use the quote form on this page or call Flotation Systems at 1-800-711-1785, and we will connect you with Kirby Construction."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "direct phone, email and website not found",
+        "services, products and projects"
+      ]
+    },
+    {
+      "dealer_name": "Siegel Services",
+      "short_name": "Siegel Services",
+      "aka": [],
+      "slug": "siegel-services",
+      "profile": true,
+      "contact_name": "Mark Siegel",
+      "street_address": "",
+      "city": "Johnson City",
+      "state": "tennessee",
+      "zip": "",
+      "phone": "(423) 794-7499",
+      "additional_phones": [],
+      "lead_email": "siegelservices@icloud.com",
+      "website": "http://siegel-services.com",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Tri-Cities Lakes",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Boone Lake",
+        "Watauga Lake",
+        "South Holston Lake",
+        "Fort Patrick Henry Lake"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "The Tri-Cities region of Tennessee.",
+      "counties_served": [
+        "Sullivan County, TN",
+        "Washington County, TN",
+        "Carter County, TN",
+        "Johnson County, TN",
+        "Washington County, VA"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "tennessee": "Boone, Watauga, South Holston, Patrick Henry"
+      },
+      "geo_coordinates": {
+        "lat": 36.3134,
+        "lng": -82.3535
+      },
+      "summary": "Siegel Services is a Johnson City land-services company and listed Flotation Systems aluminum boat dock dealer for Boone, Watauga, South Holston and Fort Patrick Henry lakes.",
+      "core_services": [
+        "Flotation Systems aluminum dock sales",
+        "Drainage",
+        "Erosion control",
+        "Trail building"
+      ],
+      "products": [],
+      "site_planning": [],
+      "shoreline_notes": "<p>The Tri-Cities lakes are TVA reservoirs in the mountains of northeast Tennessee. <strong>Watauga</strong> and <strong>South Holston</strong> are deep, clear tributary lakes with significant seasonal drawdowns and steep shorelines, while <strong>Boone</strong> and <strong>Fort Patrick Henry</strong> sit lower on the South Fork Holston. Floating docks with long gangways handle the changing levels best on most lots.</p><p>Every new dock or alteration within TVA jurisdiction needs <strong>TVA Section 26a</strong> approval. Siegel Services also handles drainage and erosion problems, which often come up on steep lakefront lots.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Boone, Watauga, South Holston and Fort Patrick Henry lakes: TVA Section 26a approval before dock construction or alterations within TVA jurisdiction. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical approvals for the project address.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit to build a dock on Boone Lake, Watauga Lake or South Holston Lake?",
+          "answer": "Yes. Boone Lake, Watauga Lake or South Holston Lake are TVA reservoirs, so a new dock, boathouse or dock alteration within TVA jurisdiction needs TVA Section 26a approval before construction starts. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical requirements for the property as well."
+        },
+        {
+          "question": "Can Siegel Services help with erosion on my lakefront lot?",
+          "answer": "Yes. Siegel Services handles drainage and erosion control as well as aluminum boat docks. Call (423) 794-7499."
+        }
+      ],
+      "links": [
+        {
+          "label": "Siegel Services on Facebook",
+          "url": "https://www.facebook.com/SiegelServices423"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "dock installation, product and permitting details",
+        "Virginia (South Holston) coverage"
+      ]
+    },
+    {
+      "dealer_name": "LMH Waterfront Construction, LLC",
+      "short_name": "LMH Waterfront",
+      "aka": [],
+      "slug": "lmh-waterfront-construction",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "63 Broad St NW",
+      "city": "Cleveland",
+      "state": "tennessee",
+      "zip": "37311",
+      "phone": "(423) 457-5982",
+      "additional_phones": [
+        {
+          "number": "(423) 454-3105",
+          "label": "office"
+        }
+      ],
+      "lead_email": "info@lmhwaterfront.com",
+      "website": "https://www.lmhwaterfront.com/",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Old Hickory & East Tennessee Lakes",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Old Hickory Lake"
+      ],
+      "non_exclusive_lakes": [
+        "Watts Bar Lake",
+        "Fort Loudoun Lake",
+        "Tellico Lake",
+        "Tims Ford Lake",
+        "Hiwassee River"
+      ],
+      "other_service_areas": "",
+      "counties_served": [
+        "Meigs County, TN",
+        "Bradley County, TN",
+        "Rhea County, TN",
+        "Polk County, TN",
+        "Loudon County, TN",
+        "Knox County, TN",
+        "Blount County, TN",
+        "Marion County, TN",
+        "Davidson County, TN",
+        "Sumner County, TN",
+        "Wilson County, TN",
+        "Trousdale County, TN",
+        "Monroe County, TN",
+        "Franklin County, TN",
+        "Moore County, TN",
+        "Coffee County, TN",
+        "Roane County, TN"
+      ],
+      "counties_inferred": false,
+      "territory_by_state": {
+        "tennessee": "Old Hickory<br>Also: Watts Bar, Fort Loudoun, Tellico, Tims Ford, Hiwassee River"
+      },
+      "geo_coordinates": {
+        "lat": 35.1595,
+        "lng": -84.8766
+      },
+      "summary": "LMH Waterfront Construction designs, builds and repairs stationary and floating docks across Tennessee and manages permit applications with TVA and the Corps of Engineers.",
+      "core_services": [
+        "Dock design and construction",
+        "Remodeling",
+        "Repairs",
+        "Boat and PWC lifts",
+        "Shoreline stabilization",
+        "Permit application management"
+      ],
+      "products": [
+        "Stationary docks",
+        "Floating docks",
+        "Boat lifts",
+        "PWC lifts",
+        "Shoreline protection"
+      ],
+      "site_planning": [
+        "Drafting",
+        "Elevation and contour checks",
+        "Site assessment",
+        "Dock layout"
+      ],
+      "shoreline_notes": "<p>LMH works on lakes run by two different agencies. <strong>Old Hickory Lake</strong>, near Nashville, is a U.S. Army Corps of Engineers lake on the Cumberland River, where private docks need a Corps shoreline-use permit and the shoreline must be allocated for them. <strong>Watts Bar, Fort Loudoun, Tellico and Tims Ford</strong> are TVA lakes that need TVA Section 26a approval.</p><p>LMH prepares permit applications and can act as an authorized agent with TVA, the Corps and other agencies. Its site work includes drafting and elevation and contour checks before a dock layout is set. Agency approval itself is never guaranteed.</p>",
+      "permitting_authorities": [
+        "USACE (Nashville District)",
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Old Hickory: U.S. Army Corps of Engineers shoreline-use permit, with private dock eligibility tied to the shoreline allocation and management plan. Watts Bar, Fort Loudoun, Tellico and Tims Ford: TVA Section 26a approval. Hiwassee River projects need confirmation of the exact reach and TVA jurisdiction. Check city and county building and electrical requirements.",
+      "dealer_permit_help": "LMH offers permit application preparation and authorized-agent coordination with TVA, the Corps of Engineers and other agencies.",
+      "permit_sources": [
+        {
+          "label": "U.S. Army Corps of Engineers: Old Hickory Lake shoreline management plan",
+          "url": "https://usace.contentdm.oclc.org/digital/api/collection/p16021coll7/id/870/download"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers: Old Hickory shoreline documents",
+          "url": "https://usace.contentdm.oclc.org/digital/api/collection/p16021coll7/id/16511/download"
+        },
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [
+        "Dock project posts and photos on the company Facebook page."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit for a dock on Old Hickory Lake?",
+          "answer": "Yes. Old Hickory is a Corps of Engineers lake, so a private dock needs a Corps shoreline-use permit, and eligibility depends on the shoreline allocation and management plan. LMH prepares permit applications and can coordinate with the Corps as your authorized agent."
+        },
+        {
+          "question": "Can LMH handle my TVA Section 26a permit?",
+          "answer": "LMH offers permit application preparation and authorized-agent coordination with TVA for lakes such as Watts Bar, Fort Loudoun, Tellico and Tims Ford. Approval is up to the agency."
+        }
+      ],
+      "links": [
+        {
+          "label": "LMH permit services",
+          "url": "https://www.lmhwaterfront.com/permits"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "directory lists Lenoir City; company website lists Cleveland"
+      ]
+    },
+    {
+      "dealer_name": "Drift Line Construction",
+      "short_name": "Drift Line",
+      "aka": [],
+      "slug": "drift-line-construction",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "",
+      "city": "Chattanooga",
+      "state": "tennessee",
+      "zip": "",
+      "phone": "(423) 451-6081",
+      "additional_phones": [],
+      "lead_email": "driftlineconstruction@gmail.com",
+      "website": "https://www.driftlineconstruction.com/",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Watts Bar Lake",
+      "exclusive": true,
+      "exclusive_lakes": [
+        "Watts Bar Lake"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "East Tennessee, including Chattanooga, Knoxville and Nashville.",
+      "counties_served": [
+        "Loudon County, TN",
+        "Meigs County, TN",
+        "Rhea County, TN",
+        "Roane County, TN",
+        "Hamilton County, TN",
+        "Knox County, TN",
+        "Davidson County, TN"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "tennessee": "Exclusive: Watts Bar"
+      },
+      "geo_coordinates": {
+        "lat": 35.0456,
+        "lng": -85.3097
+      },
+      "summary": "Drift Line Construction builds custom floating and stationary docks, lifts and decks and is the exclusive Flotation Systems dealer for Watts Bar Lake.",
+      "core_services": [
+        "Custom dock construction",
+        "Boat and jet ski lifts",
+        "Decks",
+        "Outdoor living projects"
+      ],
+      "products": [
+        "Floating docks",
+        "Stationary docks",
+        "Boat lifts",
+        "Jet ski lifts",
+        "Decks"
+      ],
+      "site_planning": [
+        "Site assessment",
+        "3D CAD visualization",
+        "Property and intended-use review",
+        "Material and finish selection",
+        "Owner oversight"
+      ],
+      "shoreline_notes": "<p>Watts Bar is a TVA main-stem reservoir on the Tennessee River between Knoxville and Chattanooga, with a modest winter drawdown and a lot of open water and barge traffic. Floating docks suit main-channel frontage, while protected coves can be good spots for stationary docks.</p><p>Docks on Watts Bar need <strong>TVA Section 26a</strong> approval, and Drift Line assists with Section 26a permits and approvals for its custom dock projects. Each project starts with a site assessment and a 3D CAD visualization of the dock.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Watts Bar Lake: TVA Section 26a approval before dock construction or alterations within TVA jurisdiction. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical approvals for the project address.",
+      "dealer_permit_help": "Drift Line assists with TVA Section 26a permits and approvals for custom dock projects.",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [
+        "Custom build and repair photos on the company Facebook page, including a custom project posted in November 2026."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Will Drift Line help with my Watts Bar dock permit?",
+          "answer": "Yes. Docks on Watts Bar need TVA Section 26a approval, and Drift Line assists with Section 26a permits and approvals for its custom dock projects."
+        },
+        {
+          "question": "Can I see my dock design before it is built?",
+          "answer": "Yes. Drift Line starts with a site assessment and uses 3D CAD visualization so you can review the layout, materials and finishes before construction."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "directory lists McDonald, TN; company website lists Chattanooga"
+      ]
+    },
+    {
+      "dealer_name": "Docks & Decks",
+      "short_name": "Docks & Decks",
+      "aka": [],
+      "slug": "docks-and-decks",
+      "profile": true,
+      "contact_name": "Aaron Feeney",
+      "street_address": "",
+      "city": "Sevierville",
+      "state": "tennessee",
+      "zip": "",
+      "phone": "(865) 908-8884",
+      "additional_phones": [],
+      "lead_email": "aaron@thedocksanddecks.com",
+      "website": "",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Douglas Lake",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Douglas Lake"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "Dandridge, Morristown, White Pine, Jefferson City, Sevierville, Knoxville, Newport and Watts Bar Estates.",
+      "counties_served": [
+        "Jefferson County, TN",
+        "Cocke County, TN",
+        "Sevier County, TN",
+        "Hamblen County, TN",
+        "Knox County, TN",
+        "Rhea County, TN"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "tennessee": "Douglas Lake"
+      },
+      "geo_coordinates": {
+        "lat": 35.8681,
+        "lng": -83.5618
+      },
+      "summary": "Docks & Decks builds docks, decks and outdoor living projects on Douglas Lake and around Sevierville, Dandridge and Morristown.",
+      "core_services": [
+        "Dock construction",
+        "Decks",
+        "Outdoor living projects"
+      ],
+      "products": [],
+      "site_planning": [],
+      "shoreline_notes": "<p>Douglas Lake on the French Broad River is a TVA tributary reservoir with one of the largest winter drawdowns in the TVA system. At winter pool, wide mud flats are exposed and the water can be a long way from the summer shoreline, so docks here are <strong>floating</strong>, with gangways and anchoring that track the full drop.</p><p>Any new dock or alteration within TVA jurisdiction needs <strong>TVA Section 26a</strong> approval before construction.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Douglas Lake: TVA Section 26a approval before dock construction or alterations within TVA jurisdiction. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical approvals for the project address.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit to build a dock on Douglas Lake?",
+          "answer": "Yes. Douglas Lake is TVA reservoir, so a new dock, boathouse or dock alteration within TVA jurisdiction needs TVA Section 26a approval before construction starts. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical requirements for the property as well."
+        },
+        {
+          "question": "Why do Douglas Lake docks need to float?",
+          "answer": "Douglas Lake has a very large winter drawdown. A floating dock with a long gangway and the right anchoring follows the water down and back up, while a fixed dock would sit on dry ground for months."
+        }
+      ],
+      "links": [
+        {
+          "label": "Docks & Decks on Facebook",
+          "url": "https://www.facebook.com/thedocksanddecks/"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "website showed a parked page",
+        "permitting and site planning"
+      ]
+    },
+    {
+      "dealer_name": "Deck & Dock Builders",
+      "short_name": "Deck & Dock Builders",
+      "aka": [
+        "Dock & Deck Builders"
+      ],
+      "slug": "deck-and-dock-builders",
+      "profile": true,
+      "contact_name": "Greg Cotten",
+      "street_address": "1967 Rock Island Rd",
+      "city": "Rock Island",
+      "state": "tennessee",
+      "zip": "38581",
+      "phone": "(931) 686-2373",
+      "additional_phones": [
+        {
+          "number": "(931) 212-5398",
+          "label": "cell"
+        }
+      ],
+      "lead_email": "gcotton@blomand.net",
+      "website": "",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Center Hill & the Rock Island Rivers",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Center Hill Lake",
+        "Caney Fork River",
+        "Collins River",
+        "Rocky River"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "DeKalb County, TN",
+        "Putnam County, TN",
+        "White County, TN",
+        "Warren County, TN"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "tennessee": "Collins River, Rocky River, Caney Fork River, Center Hill"
+      },
+      "geo_coordinates": {
+        "lat": 35.8084,
+        "lng": -85.643
+      },
+      "summary": "Deck & Dock Builders builds and installs aluminum boat docks on Center Hill Lake and the Caney Fork, Collins and Rocky rivers around Rock Island.",
+      "core_services": [
+        "Boat dock construction",
+        "Installation"
+      ],
+      "products": [
+        "Gable-roof docks",
+        "Double-slip gable docks",
+        "Dock accessories"
+      ],
+      "site_planning": [],
+      "shoreline_notes": "<p><strong>Center Hill Lake</strong> is a deep U.S. Army Corps of Engineers reservoir on the Caney Fork River, with steep, rocky banks and noticeable seasonal level changes. The Corps' regional general permit covers qualifying maintenance and modification of <em>existing</em> private docks but does not apply to new private docks, so talk with the Corps' Nashville District before designing a new one.</p><p>Around Rock Island, the Collins, Rocky and Caney Fork rivers each need reach-specific checks on jurisdiction and floodplain review.</p>",
+      "permitting_authorities": [
+        "USACE (Nashville District)"
+      ],
+      "permit_requirements": "Center Hill: consult the U.S. Army Corps of Engineers Nashville District before design. Regional general permit 25-RGP-01 covers qualifying maintenance or modification of existing private docks but lists new private docks as not applicable, and approval remains subject to the lake's shoreline management plan. Collins, Rocky and Caney Fork river projects need reach-specific jurisdiction and floodplain review.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "U.S. Army Corps of Engineers: Regional general permit 25-RGP-01",
+          "url": "https://publibrary.sec.usace.army.mil/api/download?filename=25-RGP-01+for+Website.pdf&id=f9085c42-f7ac-4658-bde1-e6e803573b3c&preview=true&token="
+        },
+        {
+          "label": "U.S. Army Corps of Engineers: Center Hill Lake",
+          "url": "https://www.lrd.usace.army.mil/Missions/Recreation/Display/Article/3640529/center-hill-lake/"
+        }
+      ],
+      "project_highlights": [
+        "Gable-roof dock on Center Hill Lake (company Facebook, 2020).",
+        "Double-slip gable-roof dock (company Facebook, 2020).",
+        "Dock on the Caney Fork River (company Facebook, 2020)."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "photo": {
+        "src": "images/dealer/Dealer-Greg-Cotton.jpg",
+        "alt": "Greg Cotten of Deck & Dock Builders"
+      },
+      "local_faqs": [
+        {
+          "question": "Can I build a new private dock on Center Hill Lake?",
+          "answer": "Check with the Corps of Engineers first. The Corps' regional general permit covers maintenance and modification of existing private docks on Center Hill but not new private docks, and every approval follows the lake's shoreline management plan."
+        },
+        {
+          "question": "Does Deck & Dock Builders build on the rivers around Rock Island?",
+          "answer": "Yes. Its territory includes the Collins, Rocky and Caney Fork rivers as well as Center Hill Lake. River projects need reach-specific checks on jurisdiction and floodplain review."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "permit application help not confirmed",
+        "manufacturer spotlight uses the name Dock & Deck Builders"
+      ]
+    },
+    {
+      "dealer_name": "Winchester Boat Dock Co.",
+      "short_name": "Winchester Boat Dock",
+      "aka": [],
+      "slug": "winchester-boat-dock-co",
+      "profile": true,
+      "contact_name": "Michael Thomason",
+      "street_address": "3558 Lynchburg Rd",
+      "city": "Winchester",
+      "state": "tennessee",
+      "zip": "37398",
+      "phone": "(931) 308-0283",
+      "additional_phones": [
+        {
+          "number": "(931) 203-4068",
+          "label": ""
+        }
+      ],
+      "lead_email": "Winchester.docks@outlook.com",
+      "website": "https://www.winchesterboatdocks.com/",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Tims Ford Lake",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Tims Ford Lake"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "Surrounding areas near Tims Ford Lake.",
+      "counties_served": [
+        "Franklin County, TN",
+        "Moore County, TN"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "tennessee": "Tims Ford"
+      },
+      "geo_coordinates": {
+        "lat": 35.1859,
+        "lng": -86.1122
+      },
+      "summary": "Winchester Boat Dock Co. builds, repairs and relocates docks, installs lifts and stabilizes shorelines on Tims Ford Lake, and helps owners with TVA dock permits.",
+      "core_services": [
+        "New and used docks",
+        "Dock repairs and maintenance",
+        "Dock removal and relocation",
+        "Shoreline stabilization",
+        "Boat lifts",
+        "TVA dock permit assistance"
+      ],
+      "products": [
+        "Flotation Systems aluminum docks",
+        "Steel docks fabricated in-house",
+        "HydroHoist lifts",
+        "Gangways",
+        "Wood and concrete piers",
+        "Floats",
+        "Anchors",
+        "Storage and kayak racks"
+      ],
+      "site_planning": [
+        "Existing pier assessment",
+        "Shoreline preparation",
+        "Dock style",
+        "Project complexity",
+        "Anchoring"
+      ],
+      "shoreline_notes": "<p>Tims Ford Lake is a TVA tributary reservoir on the Elk River in Franklin and Moore counties, with clear water, rocky points and a seasonal winter drawdown. Floating docks anchored for the drawdown are the norm, and many lots already have a pier or walkway that can be reused or upgraded.</p><p>Every new dock or alteration within TVA jurisdiction needs <strong>TVA Section 26a</strong> approval. Winchester Boat Dock Co. assists with TVA dock permits and looks at existing piers, shoreline preparation, dock style and anchoring when planning a project.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Tims Ford Lake: TVA Section 26a approval before dock construction or alterations within TVA jurisdiction. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical approvals for the project address.",
+      "dealer_permit_help": "Winchester Boat Dock Co. offers TVA dock permit assistance.",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [
+        "Our Work gallery of completed projects on the company website."
+      ],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "Website testimonials praise professionalism, build quality and follow-through.",
+          "url": "https://www.winchesterboatdocks.com/"
+        }
+      ],
+      "local_faqs": [
+        {
+          "question": "Do I need a TVA permit for a dock on Tims Ford Lake?",
+          "answer": "Yes. Tims Ford is a TVA reservoir, so a new dock or dock alteration needs TVA Section 26a approval before work starts. Winchester Boat Dock Co. offers TVA dock permit assistance."
+        },
+        {
+          "question": "Can my existing pier be reused with a new dock?",
+          "answer": "Often it can. Winchester Boat Dock Co. assesses existing piers and shoreline preparation as part of planning, and builds wood and concrete piers and gangways when a new one is needed."
+        },
+        {
+          "question": "Can Winchester Boat Dock Co. move or remove an old dock?",
+          "answer": "Yes. The company handles dock removal and relocation as well as repairs, maintenance and new and used docks."
+        }
+      ],
+      "links": [
+        {
+          "label": "Winchester Boat Dock contact page",
+          "url": "https://www.winchesterboatdocks.com/contact"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": []
+    },
+    {
+      "dealer_name": "Lake Life Solutions, LLC",
+      "short_name": "Lake Life Solutions",
+      "aka": [],
+      "slug": "lake-life-solutions",
+      "profile": true,
+      "contact_name": "Joe",
+      "street_address": "11310 Tennessee Highway 57, Suite D",
+      "city": "Counce",
+      "state": "tennessee",
+      "zip": "38326",
+      "phone": "(731) 438-2505",
+      "additional_phones": [],
+      "lead_email": "joe@lakelifesolutionsllc.com",
+      "website": "https://lakelifesolutionsllc.com/",
+      "states_served": [
+        "tennessee"
+      ],
+      "primary_region": "Pickwick Lake",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Pickwick Lake"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "Hardin County, TN",
+        "Lauderdale County, AL",
+        "Colbert County, AL",
+        "Tishomingo County, MS"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "tennessee": "Pickwick"
+      },
+      "geo_coordinates": {
+        "lat": 35.0398,
+        "lng": -88.2709
+      },
+      "summary": "Lake Life Solutions is a family-owned Counce company building custom docks, boathouses and lifts on Pickwick Lake.",
+      "core_services": [
+        "Custom residential docks and boathouses",
+        "Boat lifts",
+        "Jet ski ports",
+        "Dock accessories"
+      ],
+      "products": [
+        "Residential docks",
+        "Boathouses",
+        "Boat lifts",
+        "PWC ports",
+        "Boat covers",
+        "Synthetic bunk covers"
+      ],
+      "site_planning": [
+        "Dock layouts tailored to the shoreline and how you use the lake"
+      ],
+      "shoreline_notes": "<p>Pickwick Lake is a TVA main-stem reservoir on the Tennessee River where Tennessee, Alabama and Mississippi meet. It has a modest winter drawdown, busy boat and barge traffic and wide open stretches where wind builds, so docks are laid out for the specific shoreline and exposure.</p><p>Any new dock or alteration within TVA jurisdiction needs <strong>TVA Section 26a</strong> approval before construction.</p>",
+      "permitting_authorities": [
+        "TVA (Section 26a)"
+      ],
+      "permit_requirements": "Pickwick Lake: TVA Section 26a approval before dock construction or alterations within TVA jurisdiction. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical approvals for the project address.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "TVA: Shoreline construction FAQ",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/shoreline-construction-faq"
+        },
+        {
+          "label": "TVA: Section 26a regulations",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-regulations"
+        },
+        {
+          "label": "TVA: Section 26a jurisdiction",
+          "url": "https://www.tva.com/environment/shoreline-construction-permits/section-26a-jurisdiction"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [
+        {
+          "text": "100% recommend from 5 Facebook reviews (December 2026).",
+          "url": ""
+        }
+      ],
+      "local_faqs": [
+        {
+          "question": "Do I need a permit to build a dock on Pickwick Lake?",
+          "answer": "Yes. Pickwick Lake is TVA reservoir, so a new dock, boathouse or dock alteration within TVA jurisdiction needs TVA Section 26a approval before construction starts. TVA reviews site eligibility, navigation and flood impacts. Check local building and electrical requirements for the property as well."
+        },
+        {
+          "question": "Does Lake Life Solutions build boathouses?",
+          "answer": "Yes. Lake Life Solutions builds custom residential docks and boathouses and installs boat lifts, jet ski ports and dock accessories. You can also visit its location on Highway 57 in Counce."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "Alabama and Mississippi shoreline coverage inferred",
+        "permit application help not confirmed"
+      ]
+    },
+    {
+      "dealer_name": "B & F Docks & Patios, LLC",
+      "short_name": "B&F Docks",
+      "aka": [
+        "B&F Docks & Fencing"
+      ],
+      "slug": "b-and-f-docks-and-patios",
+      "profile": true,
+      "contact_name": "",
+      "street_address": "",
+      "city": "Rhome",
+      "state": "texas",
+      "zip": "76078",
+      "phone": "(817) 929-4826",
+      "additional_phones": [],
+      "lead_email": "bandfbuilt@gmail.com",
+      "website": "https://bfdocks.com/",
+      "states_served": [
+        "texas"
+      ],
+      "primary_region": "Eagle Mountain & DFW Lakes",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Eagle Mountain Lake",
+        "Lake Granbury",
+        "Lake Bridgeport",
+        "Lake Arlington",
+        "Lake Weatherford",
+        "Lake Worth"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "Fort Worth and surrounding North Texas communities.",
+      "counties_served": [
+        "Tarrant County, TX",
+        "Wise County, TX",
+        "Hood County, TX",
+        "Parker County, TX",
+        "Jack County, TX"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "texas": "Eagle Mountain, Granbury, Bridgeport, Arlington, Weatherford, Lake Worth"
+      },
+      "geo_coordinates": {
+        "lat": 33.0543,
+        "lng": -97.4714
+      },
+      "summary": "B&F Docks builds boat docks and lifts on Eagle Mountain Lake, Lake Granbury and other Fort Worth-area lakes, along with fencing and outdoor structures.",
+      "core_services": [
+        "Boat docks",
+        "Boat lifts",
+        "Custom wood and metal fencing",
+        "Outdoor construction"
+      ],
+      "products": [
+        "Boat docks",
+        "Boat lifts",
+        "Wood fences",
+        "Metal fences",
+        "Custom outdoor structures"
+      ],
+      "site_planning": [
+        "Custom planning for waterfront and property improvements"
+      ],
+      "shoreline_notes": "<p>Every lake in the Fort Worth area has its own dock rules. <strong>Eagle Mountain Lake</strong> and <strong>Lake Bridgeport</strong> are Tarrant Regional Water District lakes that need a TRWD General Improvement Permit. <strong>Lake Granbury</strong> is a Brazos River Authority lake that needs an On-Water Facility Permit. <strong>Lake Arlington</strong>, <strong>Lake Weatherford</strong> and <strong>Lake Worth</strong> are city lakes with their own dock permits.</p><p>North Texas reservoirs can drop several feet in drought, so floating docks and adjustable walkways are common choices.</p>",
+      "permitting_authorities": [
+        "Tarrant Regional Water District",
+        "Brazos River Authority",
+        "City of Arlington",
+        "City of Weatherford",
+        "City of Fort Worth (Lake Worth)"
+      ],
+      "permit_requirements": "Eagle Mountain and Bridgeport: TRWD General Improvement Permit for individual docks. Granbury: Brazos River Authority On-Water Facility Permit. Arlington: city dock permit and license requirements. Weatherford: city dock construction or alteration permit. Lake Worth: Lake Worth Management Office construction approval. Submit lake-specific site plans and check separate local building and electrical requirements for the property.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Tarrant Regional Water District: Permits",
+          "url": "https://www.trwd.com/resources/permits/"
+        },
+        {
+          "label": "Brazos River Authority: Lake Granbury permits",
+          "url": "https://brazos.org/about-us/reservoirs/lake-granbury/living-lakeside-at-lake-granbury/lake-permits"
+        },
+        {
+          "label": "City of Arlington, TX: Lake Arlington ordinance",
+          "url": "https://www.arlingtontx.gov/files/assets/city/v/2/city-secretary/documents/city-code-of-ordinances/lake-arlington-chapter.pdf#page=27"
+        },
+        {
+          "label": "City of Weatherford, TX: Dock permit application",
+          "url": "https://www.weatherfordtx.gov/DocumentCenter/View/1649/Dock-Permit-Application"
+        },
+        {
+          "label": "City of Fort Worth: Lake Worth construction permit",
+          "url": "https://www.fortworthtexas.gov/departments/property-management/real-estate-division/lake-worth-lease-management-section/lake-worth-construction-permit"
+        }
+      ],
+      "project_highlights": [
+        "Previous Jobs and Gallery sections on the company website."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "What permit do I need for a dock on Eagle Mountain Lake?",
+          "answer": "Eagle Mountain Lake and Lake Bridgeport are Tarrant Regional Water District lakes, and individual docks need a TRWD General Improvement Permit."
+        },
+        {
+          "question": "Who approves docks on Lake Granbury?",
+          "answer": "Lake Granbury is a Brazos River Authority lake. A dock needs a BRA On-Water Facility Permit, plus any local building and electrical approvals."
+        },
+        {
+          "question": "Does B&F work outside Dallas-Fort Worth?",
+          "answer": "B&F serves Eagle Mountain, Granbury, Bridgeport, Arlington, Weatherford and Lake Worth and surrounding North Texas communities. Call (817) 929-4826 about other locations."
+        }
+      ],
+      "links": [
+        {
+          "label": "B&F Docks on Facebook",
+          "url": "https://www.facebook.com/p/BF-Docks-And-Patio-61563822906660/"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "current branding is B&F Docks & Fencing; bfdocks.com redirects to bandfbuilds.com",
+        "permit application help not confirmed"
+      ]
+    },
+    {
+      "dealer_name": "Willis Construction",
+      "short_name": "Willis Construction",
+      "aka": [],
+      "slug": "willis-construction",
+      "profile": true,
+      "contact_name": "Chris Willis",
+      "street_address": "",
+      "city": "College Station",
+      "state": "texas",
+      "zip": "",
+      "phone": "",
+      "additional_phones": [],
+      "lead_email": "",
+      "website": "",
+      "states_served": [
+        "texas"
+      ],
+      "primary_region": "Lake Limestone",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Limestone"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "Limestone County, TX",
+        "Robertson County, TX",
+        "Leon County, TX"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "texas": "Lake Limestone"
+      },
+      "geo_coordinates": {
+        "lat": 30.628,
+        "lng": -96.3344
+      },
+      "summary": "Willis Construction is the listed Flotation Systems aluminum boat dock dealer for Lake Limestone.",
+      "core_services": [
+        "Flotation Systems aluminum dock sales"
+      ],
+      "products": [],
+      "site_planning": [],
+      "shoreline_notes": "<p>Lake Limestone is a Brazos River Authority reservoir on the Navasota River, spanning Limestone, Robertson and Leon counties. Like many Central Texas lakes it can fall noticeably in drought, so dock layouts need to allow for low water.</p><p>A dock on Lake Limestone needs a <strong>Brazos River Authority On-Water Facility Permit</strong>. BRA reviews your ownership or lease rights and the project plans, and shoreline changes such as retaining walls or dredging may need a separate improvement permit.</p>",
+      "permitting_authorities": [
+        "Brazos River Authority"
+      ],
+      "permit_requirements": "Lake Limestone: Brazos River Authority On-Water Facility Permit for a dock; adjoining ownership or lease rights and project plans are reviewed. Shoreline alterations such as retaining walls or dredging may need a separate improvement permit. Confirm county floodplain and electrical approvals at the project address.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Brazos River Authority: Lake Limestone permits",
+          "url": "https://brazos.org/about-us/reservoirs/lake-limestone/living-lakeside-at-lake-limestone/lake-permits"
+        },
+        {
+          "label": "Brazos River Authority: Lake Limestone regulations",
+          "url": "https://brazos.org/about-us/reservoirs/lake-limestone/lake-regulations"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "What permit do I need for a dock on Lake Limestone?",
+          "answer": "A Brazos River Authority On-Water Facility Permit. BRA reviews your adjoining ownership or lease rights and the project plans. Retaining walls, dredging and other shoreline changes may need a separate improvement permit."
+        },
+        {
+          "question": "How do I reach Willis Construction?",
+          "answer": "Use the quote form on this page or call Flotation Systems at 1-800-711-1785, and we will connect you with Willis Construction."
+        }
+      ],
+      "links": [],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "direct phone, email and website not found",
+        "services, products and projects"
+      ]
+    },
+    {
+      "dealer_name": "FS Texas",
+      "short_name": "FS Texas",
+      "aka": [
+        "Flotation Systems Texas"
+      ],
+      "slug": "fs-texas",
+      "profile": true,
+      "contact_name": "Caleb Burk",
+      "street_address": "308 Cove Rd",
+      "city": "Gordon",
+      "state": "texas",
+      "zip": "76453",
+      "phone": "(817) 565-4450",
+      "additional_phones": [
+        {
+          "number": "(817) 658-8641",
+          "label": "Caleb Burk"
+        }
+      ],
+      "lead_email": "fstexasllc@gmail.com",
+      "website": "",
+      "states_served": [
+        "texas"
+      ],
+      "primary_region": "Lake Palo Pinto",
+      "exclusive": false,
+      "exclusive_lakes": [
+        "Lake Palo Pinto"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "",
+      "counties_served": [
+        "Palo Pinto County, TX"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "texas": "Palo Pinto"
+      },
+      "geo_coordinates": {
+        "lat": 32.5468,
+        "lng": -98.3664
+      },
+      "summary": "FS Texas sells and installs Flotation Systems aluminum boat docks on Lake Palo Pinto, southwest of Mineral Wells.",
+      "core_services": [
+        "Aluminum boat dock sales",
+        "Installation"
+      ],
+      "products": [
+        "Flotation Systems aluminum docks"
+      ],
+      "site_planning": [],
+      "shoreline_notes": "<p>Lake Palo Pinto is a water-supply reservoir southwest of Mineral Wells controlled by Palo Pinto County Municipal Water District No. 1. Like other West Texas lakes it can drop significantly in drought, which favors floating docks that can follow the water.</p><p>Dock-specific permit rules for Lake Palo Pinto were not found in official public sources. Contact the water district at 940-328-7712 to confirm dock eligibility and construction approval, and check county floodplain requirements, before design.</p>",
+      "permitting_authorities": [
+        "Palo Pinto County Municipal Water District No. 1"
+      ],
+      "permit_requirements": "Lake Palo Pinto: current dock-specific permit rules were not found in official public sources. Texas Parks and Wildlife identifies Palo Pinto County Municipal Water District No. 1 (940-328-7712) as the controlling authority. Confirm dock eligibility, construction approval and county floodplain requirements directly before design.",
+      "dealer_permit_help": "",
+      "permit_sources": [
+        {
+          "label": "Texas Parks and Wildlife: Lake Palo Pinto",
+          "url": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/palo_pinto/index.phtml"
+        }
+      ],
+      "project_highlights": [],
+      "local_projects": [
+        {
+          "image_url": "images/dealer/Caleb-Burke-Triple-Slip-GR.jpg",
+          "alt_text": "Triple-slip gable-roof aluminum boat dock built by FS Texas",
+          "lake_name": "Texas",
+          "dock_style": "Triple-Slip Gable Roof",
+          "caption": "Triple-slip gable-roof dock by FS Texas."
+        }
+      ],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "Who approves docks on Lake Palo Pinto?",
+          "answer": "Palo Pinto County Municipal Water District No. 1 controls Lake Palo Pinto. Call the district at 940-328-7712 to confirm dock eligibility and construction approval, and check county floodplain requirements, before design."
+        },
+        {
+          "question": "How do I contact FS Texas?",
+          "answer": "Call FS Texas at (817) 565-4450, or Caleb Burk at (817) 658-8641, or use the quote form on this page."
+        }
+      ],
+      "links": [
+        {
+          "label": "Flotation Systems Texas on Facebook",
+          "url": "https://www.facebook.com/flotationsystemstexas/"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": [
+        "social page lists Santo; manufacturer spotlight lists Gordon",
+        "spotlight also lists Possum Kingdom and Hubbard Creek"
+      ]
+    },
+    {
+      "dealer_name": "Voth Construction",
+      "short_name": "Voth Construction",
+      "aka": [],
+      "slug": "voth-construction",
+      "profile": true,
+      "contact_name": "Dawson Voth",
+      "street_address": "",
+      "city": "Gainesville",
+      "state": "texas",
+      "zip": "76240",
+      "phone": "(940) 736-3649",
+      "additional_phones": [],
+      "lead_email": "dawson@vothconstruction.com",
+      "website": "https://vothconstruction.com/",
+      "states_served": [
+        "texas"
+      ],
+      "primary_region": "Moss Lake",
+      "exclusive": true,
+      "exclusive_lakes": [
+        "Hubert H. Moss Lake"
+      ],
+      "non_exclusive_lakes": [],
+      "other_service_areas": "North Texas, East Texas and southern Oklahoma.",
+      "counties_served": [
+        "Cooke County, TX"
+      ],
+      "counties_inferred": true,
+      "territory_by_state": {
+        "texas": "Exclusive: Hubert H. Moss Lake"
+      },
+      "geo_coordinates": {
+        "lat": 33.6259,
+        "lng": -97.1334
+      },
+      "summary": "Voth Construction designs, installs and maintains fixed and floating aluminum docks and is the exclusive Flotation Systems dealer for Hubert H. Moss Lake.",
+      "core_services": [
+        "Custom dock design and installation",
+        "Maintenance",
+        "Cleaning",
+        "Inspections",
+        "Seasonal dock services",
+        "Commercial marina assessments"
+      ],
+      "products": [
+        "Fixed and floating aluminum docks",
+        "Hip and gable roofs",
+        "Sundecks",
+        "Combination docks",
+        "Piers",
+        "Swim platforms",
+        "Lifts",
+        "PWC ports",
+        "Lighting and electrical",
+        "Storage",
+        "Rails",
+        "Wood and composite decking"
+      ],
+      "site_planning": [
+        "Shoreline slope",
+        "Access",
+        "Walkway length",
+        "Water depth",
+        "Seasonal water levels",
+        "Boat size",
+        "Slip layout",
+        "Intended dock use"
+      ],
+      "shoreline_notes": "<p>Hubert H. Moss Lake, northwest of Gainesville, is owned by the City of Gainesville. Docks need a city boat-dock construction application with a site plan, survey and dimensioned drawings, and the city's Community Development department inspects dock construction and handles annual dock permits.</p><p>Voth Construction reviews the lake authority, permitting and registration requirements during its site assessment, and plans each dock around shoreline slope, access, walkway length, water depth, seasonal water levels, boat size and how you will use the dock.</p>",
+      "permitting_authorities": [
+        "City of Gainesville, TX (Community Development)"
+      ],
+      "permit_requirements": "Moss Lake, Texas: the City of Gainesville boat-dock construction application requires a site plan, survey and dimensioned drawings. Community Development handles dock construction inspections and annual dock permitting. Confirm construction approval and the separate annual permit before installation or continued use.",
+      "dealer_permit_help": "Voth Construction reviews the lake authority, permitting and registration requirements during its site assessment.",
+      "permit_sources": [
+        {
+          "label": "City of Gainesville, TX: Building permit applications",
+          "url": "https://gainesville.tx.us/1188/Building-Permit-Applications"
+        },
+        {
+          "label": "City of Gainesville, TX: Community Development",
+          "url": "https://www.gainesville.tx.us/100/Community-Development"
+        },
+        {
+          "label": "City of Gainesville, TX: Boat dock construction application",
+          "url": "https://gainesville.tx.us/DocumentCenter/View/3606"
+        }
+      ],
+      "project_highlights": [
+        "Completed Voth installations shown on the company dock construction page."
+      ],
+      "local_projects": [],
+      "review_summary": [],
+      "local_faqs": [
+        {
+          "question": "What do I need to build a dock on Moss Lake?",
+          "answer": "A City of Gainesville boat-dock construction application with a site plan, survey and dimensioned drawings. The city inspects dock construction and also requires a separate annual dock permit."
+        },
+        {
+          "question": "Does Voth Construction maintain docks after they are built?",
+          "answer": "Yes. Voth offers dock maintenance, cleaning, inspections and seasonal dock services, plus assessments for commercial marinas."
+        },
+        {
+          "question": "Will Voth build on lakes other than Moss Lake?",
+          "answer": "Voth lists North Texas, East Texas and southern Oklahoma as service areas. Contact the company to confirm availability on your lake."
+        }
+      ],
+      "links": [
+        {
+          "label": "Voth dock construction",
+          "url": "https://vothconstruction.com/dock-construction"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "_needs_verification": []
+    }
   ]
 }
