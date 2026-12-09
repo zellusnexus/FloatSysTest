@@ -72,7 +72,6 @@ for (const d of dealers) {
   if (!d.street_address) warn(`${d.dealer_name}: no street_address; schema PostalAddress has city/state/zip only`);
   const projects = d.local_projects || [];
   if (projects.length > 5) warn(`${d.dealer_name}: ${projects.length} local_projects (only the first 5 are shown)`);
-  if (d.photo && !fs.existsSync(path.join(ROOT, d.photo.src))) fail(`${d.dealer_name}: photo not found: ${d.photo.src}`);
   for (const p of projects) {
     if (!fs.existsSync(path.join(ROOT, p.image_url))) fail(`${d.dealer_name}: project image not found: ${p.image_url}`);
     if (!p.alt_text) fail(`${d.dealer_name}: project image ${p.image_url} needs alt_text`);
@@ -318,7 +317,6 @@ function renderDealer(d) {
 			</div>
 		</div>
 		<address class="fsd-nap">
-			${d.photo ? `<img class="fsd-nap-photo" src="${pre}${encodeURI(d.photo.src)}" alt="${esc(d.photo.alt)}" width="120" height="120" loading="lazy">` : ''}
 			<strong class="fsd-nap-name">${esc(d.dealer_name)}</strong>
 			${d.aka?.length ? `<span class="fsd-muted">Also known as ${esc(listJoin(d.aka))}</span>` : ''}
 			${d.contact_name ? `<span>Contact: ${esc(d.contact_name)}</span>` : ''}
